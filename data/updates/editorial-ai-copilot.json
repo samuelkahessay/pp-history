@@ -1,0 +1,25 @@
+{
+  "stream": 8,
+  "hideFromConsolidated": [
+    {
+      "sortKey": "2024-05-02",
+      "eventStartsWith": "Power Pages Maker Copilot"
+    },
+    {
+      "sortKey": "2025-11-01",
+      "eventStartsWith": "AI Builder capacity add-ons reach end of sale"
+    },
+    {
+      "sortKey": "2026-07-29",
+      "eventStartsWith": "Prompt columns in Microsoft Dataverse"
+    },
+    {
+      "sortKey": "2026-11-01",
+      "eventStartsWith": "AI Builder capacity add-ons reach end of life"
+    },
+    {
+      "sortKey": "2023-11-15",
+      "eventStartsWith": "At Microsoft Ignite, Power Virtual"
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "stream": 13,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "monthly releases stopped around February 2026 and Microsoft's documentation now declares it \"no longer actively maintained\" — folding",
+      "replace": "its final monthly release was published on February 10, 2026 [github-coe-feb2026-release], Microsoft's documentation declared it \"no longer actively maintained\" by May 2026 [coe-transition-learn], and its GitHub repository was archived on July 2, 2026 [github-coe-repo-2026] — folding"
+    },
+    {
+      "target": "summary",
+      "find": "The arc of the platform's governance and ALM story is therefore",
+      "replace": "Over 2024–2026 governance also turned toward source control and AI agents. Environment groups and rules reached general availability in May 2024 [msblog-environment-groups-ga-2024]; native Git integration entered public preview in November 2024 and reached GA on April 22, 2025 [msblog-git-integration-preview-2024][msblog-git-integration-ga-2025]; the admin center's inventory added Copilot Studio agents and reached GA in March 2026 [releaseplan-agent-inventory-2025][msblog-march-2026-feature-update]; and Microsoft Agent 365, a control plane for agents announced in November 2025, reached GA on May 1, 2026 [ms365blog-agent-365-2025][mssecurity-agent-365-ga-2026]. From November 15, 2026 new developer environments had to be Managed Environments, as Microsoft deprecated unmanaged developer environments [learn-important-changes-dev-env-2026]. The arc of the platform's governance and ALM story is therefore"
+    },
+    {
+      "target": "section:The Center of Excellence (CoE) Starter Kit",
+      "find": "Microsoft ended ongoing feature investment in the CoE Starter Kit — monthly releases stopped around February 2026 — and current documentation states the kit is no longer actively maintained, with its core capabilities now delivered through the Power Platform Admin Center's Inventory, Usage, Monitor, and Actions experiences and through Managed Environments [coe-learn-overview][coe-transition-learn].",
+      "replace": "Microsoft ended ongoing feature investment in the CoE Starter Kit. Its last monthly release, \"CoE Starter Kit February 2026,\" was published on GitHub on February 10, 2026 [github-coe-feb2026-release]. Microsoft's transition page, dated May 7, 2026, stated that the kit was no longer actively maintained and that issues were no longer reviewed, and it mapped the kit's scenarios to the Power Platform Admin Center's Inventory, Usage, Monitor, and Actions experiences; the overview page added that Managed Environments would replace certain CoE features [coe-transition-learn][coe-learn-overview]."
+    },
+    {
+      "target": "section:Managed Environments and the shift to in-product governance",
+      "find": "Microsoft's own guidance now frames Managed Environments as the successor to portions of the CoE Starter Kit",
+      "replace": "Microsoft's guidance framed Managed Environments as the successor to portions of the CoE Starter Kit"
+    },
+    {
+      "target": "keyFact:9",
+      "find": "monthly releases stopped around February 2026 and Microsoft documentation now states the kit is no longer actively maintained.",
+      "replace": "the final monthly release was published on February 10, 2026, Microsoft's transition page (dated May 7, 2026) states the kit is no longer actively maintained, and the GitHub repository was archived on July 2, 2026."
+    },
+    {
+      "target": "timeline:2026-02-01:Microsoft ends ongoing feature investmen",
+      "find": "Microsoft ends ongoing feature investment in the CoE Starter Kit (monthly releases cease around February 2026; documentation declares it 'no longer actively maintained' by mid-2026), folding its capabilities into the Power Platform Admin Center and Managed Environments.",
+      "replace": "Microsoft ends ongoing feature investment in the CoE Starter Kit. Its Microsoft Learn transition page, dated May 7, 2026, declares the kit 'no longer actively maintained', says issues are no longer reviewed, and maps its scenarios to the Power Platform Admin Center's Inventory, Usage, Monitor, and Actions experiences."
+    }
+  ],
+  "appendToSections": [
+    {
+      "heading": "The Center of Excellence (CoE) Starter Kit",
+      "body": "Microsoft archived the kit's GitHub repository on July 2, 2026, leaving it read-only, with a notice that the kit was \"no longer receiving ongoing feature investments or updates\" [github-coe-repo-2026]. The transition page said the kit remained available for existing and new deployments but would not gain new capabilities, and it pointed administrators to the Power Platform CLI, the Power Platform API, the inventory API and the Power Platform for Admins V2 connector for programmatic governance [coe-transition-learn]. Commentators noted that deployed flows, apps and dashboards kept running, and some argued that the admin center did not yet cover every CoE scenario [rencore-coe-eol-2026]."
+    },
+    {
+      "heading": "Managed Environments and the shift to in-product governance",
+      "body": "Environment groups extended Managed Environments from single environments to sets of them. Microsoft announced general availability of environment groups and rules on May 16, 2024, letting admins apply Managed Environments capabilities to every environment in a group, together with environment routing, which directs makers to personal developer environments instead of the shared default environment [msblog-environment-groups-ga-2024][learn-important-changes-dev-env-2026].\n\nIn 2026 Microsoft made Managed Environments the only form of developer environment. From November 15, 2026 users could no longer create unmanaged developer environments, including those provisioned by the free Power Apps Developer Plan; existing ones were scheduled for suspension from December 15, 2026 and deletion from January 15, 2027, and each user could create only one managed developer environment. Microsoft said unmanaged developer environments sat outside governance controls such as Managed Environments policies, usage insights and sharing limits. The same guidance listed Managed Environments as an entitlement of standalone Power Apps, Power Automate, Copilot Studio, Power Pages and Dynamics 365 licenses, but not of the Developer Plan [learn-important-changes-dev-env-2026]. Microsoft's 2026 release wave 1 plan also described an \"Agentic Center of Enablement,\" three AI agents (Highlights, Insights and Action Plan) in the admin center's Actions area, enabled for tenants with at least one managed environment and announced for public preview in September 2026 [releaseplan-agentic-coe-2026]."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Native Git integration (2024–2026)",
+      "after": "Solutions and application lifecycle management (ALM)",
+      "body": "Microsoft moved source control into the product on November 11, 2024, when Casey Burke and Shan McArthur announced Git integration in Power Platform in public preview. The first release required an Azure DevOps Git repository [msblog-git-integration-preview-2024]. Where the ALM Accelerator had layered Git over Azure DevOps pipelines from a canvas app [alm-accelerator-2022], the native feature worked from the solutions experience itself.\n\nGit integration reached general availability on April 22, 2025. Microsoft said most solution components were supported, that the feature was available in Copilot Studio and other maker portals, and that it paired with pipelines to cover both the inner loop of development and the outer loop of deployment for agents and apps [msblog-git-integration-ga-2025]. Microsoft's 2026 release wave 1 plan recorded a public preview of GitHub as a second Git provider on August 31, 2026, along with new public APIs for automation [releaseplan-github-git-2026][releaseplan-ppgov-2026wave1]."
+    },
+    {
+      "heading": "Agent governance and Microsoft Agent 365 (2025–2026)",
+      "after": "Managed Environments and the shift to in-product governance",
+      "body": "As Copilot Studio agents spread, Microsoft extended the admin center's inventory to them. A Copilot Studio page in the Power Platform Admin Center gave administrators a tenant-wide list of custom agents, aimed at finding orphaned agents, agents in unapproved geographies and inactive agents; Microsoft's release plan records its public preview on June 2, 2025 and general availability on March 31, 2026 [releaseplan-agent-inventory-2025]. Microsoft's March 2026 feature update announced general availability of Power Platform inventory [msblog-march-2026-feature-update]. As of November 2026 the inventory covered agents built in Copilot Studio and Microsoft 365 Copilot Agent Builder alongside apps, flows, Power Pages sites (in preview), connectors and environments, reflected changes within 15 minutes, and let administrators block a published agent or canvas app [learn-ppac-inventory-2026]. The 2026 release wave 1 plan added environment-level policies that could require Microsoft Entra ID authentication for agents or prohibit anonymous access, in public preview from May 31, 2026 with general availability planned for September 2026 [releaseplan-agent-security-2026].\n\nAgent governance across products moved to Microsoft Agent 365. Charles Lamanna announced it on November 18, 2025 as \"the control plane for AI agents,\" built on five capabilities: registry, access control, visualization, interoperability and security [ms365blog-agent-365-2025]. Computerworld reported that it was available in early access through Microsoft's Frontier program, that each agent received a Microsoft Entra identity, and quoted Gartner's Alastair Woolcock that organizations \"won't want to govern agents via a multitude of control planes and vendors\" [computerworld-agent-365-2025]. Agent 365 reached general availability on May 1, 2026, at US$15 per user per month as a standalone product or as part of Microsoft 365 E7 [mssecurity-agent-365-ga-2026].\n\nAt Ignite 2026, held November 17–20 in San Francisco, the governance announcements centred on Agent 365 and the Microsoft 365 admin center rather than the Power Platform Admin Center. Microsoft made usage and activity insights for its prebuilt agents generally available without an Agent 365 license, announced an action center for cleaning up inactive and ownerless agents with a private preview expected in December 2026, put MCP server governance and local and shadow agent governance into preview, and previewed Agent 365 cost management with spending policies, limits and alerts [ms-ignite-2026-book-of-news]."
+    }
+  ],
+  "retimeTimeline": [
+    { "sortKey": "2026-02-01", "eventStartsWith": "Microsoft ends ongoing feature investment in the CoE Starter Kit", "newSortKey": "2026-05-07", "newDate": "May 7, 2026" }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2024-05-16",
+      "date": "May 16, 2024",
+      "event": "Microsoft announces general availability of environment groups and rules, together with environment routing.",
+      "significance": "Lets admins apply Managed Environments policies to sets of environments and steer makers away from the shared default environment.",
+      "sourceIds": ["msblog-environment-groups-ga-2024"]
+    },
+    {
+      "sortKey": "2024-11-11",
+      "date": "November 11, 2024",
+      "event": "Git integration in Power Platform enters public preview (authors Casey Burke and Shan McArthur), initially requiring an Azure DevOps Git repository.",
+      "significance": "Brings source control into the solutions experience, replacing the need for the ALM Accelerator's external tooling.",
+      "sourceIds": ["msblog-git-integration-preview-2024"]
+    },
+    {
+      "sortKey": "2025-04-22",
+      "date": "April 22, 2025",
+      "event": "Git integration in Power Platform reaches general availability, with most solution components supported and availability in Copilot Studio and other maker portals.",
+      "significance": "Pairs first-party source control with pipelines, giving makers a native inner and outer ALM loop for apps and agents.",
+      "sourceIds": ["msblog-git-integration-ga-2025"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2025-06-02",
+      "date": "June 2, 2025",
+      "event": "A Copilot Studio agent inventory page in the Power Platform Admin Center enters public preview (GA March 31, 2026, per the release plan).",
+      "significance": "Extends tenant-wide inventory from apps and flows to agents.",
+      "sourceIds": ["releaseplan-agent-inventory-2025"]
+    },
+    {
+      "sortKey": "2025-11-18",
+      "date": "November 18, 2025",
+      "event": "Microsoft announces Microsoft Agent 365, a control plane for AI agents, in early access through its Frontier program.",
+      "significance": "Shifts cross-platform agent governance to a Microsoft 365-level product rather than the Power Platform Admin Center alone.",
+      "sourceIds": ["ms365blog-agent-365-2025", "computerworld-agent-365-2025"]
+    },
+    {
+      "sortKey": "2026-02-10",
+      "date": "February 10, 2026",
+      "event": "The final monthly release of the CoE Starter Kit, \"CoE Starter Kit February 2026,\" is published on GitHub.",
+      "significance": "Ends the near-monthly release cadence the kit had kept since 2019.",
+      "sourceIds": ["github-coe-feb2026-release", "rencore-coe-eol-2026"]
+    },
+    {
+      "sortKey": "2026-03-19",
+      "date": "March 19, 2026",
+      "event": "Microsoft's March 2026 feature update announces general availability of Power Platform inventory, a unified admin-center view of flows, agent flows and workflows across environments.",
+      "significance": "Provides the first-party replacement for the CoE Starter Kit's inventory components.",
+      "sourceIds": ["msblog-march-2026-feature-update", "learn-ppac-inventory-2026"]
+    },
+    {
+      "sortKey": "2026-05-01",
+      "date": "May 1, 2026",
+      "event": "Microsoft Agent 365 reaches general availability at US$15 per user per month standalone, or included in Microsoft 365 E7.",
+      "significance": "Makes a licensed, cross-platform agent registry and governance layer available alongside the Power Platform Admin Center.",
+      "sourceIds": ["mssecurity-agent-365-ga-2026"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-07-02",
+      "date": "July 2, 2026",
+      "event": "Microsoft archives the CoE Starter Kit GitHub repository, making it read-only.",
+      "significance": "Formally closes the community-facing development of the kit.",
+      "sourceIds": ["github-coe-repo-2026"]
+    },
+    {
+      "sortKey": "2026-08-31",
+      "date": "August 31, 2026",
+      "event": "GitHub support for Power Platform's native Git integration enters public preview, adding a second Git provider beside Azure DevOps.",
+      "significance": "Opens first-party source control to the most widely used Git host.",
+      "sourceIds": ["releaseplan-github-git-2026"]
+    },
+    {
+      "sortKey": "2026-11-15",
+      "date": "November 15, 2026",
+      "event": "Creation of unmanaged developer environments ends, including those created by the Power Apps Developer Plan; existing ones are scheduled for suspension from December 15, 2026 and deletion from January 15, 2027.",
+      "significance": "Makes Managed Environments mandatory for developer environments, bringing them under admin policies and insights.",
+      "sourceIds": ["learn-important-changes-dev-env-2026"]
+    },
+    {
+      "sortKey": "2026-11-17",
+      "date": "November 17–20, 2026",
+      "event": "At Ignite 2026 Microsoft expands Agent 365: usage insights for its prebuilt agents become generally available without an Agent 365 license, and an action center for inactive and ownerless agents is announced for private preview in December.",
+      "significance": "Continues the move of agent governance into Agent 365 and the Microsoft 365 admin center.",
+      "sourceIds": ["ms-ignite-2026-book-of-news"]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "Microsoft Agent 365 became generally available on May 1, 2026, priced at US$15 per user per month standalone and included in Microsoft 365 E7.",
+      "confidence": "high",
+      "sourceIds": ["mssecurity-agent-365-ga-2026"]
+    },
+    {
+      "claim": "Power Platform inventory reflects created, updated or deleted resources within 15 minutes and, as of November 2026, covered agents, apps, flows, Power Pages sites (preview), connectors, environments and environment groups.",
+      "confidence": "high",
+      "sourceIds": ["learn-ppac-inventory-2026"]
+    },
+    {
+      "claim": "Managed Environments are an entitlement of standalone Power Apps, Power Automate, Copilot Studio, Power Pages and Dynamics 365 licenses but not of the Power Apps Developer Plan; from November 15, 2026 each user can create only one managed developer environment.",
+      "confidence": "high",
+      "sourceIds": ["learn-important-changes-dev-env-2026"]
+    },
+    {
+      "claim": "Git integration in Power Platform went from public preview (November 11, 2024, Azure DevOps only) to general availability (April 22, 2025), with GitHub support entering public preview on August 31, 2026.",
+      "confidence": "high",
+      "sourceIds": ["msblog-git-integration-preview-2024", "msblog-git-integration-ga-2025", "releaseplan-github-git-2026"]
+    },
+    {
+      "claim": "Microsoft's March 2026 feature update (March 19, 2026) announced Power Platform inventory as generally available, while the release plan for the Copilot Studio agent inventory page lists GA on March 31, 2026.",
+      "confidence": "medium",
+      "sourceIds": ["msblog-march-2026-feature-update", "releaseplan-agent-inventory-2025"]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "github-coe-feb2026-release",
+      "title": "CoE Starter Kit February 2026",
+      "url": "https://github.com/microsoft/coe-starter-kit/releases/tag/CoEStarterKit-February2026",
+      "publisher": "GitHub (microsoft/coe-starter-kit)",
+      "date": "2026-02-10",
+      "sourceType": "primary-archive",
+      "note": "Fetched with curl; release page shows 2026-02-10. The GitHub releases API lists it as the latest release (published 2026-02-10T05:02:55Z), after January 2026 (2026-01-13)."
+    },
+    {
+      "id": "github-coe-repo-2026",
+      "title": "microsoft/coe-starter-kit",
+      "url": "https://github.com/microsoft/coe-starter-kit",
+      "publisher": "GitHub",
+      "date": "2026-07-02",
+      "sourceType": "primary-archive",
+      "note": "Fetched with WebFetch and curl; page reads 'This repository was archived by the owner on Jul 2, 2026' and 'no longer receiving ongoing feature investments or updates'; API reports archived: true."
+    },
+    {
+      "id": "rencore-coe-eol-2026",
+      "title": "Power Platform COE Starter Kit: End of Life",
+      "url": "https://rencore.com/en/blog/power-platform-coe-starter-kit-end-of-life",
+      "publisher": "Rencore",
+      "date": "2026-06-03",
+      "sourceType": "community",
+      "note": "Fetched; dated 3 June 2026 (updated 4 November 2026), author Maximilian Götz; gives February 2026 (releases ceased) and May 2026 (confirmation), and says deployed components keep running."
+    },
+    {
+      "id": "msblog-environment-groups-ga-2024",
+      "title": "Announcing General Availability of environment groups and environment routing",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/announcing-general-availability-of-environment-groups-and-environment-routing/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-05-16",
+      "sourceType": "official",
+      "note": "Fetched at canonical URL and via ?p=27897; dated May 16, 2024, author Hazim SharafelDin; GA sentence for environment groups and rules quoted."
+    },
+    {
+      "id": "msblog-git-integration-preview-2024",
+      "title": "Introducing Git Integration in Power Platform (preview)",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2024/11/11/introducing-git-integration-in-power-platform-preview/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-11-11",
+      "sourceType": "official",
+      "note": "Fetched; dated November 11, 2024, authors Casey Burke and Shan McArthur; 'Now in public preview'; requires an Azure DevOps Git repository."
+    },
+    {
+      "id": "msblog-git-integration-ga-2025",
+      "title": "Git Integration is Generally Available",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/git-integration-is-generally-available/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-04-22",
+      "sourceType": "official",
+      "note": "Fetched; dated April 22, 2025, authors Casey Burke and Marcel Ferreira; opens 'We're thrilled to announce the GA of Git integration in Power Platform!'"
+    },
+    {
+      "id": "releaseplan-agent-inventory-2025",
+      "title": "Search your inventory of custom agents from Copilot Studio",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2025wave1/power-platform-governance-administration/search-inventory-custom-agents-copilot-studio",
+      "publisher": "Microsoft Learn (2025 release wave 1 plan)",
+      "date": "2026-05-25",
+      "sourceType": "official",
+      "note": "Fetched (archived page, ms.date 2026-05-25); table shows public preview Jun 2, 2025 and general availability Mar 31, 2026, both checked."
+    },
+    {
+      "id": "msblog-march-2026-feature-update",
+      "title": "What's new in Power Platform: March 2026 feature update",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-march-2026-feature-update/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-03-19",
+      "sourceType": "official",
+      "note": "Fetched via ?p=133523 which resolved to this URL; dated March 19, 2026, author Tiffany Treacy; states 'Power Platform inventory is now generally available'."
+    },
+    {
+      "id": "learn-ppac-inventory-2026",
+      "title": "Power Platform inventory",
+      "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-06",
+      "sourceType": "official",
+      "note": "Fetched; ms.date 2026-11-06; lists supported resource types, the 15-minute update window and the Block action for published agents and canvas apps."
+    },
+    {
+      "id": "releaseplan-agent-security-2026",
+      "title": "Manage agent security with enhanced admin controls",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-platform-governance-administration/manage-copilot-security-enhanced-admin-controls",
+      "publisher": "Microsoft Learn (2026 release wave 1 plan)",
+      "date": "2026-07-13",
+      "sourceType": "official",
+      "note": "Fetched (archived page); public preview May 31, 2026 checked, GA listed as Sep 2026 without a checkmark; describes Entra ID requirements and prohibition of anonymous access."
+    },
+    {
+      "id": "releaseplan-ppgov-2026wave1",
+      "title": "New and planned features for Microsoft Power Platform governance and administration, 2026 release wave 1",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-platform-governance-administration/planned-features",
+      "publisher": "Microsoft Learn (2026 release wave 1 plan)",
+      "date": "2026-09-01",
+      "sourceType": "official",
+      "note": "Fetched (archived October 2026, ms.date 2026-09-01); lists GitHub support public preview Aug 31, 2026 (checked) and Agentic Center of Enablement public preview Sep 2026 (unchecked)."
+    },
+    {
+      "id": "releaseplan-github-git-2026",
+      "title": "GitHub support for source code integration in Power Platform",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-platform-governance-administration/github-support-source-code-integration-power-platform",
+      "publisher": "Microsoft Learn (2026 release wave 1 plan)",
+      "date": "2026-08-31",
+      "sourceType": "official",
+      "note": "Fetched; ms.date 2026-08-31; public preview Aug 31, 2026 checked; extends native source code integration from Azure DevOps to GitHub with new public APIs."
+    },
+    {
+      "id": "releaseplan-agentic-coe-2026",
+      "title": "Automate governance with Agentic Center of Enablement",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-platform-governance-administration/automate-governance-agentic-center-enablement",
+      "publisher": "Microsoft Learn (2026 release wave 1 plan)",
+      "date": "2026-08-18",
+      "sourceType": "official",
+      "note": "Fetched; ms.date 2026-08-18; public preview listed as Sep 2026 without a checkmark; describes Highlights, Insights and Action Plan agents and the managed-environment requirement. Release not confirmed, so cited only as a plan."
+    },
+    {
+      "id": "ms365blog-agent-365-2025",
+      "title": "Microsoft Agent 365: The control plane for AI agents",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/18/microsoft-agent-365-the-control-plane-for-ai-agents/",
+      "publisher": "Microsoft 365 Blog",
+      "date": "2025-11-18",
+      "sourceType": "official",
+      "note": "Fetched; dated November 18, 2025, author Charles Lamanna; 'Agent 365 is the control plane for AI agents'. The fetched page text described Agent 365 as generally available, likely a later edit, so launch status is taken from Computerworld."
+    },
+    {
+      "id": "computerworld-agent-365-2025",
+      "title": "Microsoft unveils Agent 365 to help IT manage AI 'agent sprawl'",
+      "url": "https://www.computerworld.com/article/4092436/microsoft-unveils-agent-365-to-help-it-manage-ai-agent-sprawl.html",
+      "publisher": "Computerworld",
+      "date": "2025-11-18",
+      "sourceType": "press",
+      "note": "Fetched; dated November 18, 2025, author Matthew Finnegan; 'available now in early access via Microsoft's Frontier program'; Entra ID per agent; Gartner quote from Alastair Woolcock."
+    },
+    {
+      "id": "mssecurity-agent-365-ga-2026",
+      "title": "Microsoft Agent 365, now generally available, expands capabilities and integrations",
+      "url": "https://microsoft.com/en-us/security/blog/2026/05/01/microsoft-agent-365-now-generally-available-expands-capabilities-and-integrations",
+      "publisher": "Microsoft Security Blog",
+      "date": "2026-05-01",
+      "sourceType": "official",
+      "note": "Fetched; dated May 1, 2026, authors Nirav Shah, Rob Lefferts and Jason Roszak; 'General availability starts today for Agent 365'; USD 15 per user per month or included in Microsoft 365 E7."
+    },
+    {
+      "id": "learn-important-changes-dev-env-2026",
+      "title": "Important changes (deprecations) coming in Power Platform",
+      "url": "https://learn.microsoft.com/en-us/power-platform/important-changes-coming",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-23",
+      "sourceType": "official",
+      "note": "Fetched; ms.date 2026-11-23; section 'Deprecation of unmanaged developer environments and the Power Apps Developer Plan' gives the November 15, 2026, December 15, 2026 and January 15, 2027 phases, the one-per-user limit and the Managed Environments licensing list; also notes routing-created developer environments are managed by default."
+    },
+    {
+      "id": "ms-ignite-2026-book-of-news",
+      "title": "Microsoft Ignite 2026 Book of News",
+      "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+      "publisher": "Microsoft",
+      "date": "2026-11",
+      "sourceType": "conference",
+      "note": "Fetched in two parts (offsets 0 and 100000); gives Ignite dates November 17–20, 2026 in San Francisco; Agent 365 items quoted (usage insights GA without license, action center private preview expected December, MCP and shadow agent governance preview, cost management preview). No item mentions the Power Platform Admin Center."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "timeline:2026-02-01",
+      "original": "Microsoft ends ongoing feature investment in the CoE Starter Kit (monthly releases cease around February 2026; documentation declares it 'no longer actively maintained' by mid-2026) ...",
+      "corrected": "Event text pinned to the Microsoft Learn transition page dated May 7, 2026; the final release (February 10, 2026) and repository archiving (July 2, 2026) added as separate dated events.",
+      "reason": "The entry was undated ('2026', sortKey 2026-02-01) with approximate wording. Primary sources: GitHub release CoEStarterKit-February2026 published 2026-02-10; coe/starter-kit Learn page ms.date 2026-05-07; repository archived July 2, 2026. The event is retimed to May 7, 2026 (sortKey 2026-05-07) by this patch's retimeTimeline entry, which runs after its textEdits. Wayback captures confirm the transition page did not exist on March 28, 2026 and carried the May 7, 2026 ms.date by June 9, 2026."
+    },
+    {
+      "field": "summary",
+      "original": "monthly releases stopped around February 2026 and Microsoft's documentation now declares it \"no longer actively maintained\"",
+      "corrected": "its final monthly release was published on February 10, 2026, Microsoft's documentation declared it \"no longer actively maintained\" by May 2026, and its GitHub repository was archived on July 2, 2026",
+      "reason": "Replaced an approximate date and 'now' with dated primary sources (github-coe-feb2026-release, coe-transition-learn, github-coe-repo-2026); lead also extended to cover 2024–2026 governance."
+    },
+    {
+      "field": "section:The Center of Excellence (CoE) Starter Kit",
+      "original": "monthly releases stopped around February 2026 — and current documentation states the kit is no longer actively maintained, with its core capabilities now delivered through ... and through Managed Environments",
+      "corrected": "Last release February 10, 2026; transition page dated May 7, 2026 maps scenarios to Inventory, Usage, Monitor, and Actions; the overview page says Managed Environments would replace certain CoE features.",
+      "reason": "The transition page names only Power Platform Admin Center experiences as replacements; the Managed Environments link comes from the overview page. Removed 'current' and 'now' per style."
+    },
+    {
+      "field": "keyFact:9",
+      "original": "monthly releases stopped around February 2026 and Microsoft documentation now states the kit is no longer actively maintained.",
+      "corrected": "the final monthly release was published on February 10, 2026, Microsoft's transition page (dated May 7, 2026) states the kit is no longer actively maintained, and the GitHub repository was archived on July 2, 2026.",
+      "reason": "Pinned to primary sources (GitHub releases API and repository page; Learn ms.date)."
+    },
+    {
+      "field": "section:Managed Environments and the shift to in-product governance",
+      "original": "Microsoft's own guidance now frames Managed Environments as the successor",
+      "corrected": "Microsoft's guidance framed Managed Environments as the successor",
+      "reason": "Style: removed 'now'; past tense, since by 2026 Microsoft named the Power Platform Admin Center as the kit's replacement (coe-transition-learn)."
+    }
+  ]
+}

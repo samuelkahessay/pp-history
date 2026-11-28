@@ -1,0 +1,357 @@
+{
+  "stream": 6,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "reframing copilots as \"agents\" that can act on triggers without constant human interaction. Analysts noted throughout",
+      "replace": "reframing copilots as \"agents\" that can act on triggers without constant human interaction. Autonomous agents, generative orchestration and agent flows reached general availability on March 31, 2025 [ms-cs-march-2025], and Model Context Protocol (MCP) support was declared generally available at Build on May 19, 2025 [ms-cs-build-2025]. On September 1, 2025 Microsoft renamed the product's billing unit from messages to Copilot Credits, leaving pack sizes and rates unchanged [mslearn-cs-billing-credits]. Governance of Copilot Studio agents moved toward Microsoft Agent 365, a control plane for Microsoft and third-party agents, which was offered in early access at Ignite in November 2025 and reached general availability on May 1, 2026 [constellation-agent365-2025][techcommunity-m365e7-2026]. In 2026 Microsoft rebuilt Copilot Studio around agent 'harnesses': a new runtime launched as the GitHub Copilot harness reached general availability on August 3, 2026 with usage-based Copilot Credit billing, was renamed the Microsoft Copilot harness in October, and at Ignite on November 17, 2026 Microsoft described Copilot Studio as the place to build and automate business processes across agents, workflows and apps [techcommunity-harness-2026][andersjensen-harness-2026][ms-copilot-harness-2026][ms-d365-ignite-2026].\n\nAnalysts noted throughout"
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Autonomous agents, MCP and the Agent 365 era (2025)",
+      "after": "Toward agentic AI (2024)",
+      "body": "The agent capabilities previewed at Ignite 2024 reached production status about four months later. In a March 31, 2025 roundup, Omar Aftab announced the general availability of autonomous agents, declared generative orchestration generally available for English (en-US) agents, and made agent flows generally available the same day; agent flows were structured, rules-based workflows that included AI actions, intended for consistent and repeatable processes. Model Context Protocol (MCP) support and 'deep reasoning' with models such as OpenAI's o1 remained in preview at that point [ms-cs-march-2025].\n\nAt Microsoft Build on May 19, 2025, Lili Cheng, Corporate Vice President for Copilot Studio, declared MCP support generally available as a way to connect agents to enterprise knowledge systems, made publishing agents to Microsoft 365 Copilot and the SharePoint channel generally available, and let makers bring their own models from the Azure AI Foundry catalog for prompts and generative answers [ms-cs-build-2025]. Microsoft's own accounts of multi-agent orchestration, in which agents delegate tasks to one another, differed: the Copilot Studio post said it was in private preview with a public preview coming, while Jared Spataro's Microsoft 365 post described it as in public preview [ms-cs-build-2025][ms-m365-build-2025]. Computer use, which let agents operate websites and desktop applications through their user interfaces, was offered only through the Microsoft 365 Copilot Frontier program to United States customers with at least 500,000 Copilot Studio messages [ms-cs-build-2025][venturebeat-multiagent-2025]. Spataro stated that more than 230,000 organizations, including 90% of the Fortune 500, had used Copilot Studio to create and customize agents, and that customers had created more than 1 million custom agents across SharePoint and Copilot Studio in the previous quarter [ms-m365-build-2025].\n\nIgnite 2025 (November 18-21) shifted attention from building agents to governing them. Microsoft introduced Agent 365, described by Constellation Research as a control plane for Microsoft and third-party agents, available through the Frontier early-access program, and said that every agent built in Copilot Studio would receive a Microsoft Entra Agent ID [constellation-agent365-2025][ignite-bon-2025]. The Book of News listed agent evaluations and an expanded computer-use capability in preview and real-time monitoring of agent runs as generally available [ignite-bon-2025]. Microsoft also added a one-click upgrade path from the Agent Builder in Microsoft 365 Copilot to Copilot Studio, through a 'Copy to Copilot Studio' action [ms-cs-nov-2025]. Directions on Microsoft reported that Azure AI Foundry had been rebranded Microsoft Foundry, that a metered 'Agent Factory' plan would cover agents built in Foundry, Copilot Studio or both, and that Microsoft would offer Anthropic's Claude models across its Copilot products, including Copilot Studio [directions-ignite-2025]. GPT-5 Chat became generally available for Copilot Studio orchestration in European and United States regions on November 24, 2025 [mslearn-cs-whatsnew]."
+    },
+    {
+      "heading": "Metering: from messages to Copilot Credits",
+      "after": "Autonomous agents, MCP and the Agent 365 era (2025)",
+      "body": "Copilot Studio was sold as prepaid capacity and pay-as-you-go consumption. Until August 2025 consumption was counted in 'messages'; starting September 1, 2025 the common currency for agents changed to Copilot Credits, and Microsoft stated that the quantity per prepaid pack and the pay-as-you-go rate did not change [mslearn-cs-billing-credits][topedia-credits-2025]. As of November 2026 Microsoft's licensing guidance priced a capacity pack of 25,000 Copilot Credits at US$200 per month, billed annually, and pay-as-you-go use at US$0.01 per credit, with a one-year Copilot Credit Pre-Purchase Plan in which each prepaid commit unit was worth US$1, converted to 100 credits and carried tiered discounts [ms-licensing-cs-guidance]. The number of credits a response consumed depended on the complexity of the task, such as retrieving information, responding to prompts or running actions [mslearn-cs-billing-credits].\n\nThe relationship with Microsoft 365 Copilot shaped how much of that metering customers saw. Under the standard harness, holders of a Microsoft 365 Copilot license were not charged for classic answers, generative answers or Microsoft Graph tenant grounding when they used agents in Copilot Chat, Teams or SharePoint under their own identity [mslearn-cs-billing-credits]. The harness introduced in August 2026 broke that link: Microsoft stated that agents on it used usage-based billing for all work regardless of Microsoft 365 Copilot licensing [techcommunity-harness-2026], and community analysts noted that credits accrued during authoring, testing and evaluation and that agents created before August 3, 2026 moved to the new billing on September 1, 2026 [andersjensen-harness-2026]. At Ignite 2026 Microsoft previewed Agent 365 Cost Management, which brought spend visibility and controls for Copilot Studio and other usage-based AI services into one place [ignite-bon-2026]."
+    },
+    {
+      "heading": "Harnesses and the rebuilt Copilot Studio (2026)",
+      "after": "Metering: from messages to Copilot Credits",
+      "body": "The first half of 2026 brought several 2025 previews to general availability. Microsoft's release notes record a Copilot Studio extension for Visual Studio Code in January, agent evaluations and Anthropic Claude models for production agents (outside government clouds) in March, and agent-to-agent (A2A) protocol connections in April [mslearn-cs-whatsnew]. Computer use became generally available on May 13, 2026 across all commercial Power Platform geographies, with credential handling, human-in-the-loop checkpoints and run logs [techcommunity-cua-ga-2026]. Agent 365 reached general availability on May 1, 2026 as a US$15 per user per month standalone license and as part of a new Microsoft 365 E7 suite priced at US$99 per user per month [techcommunity-m365e7-2026]; The Register reported Gartner's view that Agent 365 was 'a work in progress with limited net new functionality' at that price [register-e7-2026].\n\nThe larger change was architectural. A week after Build 2026 (June 2-3, San Francisco), where Microsoft made its Microsoft IQ shared intelligence layer available across GitHub Copilot, Microsoft Foundry and Copilot Studio [build-2026-live], Microsoft introduced a 'rebuilt, revamped' Copilot Studio on June 9, 2026, with a new authoring experience and an orchestrator built on 'a new coding harness and CLI layer'; makers could write reusable skills in Markdown or import skills written for GitHub Copilot or Claude Code, and the classic experience continued alongside it. The post initially described the release as generally available and was later corrected to say it was in public preview [techcommunity-new-cs-2026]. On August 3, 2026, Ryan Cunningham declared the GitHub Copilot harness generally available in Copilot Studio, alongside the Copilot Chat and standard harnesses [techcommunity-harness-2026][andersjensen-harness-2026]. On October 28, 2026 Microsoft renamed it the Microsoft Copilot harness [techcommunity-harness-2026][andersjensen-harness-2026], stating that the same orchestration layer powered Copilot Code, Copilot Studio, the GitHub Copilot app, the GitHub Copilot CLI and Visual Studio Code, and made it available to developers through Microsoft Foundry with more than 20 frontier models [ms-copilot-harness-2026].\n\nBy November 2026 Microsoft documented three harnesses: the Microsoft Copilot harness for reasoning-heavy, multistep work, which could create Word, Excel, PowerPoint and PDF files and supported skills and memory; the Customer Conversation harness for customer-facing voice and chat agents that escalate to human representatives, previewed in October 2026; and the standard harness for rule-based agents and agent flows in which makers define topics, prompts and paths [mslearn-cs-harnesses][mslearn-cs-whatsnew]. October 2026 releases also previewed agents with their own accounts, mailboxes and Teams presence, event triggers for the new harness, MCP and A2A publishing channels, and connected agents hosted in Microsoft Foundry [mslearn-cs-whatsnew].\n\nAt Ignite 2026 (November 17-20, San Francisco), Jeff Teper, Executive Vice President for Microsoft Apps and Agents, described Copilot Studio as 'the place to build and automate complete business processes across agents, workflows, and apps', said artifacts built from natural language in Copilot Cowork or Code would appear in Copilot Studio, confirmed the Microsoft Copilot harness as generally available, and announced Agent Accounts for public preview in December 2026 [ms-d365-ignite-2026]. The Book of News added general availability of the Copilot Managed Runtime for hosting apps, a first iteration of local, command-line authoring of Copilot Studio agents and workflows, and Windows 365 for Agents as a computer-use tool in the standard harness, with a preview in the Microsoft Copilot harness scheduled for December [ignite-bon-2026]. Seven years after Power Virtual Agents, the product had moved from authored dialog topics to goal-driven orchestration on the same runtime as Microsoft's coding agents, while keeping the older model available as the standard harness."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2025-03-31",
+      "date": "March 31, 2025",
+      "event": "Microsoft announces general availability of autonomous agents in Copilot Studio, general availability of generative orchestration for English (en-US) agents, and general availability of agent flows; MCP support and deep reasoning remain in preview.",
+      "significance": "Moves the agentic capabilities previewed at Ignite 2024 into production use about four months later.",
+      "sourceIds": ["ms-cs-march-2025"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2025-05-19",
+      "date": "May 19, 2025",
+      "event": "At Microsoft Build 2025, MCP support in Copilot Studio is declared generally available, publishing to Microsoft 365 Copilot becomes generally available, makers can bring Azure AI Foundry models into prompts and generative answers, multi-agent orchestration enters preview and computer use is offered through the Frontier program.",
+      "significance": "Opens Copilot Studio to the MCP tool ecosystem and multi-agent designs. Microsoft's two Build posts disagreed on whether multi-agent orchestration was in private or public preview.",
+      "sourceIds": ["ms-cs-build-2025", "ms-m365-build-2025", "venturebeat-multiagent-2025"]
+    },
+    {
+      "sortKey": "2025-09-01",
+      "date": "September 1, 2025",
+      "event": "Copilot Studio's billing unit is renamed from messages to Copilot Credits, with no change to prepaid pack quantities or the pay-as-you-go rate.",
+      "significance": "Establishes the Copilot Credit as the unit of Copilot Studio consumption without a price change.",
+      "sourceIds": ["mslearn-cs-billing-credits", "topedia-credits-2025"]
+    },
+    {
+      "sortKey": "2025-11-18",
+      "date": "November 18, 2025",
+      "event": "At Ignite 2025, Microsoft introduces Agent 365 (Frontier program) as a control plane for agents, gives each Copilot Studio agent a Microsoft Entra Agent ID, previews agent evaluations and expanded computer use, and adds a 'Copy to Copilot Studio' path from Microsoft 365 Copilot's Agent Builder; Azure AI Foundry is rebranded Microsoft Foundry.",
+      "significance": "Places Copilot Studio inside a governance layer shared with Foundry and third-party agents, and positions it as the full-featured upgrade from Agent Builder.",
+      "sourceIds": ["ignite-bon-2025", "constellation-agent365-2025", "ms-cs-nov-2025", "directions-ignite-2025"]
+    },
+    {
+      "sortKey": "2026-05-01",
+      "date": "May 1, 2026",
+      "event": "Microsoft Agent 365 reaches general availability at US$15 per user per month, and as part of the new Microsoft 365 E7 suite at US$99 per user per month.",
+      "significance": "Makes agent governance a separately licensed product; Gartner called it a work in progress with limited net new functionality for its price.",
+      "sourceIds": ["techcommunity-m365e7-2026", "register-e7-2026"]
+    },
+    {
+      "sortKey": "2026-05-13",
+      "date": "May 13, 2026",
+      "event": "Computer use in Copilot Studio reaches general availability across all commercial Power Platform geographies.",
+      "significance": "Lets agents operate websites and desktop applications that lack APIs through their user interfaces, under governance controls.",
+      "sourceIds": ["techcommunity-cua-ga-2026"]
+    },
+    {
+      "sortKey": "2026-06-09",
+      "date": "June 9, 2026",
+      "event": "Microsoft introduces a rebuilt Copilot Studio with a new authoring experience, an orchestrator built on a new coding harness and CLI layer, and Markdown skills; the release is labeled public preview after first being described as generally available.",
+      "significance": "Begins the move from topic-based authoring to goal-driven orchestration, with the classic experience kept alongside it.",
+      "sourceIds": ["techcommunity-new-cs-2026"]
+    },
+    {
+      "sortKey": "2026-08-03",
+      "date": "August 3, 2026",
+      "event": "The GitHub Copilot harness becomes generally available in Copilot Studio, alongside the Copilot Chat and standard harnesses, with usage-based Copilot Credit billing that applies regardless of Microsoft 365 Copilot licensing.",
+      "significance": "Changes the runtime beneath Copilot Studio agents to the harness family used by Microsoft's coding tools, and decouples agent billing from Microsoft 365 Copilot licenses.",
+      "sourceIds": ["techcommunity-harness-2026", "andersjensen-harness-2026"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-10-28",
+      "date": "October 28, 2026",
+      "event": "Microsoft renames the harness the Microsoft Copilot harness, says it powers Copilot Code, Copilot Studio, the GitHub Copilot app, CLI and VS Code, and makes it available through Microsoft Foundry.",
+      "significance": "Gives Copilot Studio and Microsoft Foundry a common agent runtime.",
+      "sourceIds": ["ms-copilot-harness-2026", "techcommunity-harness-2026", "andersjensen-harness-2026"]
+    },
+    {
+      "sortKey": "2026-11-17",
+      "date": "November 17, 2026",
+      "event": "At Ignite 2026, Microsoft confirms the Microsoft Copilot harness as generally available in Copilot Studio, announces Agent Accounts for public preview in December 2026, and makes the Copilot Managed Runtime for apps generally available.",
+      "significance": "Repositions Copilot Studio as the build surface for agents, workflows and apps, including artifacts created in Copilot Cowork or Code.",
+      "sourceIds": ["ms-d365-ignite-2026", "ignite-bon-2026"]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "At Build 2025 (May 19, 2025) Microsoft stated that more than 230,000 organizations, including 90% of the Fortune 500, had used Copilot Studio to create and customize agents, and that customers had created more than 1 million custom agents across SharePoint and Copilot Studio in the preceding quarter.",
+      "confidence": "high",
+      "sourceIds": ["ms-m365-build-2025"]
+    },
+    {
+      "claim": "Copilot Studio's metering unit changed from messages to Copilot Credits on September 1, 2025 with no change in quantities or rates; as of November 2026 a capacity pack of 25,000 Copilot Credits cost US$200 per month (billed annually) and pay-as-you-go use cost US$0.01 per credit.",
+      "confidence": "high",
+      "sourceIds": ["mslearn-cs-billing-credits", "ms-licensing-cs-guidance", "topedia-credits-2025"]
+    },
+    {
+      "claim": "The Copilot Credit Pre-Purchase Plan is a one-year prepaid option in which each Copilot Credit Commit Unit is worth US$1 and converts to 100 Copilot Credits, with tiered discounts from 5% to 20%; unused units do not roll over.",
+      "confidence": "high",
+      "sourceIds": ["ms-licensing-cs-guidance"]
+    },
+    {
+      "claim": "Microsoft Agent 365, which governs agents including those built in Copilot Studio, became generally available on May 1, 2026 at US$15 per user per month standalone, and is included in Microsoft 365 E7 at US$99 per user per month.",
+      "confidence": "high",
+      "sourceIds": ["techcommunity-m365e7-2026", "register-e7-2026"]
+    },
+    {
+      "claim": "Microsoft's own Build 2025 posts conflict on the status of multi-agent orchestration in Copilot Studio: the Copilot Studio blog called it a private preview with a public preview coming soon, while the Microsoft 365 blog called it a public preview.",
+      "confidence": "medium",
+      "sourceIds": ["ms-cs-build-2025", "ms-m365-build-2025"]
+    },
+    {
+      "claim": "Agents on the harness introduced in August 2026 use usage-based Copilot Credit billing for all work regardless of Microsoft 365 Copilot licensing, whereas Microsoft 365 Copilot license holders using standard-harness agents in Copilot Chat, Teams or SharePoint are not charged for classic answers, generative answers or tenant graph grounding.",
+      "confidence": "high",
+      "sourceIds": ["techcommunity-harness-2026", "mslearn-cs-billing-credits"]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "ms-cs-march-2025",
+      "title": "What's new in Copilot Studio: March 2025",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/whats-new-in-copilot-studio-march-2025/",
+      "author": "Omar Aftab",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2025-03-31",
+      "sourceType": "official",
+      "note": "Fetched and re-read; dated March 31, 2025; states general availability of autonomous agents, generative orchestration GA for en-US agents, agent flows 'Generally available on March 31st', and MCP and deep reasoning in preview."
+    },
+    {
+      "id": "ms-cs-build-2025",
+      "title": "Multi-agent orchestration, maker controls, and more: Microsoft Copilot Studio announcements at Microsoft Build 2025",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/multi-agent-orchestration-maker-controls-and-more-microsoft-copilot-studio-announcements-at-microsoft-build-2025/",
+      "author": "Lili Cheng",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2025-05-19",
+      "sourceType": "official",
+      "note": "Fetched; dated May 19, 2025; states MCP 'generally available', publishing to Copilot and SharePoint channel GA, bring-your-own Foundry models, multi-agent orchestration 'in private preview with a public preview coming soon', computer use via Frontier program with a 500,000-message threshold. The live page (edited September 2026) uses the later 'Microsoft Foundry' name and drops the private-preview and 500,000-message wording. Fact-check: both phrases and the 'Azure AI Foundry' name confirmed in the archive.org capture of May 19, 2025 (17:11 UTC)."
+    },
+    {
+      "id": "ms-m365-build-2025",
+      "title": "Introducing Microsoft 365 Copilot Tuning, multi-agent orchestration, and more from Microsoft Build 2025",
+      "url": "https://microsoft.com/en-us/microsoft-365/blog/2025/05/19/introducing-microsoft-365-copilot-tuning-multi-agent-orchestration-and-more-from-microsoft-build-2025/",
+      "author": "Jared Spataro",
+      "publisher": "Microsoft 365 Blog",
+      "date": "2025-05-19",
+      "sourceType": "official",
+      "note": "Fetched; states more than 230,000 organizations including 90% of the Fortune 500 use Copilot Studio, more than 1 million custom agents created last quarter, and multi-agent orchestration 'In public preview'."
+    },
+    {
+      "id": "venturebeat-multiagent-2025",
+      "title": "Microsoft just taught its AI agents to talk to each other—and it could transform how we work",
+      "url": "https://venturebeat.com/ai/microsoft-just-taught-its-ai-agents-to-talk-to-each-other-and-it-could-transform-how-we-work",
+      "author": "Michael Nuñez",
+      "publisher": "VentureBeat",
+      "date": "2025-05-19",
+      "sourceType": "press",
+      "note": "Fetched; dated May 19, 2025; corroborates multi-agent systems and computer use through the Frontier program for customers with 500,000+ Copilot Studio messages in a U.S. environment. Fact-check: live page returned HTTP 429; re-read the archive.org capture of May 28, 2025, which carries the May 19, 2025 date and the 500,000-message condition."
+    },
+    {
+      "id": "mslearn-cs-billing-credits",
+      "title": "Standard harness licensing - Microsoft Copilot Studio",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/billing-licensing",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-04",
+      "sourceType": "official",
+      "note": "Fetched (ms.date 2026-11-04); states 'Starting on September 1, 2025, the common currency for agents changed from messages to Copilot Credits. There's no change in the quantity per prepaid pack or to the pay-as-you-go rate', and describes non-billed usage for Microsoft 365 Copilot license holders."
+    },
+    {
+      "id": "topedia-credits-2025",
+      "title": "Messages in Copilot Studio are now Copilot Credits",
+      "url": "https://blog.topedia.com/2025/09/messages-in-copilot-studio-are-now-copilot-credits/",
+      "author": "Tobias Asböck",
+      "publisher": "Topedia Blog",
+      "date": "2025-09-02",
+      "sourceType": "community",
+      "note": "Fetched; dated September 2, 2025; reports the rename on September 1 citing the September 2025 Copilot Studio licensing guide, with pricing unchanged at 200 USD per pack per month."
+    },
+    {
+      "id": "ms-licensing-cs-guidance",
+      "title": "Microsoft Copilot Studio (licensing guidance)",
+      "url": "https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio",
+      "publisher": "Microsoft Licensing Resources",
+      "date": "2026",
+      "sourceType": "official",
+      "note": "Fetched November 2026; page undated. States '1 capacity pack = 25,000 Copilot Credits', '$200 per pack/month (Billed annually)', '$0.01/Copilot Credit', and that each CCCU is worth $1 and converts to 100 Copilot Credits with 5% to 20% tier discounts."
+    },
+    {
+      "id": "ignite-bon-2025",
+      "title": "Microsoft Ignite 2025 Book of News",
+      "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+      "publisher": "Microsoft News",
+      "date": "2025-11-18",
+      "sourceType": "conference",
+      "note": "Fetched (first two-thirds read); Agent 365 'available now in Microsoft 365 admin center with the Frontier program'; Copilot Studio agent evaluations and computer use in preview, real-time monitoring generally available."
+    },
+    {
+      "id": "constellation-agent365-2025",
+      "title": "Microsoft launches Agent 365, a parade of AI agents at Ignite 2025",
+      "url": "https://www.constellationr.com/blog-news/insights/microsoft-launches-agent-365-parade-ai-agents-ignite-2025",
+      "author": "Larry Dignan",
+      "publisher": "Constellation Research",
+      "date": "2025-11-18",
+      "sourceType": "analyst",
+      "note": "Fetched; dated November 18, 2025; describes Agent 365 as 'the control plane for native and third party AI agents', available through the Frontier program, and states Copilot Studio agents each get an Entra Agent ID. Fact-check: live page returned HTTP 403; re-read the archive.org capture of December 15, 2025, dated Nov 18, 2025, byline Larry Dignan."
+    },
+    {
+      "id": "ms-cs-nov-2025",
+      "title": "What's new in Microsoft Copilot Studio: November 2025",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/whats-new-in-microsoft-copilot-studio-november-2025/",
+      "author": "Nitasha Chopra",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2025-12-15",
+      "sourceType": "official",
+      "note": "Fetched; published December 15, 2025; describes the one-click upgrade path from Agent Builder in Microsoft 365 Copilot and the generally available 'Copy to Copilot Studio' action."
+    },
+    {
+      "id": "directions-ignite-2025",
+      "title": "Microsoft Ignite 2025: Ten Things You Need to Know",
+      "url": "https://www.directionsonmicrosoft.com/microsoft-ignite-2025-ten-things-you-need-to-know/",
+      "author": "Mary Jo Foley",
+      "publisher": "Directions on Microsoft",
+      "date": "2025-11-18",
+      "sourceType": "analyst",
+      "note": "Fetched; dated November 18, 2025; reports the metered Agent Factory plan across Foundry and Copilot Studio, Claude access across the Copilot family including Copilot Studio, and Microsoft Foundry as 'the rebranded Azure Foundry'."
+    },
+    {
+      "id": "mslearn-cs-whatsnew",
+      "title": "What's new in Copilot Studio",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-04",
+      "sourceType": "official",
+      "note": "Fetched (updated 2026-11-12); monthly entries confirm GPT-5 Chat GA on November 24, 2025, VS Code extension GA (January 2026), agent evaluations and Claude models GA (March 2026), A2A GA (April 2026), and October 2026 previews of the Customer Conversation harness, agent accounts, triggers, MCP/A2A channels and Foundry-hosted connected agents."
+    },
+    {
+      "id": "techcommunity-cua-ga-2026",
+      "title": "Computer-using agents in Microsoft Copilot Studio are now generally available",
+      "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/computer-using-agents-in-microsoft-copilot-studio-are-now-generally-available/4519427",
+      "publisher": "Microsoft Tech Community (Copilot Studio Blog)",
+      "date": "2026-05-13",
+      "sourceType": "official",
+      "note": "Fetched; dated May 13, 2026; states computer use 'is now generally available' and expanded to all commercial geographies in Power Platform."
+    },
+    {
+      "id": "techcommunity-m365e7-2026",
+      "title": "Microsoft 365 E7 and Agent 365 are now generally available",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295",
+      "publisher": "Microsoft Tech Community (Microsoft 365 Blog)",
+      "date": "2026-05-01",
+      "sourceType": "official",
+      "note": "Fetched; dated May 1, 2026; states 'Today also marks the general availability of Microsoft Agent 365', US$15 per user per month standalone, and E7 at US$99 per user per month."
+    },
+    {
+      "id": "register-e7-2026",
+      "title": "Microsoft 365 confirms new premium tier, stuffed with AI and few discounts",
+      "url": "https://www.theregister.com/2026/03/09/microsoft_adds_a_premium_tier/",
+      "author": "Richard Speed",
+      "publisher": "The Register",
+      "date": "2026-03-09",
+      "sourceType": "press",
+      "note": "Fetched; dated March 9, 2026; reports Agent 365 at US$15 due for GA on May 1 and quotes Gartner calling it 'a work in progress with limited net new functionality to justify its $15 pupm price point'."
+    },
+    {
+      "id": "techcommunity-new-cs-2026",
+      "title": "Meet the new Copilot Studio: rebuilt for more complex, multi-step work",
+      "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/meet-the-new-copilot-studio-rebuilt-for-more-complex-multi-step-work/4526488",
+      "author": "Ben Appleby",
+      "publisher": "Microsoft Tech Community (Copilot Studio Blog)",
+      "date": "2026-06-09",
+      "sourceType": "official",
+      "note": "Fetched; dated June 9, 2026 (updated June 17); orchestrator 'Built on a new coding harness and CLI layer'; skills importable from GitHub Copilot or Claude Code; note states features first described as GA 'are currently in public preview'."
+    },
+    {
+      "id": "techcommunity-harness-2026",
+      "title": "More powerful agents and workflows for autonomous business processes: Introducing a new harness for Copilot Studio",
+      "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/more-powerful-agents-and-workflows-for-autonomous-business-processes-introducing/4542969",
+      "author": "Ryan Cunningham",
+      "publisher": "Microsoft Tech Community (Copilot Studio Blog)",
+      "date": "2026-08-03",
+      "sourceType": "official",
+      "note": "Fetched; dated August 3, 2026 (updated November 3); 'The GitHub Copilot harness is generally available now'; names Copilot Chat, Standard and GitHub Copilot harnesses; usage-based billing 'regardless of Microsoft 365 Copilot licensing'."
+    },
+    {
+      "id": "andersjensen-harness-2026",
+      "title": "The new Copilot Studio explained (Microsoft Copilot harness)",
+      "url": "https://www.andersjensen.org/en/articles/new-copilot-studio-explained/",
+      "author": "Anders Jensen",
+      "publisher": "Anders Jensen (independent)",
+      "date": "2026-08-12",
+      "sourceType": "community",
+      "note": "Fetched; corroborates August 3, 2026 GA under the GitHub Copilot harness name, credits charged during authoring and testing, and agents created before August 3 moving to credit billing on September 1, 2026."
+    },
+    {
+      "id": "ms-copilot-harness-2026",
+      "title": "Introducing the Microsoft Copilot harness: Unlocking the potential of truly multi-model agentic work",
+      "url": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/",
+      "author": "Tina Schuchman; Vladimir Fedorov",
+      "publisher": "The Official Microsoft Blog",
+      "date": "2026-10-28",
+      "sourceType": "official",
+      "note": "Fetched; dated October 28, 2026; harness 'powers Copilot Code, Copilot Studio, the GitHub Copilot app, the CLI, VS Code, and more', made available through Microsoft Foundry, '20+ frontier models plus bring your own key'."
+    },
+    {
+      "id": "mslearn-cs-harnesses",
+      "title": "Harnesses in Copilot Studio",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-13",
+      "sourceType": "official",
+      "note": "Fetched (ms.date 2026-11-13); defines the Microsoft Copilot, Customer Conversation and standard harnesses, file creation, skills and memory on the Copilot harness, and the standard harness for rule-based agents and agent flows."
+    },
+    {
+      "id": "ms-d365-ignite-2026",
+      "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+      "author": "Jeff Teper",
+      "publisher": "Microsoft Dynamics 365 Blog",
+      "date": "2026-11-17",
+      "sourceType": "official",
+      "note": "Fetched twice; dated November 17, 2026; quotes Copilot Studio as 'the place to build and automate complete business processes across agents, workflows, and apps', 'new Microsoft Copilot harness (generally available)', and Agent Accounts 'entering public preview in December 2026'."
+    },
+    {
+      "id": "ignite-bon-2026",
+      "title": "Microsoft Ignite 2026 | Book of News",
+      "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+      "publisher": "Microsoft News",
+      "date": "2026-11-17",
+      "sourceType": "conference",
+      "note": "Fetched in full (two passes); Copilot Managed Runtime 'now generally available', local Copilot Studio agent and workflow building as a first iteration, Agent 365 Cost Management in preview covering Copilot Studio, Windows 365 for Agents in the standard harness with Copilot-harness preview in December."
+    },
+    {
+      "id": "build-2026-live",
+      "title": "Microsoft Build Live",
+      "url": "https://news.microsoft.com/build-2026-live-blog/microsoft-build-2026-live/",
+      "publisher": "Microsoft News",
+      "date": "2026-06-02",
+      "sourceType": "conference",
+      "note": "Fetched; gives Build 2026 dates as June 2-3, 2026 (San Francisco and online) and states Microsoft IQ is accessible 'across GitHub Copilot, Microsoft Foundry and Copilot Studio'."
+    }
+  ]
+}

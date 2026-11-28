@@ -1,0 +1,313 @@
+{
+  "stream": 8,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "and, by 2025, to agent-style generation of application UI and actions.",
+      "replace": "and, by 2025, to agent-style generation of application UI and actions.\n\nFrom late 2025 the platform's AI layer was reorganized around agents, the Model Context Protocol (MCP) and a single consumption currency. A Dataverse MCP server, in public preview from May 2025, was declared generally available at Ignite in November 2025, alongside a preview Power Apps MCP server and a vibe-coding app builder at vibe.powerapps.com [mscopilot-dataverse-multiagent-2025][ignite-bon-2025][ms-newpowerapps-ignite-2025]. Microsoft phased out AI Builder's own credits in favor of Copilot Credits between November 1, 2025 and November 1, 2026, while AI Builder features continued to run [mslearn-aib-credits-end]. In October 2026 Microsoft announced that vibe.powerapps.com and the App Builder agent in Microsoft 365 Copilot would retire on November 30, 2026, naming Copilot Cowork and Copilot Studio as the primary experiences for creating apps from natural language, and on November 17, 2026 app creation on the Copilot Managed Runtime reached general availability [mc-appbuilder-retire-2026][mc-cmr-ga-2026][ms-d365-ignite-2026]."
+    },
+    {
+      "target": "section:Generative pages and generative actions (2025)",
+      "find": "In parallel, Copilot Studio's 2025 release wave 1 introduced generative actions (also framed as generative orchestration), in which the AI",
+      "replace": "In parallel, generative orchestration matured in Copilot Studio. Generative actions had first appeared in limited preview at Build in May 2023 [ms-build-2023], and generative orchestration reached general availability for English (en-US) agents on March 31, 2025 [ms-cs-march-2025]. In this mode the AI"
+    },
+    {
+      "target": "timeline:2025-05-19:Generative pages in Power Apps are first",
+      "find": "Generative actions (generative orchestration) surface in Copilot Studio's 2025 release wave 1.",
+      "replace": "Separately, generative orchestration in Copilot Studio (generative actions had been in limited preview since May 2023) reached general availability for English agents on March 31, 2025."
+    },
+    {
+      "target": "keyFact:13",
+      "find": "appeared as a Copilot Studio capability in the 2025 release wave 1.",
+      "replace": "is described as a Copilot Studio capability in the 2025 release wave 1 plan."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "MCP, prompts and agents across the platform (2025-2026)",
+      "after": "Generative pages and generative actions (2025)",
+      "body": "In 2025 Microsoft began exposing Power Platform data and apps to AI agents through the Model Context Protocol (MCP), an open standard for connecting models to tools and data. On May 20, 2025 Nirav Shah, corporate vice president for Dataverse, announced a Dataverse MCP Server in public preview that made Dataverse data queryable by Copilot Studio agents [mscopilot-dataverse-multiagent-2025]. In a July 7, 2025 follow-up post, Julie Koesmarno described the server as a preview capability, 'not yet production-ready', that could be used from Microsoft Copilot Studio, Claude desktop or GitHub Copilot in Visual Studio Code, and announced a private preview of a remote server with fuller table operations from the end of that month [ms-dataverse-mcp-2025]. At Ignite in November 2025 the Book of News declared the Dataverse MCP Server generally available and introduced a Power Apps MCP Server in preview [ignite-bon-2025]; through it, Microsoft said, agents could call capabilities built into apps such as submitting approvals, filling out forms, retrieving records or requesting user input [ignite-bon-2025][siliconangle-powerplatform-2025], and Ryan Cunningham cited 'intelligent form filling' as an example [ms-newpowerapps-ignite-2025].\n\nThe same approach opened the platform's generative tools to third-party coding agents. Building and editing generative pages for model-driven apps from external code-generation tools such as GitHub Copilot or Claude Code, connected to a Dataverse environment, entered public preview in United States regions on February 25, 2026 and reached general availability on April 2, 2026; the external-tool route was supported in all regions while the in-app 'Describe a page' option remained limited to the United States [mc-genpages-external-2026]. Microsoft's October/November 2026 feature update listed public previews of GitHub-integrated agentic authoring of canvas apps in Power Apps studio, billed through GitHub, of generative pages that call Dataverse custom APIs, and of business apps in Work IQ, which let users find and update model-driven app data through natural-language conversation without opening the app [ms-pp-oct-2026].\n\nAI-generated values also moved into the data layer. Prompt columns let makers define a prompt over other columns of a Dataverse table and store the generated classifications, summaries or recommendations in the table for apps, flows, reports and agents to use. Microsoft announced their general availability on July 29, 2026, after a public preview from 2025, and said filtering which records a prompt runs on reduced AI Builder or Copilot credit consumption [ms-prompt-columns-ga-2026]."
+    },
+    {
+      "heading": "From AI Builder credits to Copilot Credits",
+      "after": "MCP, prompts and agents across the platform (2025-2026)",
+      "body": "AI Builder had been sold since 2019 as a separately priced capacity add-on [wayback-aibuilder-2019], and its credits were also seeded into premium Power Apps, Power Automate and Dynamics 365 licenses. In October 2025 Microsoft announced a progressive end of AI Builder credits [mslearn-aib-credits-end]. On November 1, 2025 AI Builder capacity add-ons were withdrawn from sale to customers that did not already hold them. On November 1, 2026 the add-ons reached end of life and future premium licenses stopped carrying seeded AI Builder credits, although existing seeded credits and active add-ons were honored to the end of their contract terms [mslearn-aib-credits-end].\n\nMicrosoft stated that the change did not affect AI Builder features, which continued to be supported in all contexts using Copilot Credits, the currency already used by Copilot Studio. There was no automatic conversion between the two currencies: environments consumed AI Builder credits first and then Copilot Credits, and blocked AI Builder features when neither was available. Microsoft also regrouped AI Builder workloads into capability tiers (Basic, Standard, Premium and Content Processing), mapping, for example, sentiment analysis to the Basic tier and entity extraction to the Standard tier [mslearn-aib-credits-end]. For new purchases the transition ended AI Builder's separate metering, while its features remained available across the platform."
+    },
+    {
+      "heading": "App generation moves into Copilot (2025-2026)",
+      "after": "From AI Builder credits to Copilot Credits",
+      "body": "Natural-language app generation spread beyond Power Apps in late 2025. On October 28, 2025, Charles Lamanna announced App Builder, an agent in Microsoft 365 Copilot that created and deployed apps such as dashboards, charts, calculators and lists 'in minutes, no database setup required', storing data in Microsoft Lists, together with a Workflows agent built on the same infrastructure as Copilot Studio's agent flows; both were offered to customers in the Frontier early-access program [ms-m365-appbuilder-2025]. At Ignite on November 18, 2025, Ryan Cunningham introduced 'the new Power Apps', a developer experience at vibe.powerapps.com that he said combined 'the speed and simplicity of vibe coding' with the enterprise scalability of Power Platform; SiliconANGLE described a preview maker workspace that brought planning, data modeling and application design into one AI-powered canvas [ms-newpowerapps-ignite-2025][siliconangle-powerplatform-2025].\n\nBoth experiences were short-lived. A Message Center notice published on October 12, 2026 announced the retirement of the App Builder agent and vibe.powerapps.com on November 30, 2026. Apps in Copilot Cowork had reached Frontier customers on September 8, 2026, a public preview of apps in Copilot Studio began in early October, and new app creation in the retiring tools stopped in mid-October, when in-product migration became available. Microsoft said Copilot Cowork and Copilot Studio would 'become the primary experiences for creating apps using natural language' [mc-appbuilder-retire-2026].\n\nAt Ignite on November 17, 2026, Microsoft declared app creation generally available on the Copilot Managed Runtime [ms-d365-ignite-2026][ms-copilot-ignite-2026]. The runtime, an IT-governed platform for running code inside the Microsoft 365 tenant boundary, had entered public preview in September 2026 and supported apps created in Copilot Cowork, Copilot Studio, Copilot Code and a command-line tool, with worldwide rollout scheduled from mid-November to mid-December 2026. Users with a Power Apps Premium license could run such apps without a spending policy; for others, administrators set Copilot Credit spending policies, with Microsoft suggesting 100 credits (US$1) per user per month for typical use [mc-cmr-ga-2026]. Within about a year Microsoft had launched a Power Apps-branded vibe-coding site and scheduled its retirement, while generative pages and the established canvas and model-driven app types continued to receive AI features inside Power Apps [ms-pp-oct-2026]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2025-05-20",
+      "date": "May 20, 2025",
+      "event": "Microsoft announces the Dataverse MCP Server in public preview for Copilot Studio agents. A July 7, 2025 follow-up post shows it working with Claude desktop and GitHub Copilot in VS Code and announces a private preview of a remote server and table-management tools from the end of July.",
+      "significance": "First step in exposing Dataverse to AI agents, including third-party ones, through the Model Context Protocol.",
+      "sourceIds": ["mscopilot-dataverse-multiagent-2025", "ms-dataverse-mcp-2025"]
+    },
+    {
+      "sortKey": "2025-10-28",
+      "date": "October 28, 2025",
+      "event": "App Builder and Workflows agents become available in Microsoft 365 Copilot for Frontier program customers, generating apps backed by Microsoft Lists and flows built on Copilot Studio's agent-flow infrastructure.",
+      "significance": "Brings natural-language app and flow creation into Microsoft 365 Copilot, outside the Power Apps and Power Automate makers' studios.",
+      "sourceIds": ["ms-m365-appbuilder-2025"]
+    },
+    {
+      "sortKey": "2025-11-01",
+      "date": "November 1, 2025",
+      "event": "AI Builder capacity add-ons reach end of sale for new add-on customers, the first stage of the end of AI Builder credits announced in October 2025.",
+      "significance": "Starts the move of AI Builder consumption onto Copilot Credits.",
+      "sourceIds": ["mslearn-aib-credits-end"]
+    },
+    {
+      "sortKey": "2025-11-18",
+      "date": "November 18, 2025",
+      "event": "At Ignite 2025, Microsoft introduces 'the new Power Apps' at vibe.powerapps.com, a Power Apps MCP Server in preview, and general availability of the Dataverse MCP Server.",
+      "significance": "Combines vibe-coding app generation with MCP access to Power Platform apps and data.",
+      "sourceIds": ["ms-newpowerapps-ignite-2025", "ignite-bon-2025", "siliconangle-powerplatform-2025"]
+    },
+    {
+      "sortKey": "2026-04-02",
+      "date": "April 2, 2026",
+      "event": "Building and editing generative pages from external code-generation tools such as GitHub Copilot and Claude Code reaches general availability, after a U.S. public preview from February 25, 2026.",
+      "significance": "Opens generative pages to third-party coding agents in every region, while in-app page generation stays U.S.-only.",
+      "sourceIds": ["mc-genpages-external-2026"]
+    },
+    {
+      "sortKey": "2026-07-29",
+      "date": "July 29, 2026",
+      "event": "Prompt columns in Microsoft Dataverse reach general availability, storing the output of natural-language prompts over table data as persisted column values.",
+      "significance": "Persists AI-generated values in Dataverse, where apps, flows, reports and agents can reuse them.",
+      "sourceIds": ["ms-prompt-columns-ga-2026"]
+    },
+    {
+      "sortKey": "2026-10-12",
+      "date": "October 12, 2026",
+      "event": "Microsoft announces (MC1505609) that the App Builder agent and vibe.powerapps.com will retire on November 30, 2026, with Copilot Cowork and Copilot Studio as the replacements for natural-language app creation.",
+      "significance": "Ends Power Apps' standalone vibe-coding experience less than a year after its launch.",
+      "sourceIds": ["mc-appbuilder-retire-2026"]
+    },
+    {
+      "sortKey": "2026-11-01",
+      "date": "November 1, 2026",
+      "event": "AI Builder capacity add-ons reach end of life and new premium licenses stop carrying seeded AI Builder credits; existing entitlements are honored to the end of their terms.",
+      "significance": "Completes the switch of AI Builder to Copilot Credits for new purchases.",
+      "sourceIds": ["mslearn-aib-credits-end"]
+    },
+    {
+      "sortKey": "2026-11-17",
+      "date": "November 17, 2026",
+      "event": "At Ignite 2026, app creation becomes generally available on the Copilot Managed Runtime, hosting apps built in Copilot Cowork, Copilot Studio, Copilot Code and a CLI inside the tenant.",
+      "significance": "Makes Microsoft's Copilot products, governed through Power Platform environments and Copilot Credits, the main route for generating apps from natural language.",
+      "sourceIds": ["ms-d365-ignite-2026", "mc-cmr-ga-2026", "ms-copilot-ignite-2026"],
+      "highlight": true
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "Generative actions first appeared in Power Virtual Agents in limited preview at Build on May 23, 2023, and generative orchestration reached general availability in Copilot Studio for English (en-US) agents on March 31, 2025.",
+      "confidence": "high",
+      "sourceIds": ["ms-build-2023", "ms-cs-march-2025"]
+    },
+    {
+      "claim": "AI Builder credits ended in two stages: AI Builder capacity add-ons reached end of sale for new add-on customers on November 1, 2025, and add-ons and seeded credits in new premium licenses reached end of life on November 1, 2026. AI Builder features continued to run on Copilot Credits, with no automatic conversion between the currencies.",
+      "confidence": "high",
+      "sourceIds": ["mslearn-aib-credits-end"]
+    },
+    {
+      "claim": "The Dataverse MCP Server entered public preview on May 20, 2025 and was declared generally available in the Ignite 2025 Book of News (November 18, 2025).",
+      "confidence": "high",
+      "sourceIds": ["mscopilot-dataverse-multiagent-2025", "ignite-bon-2025"]
+    },
+    {
+      "claim": "Generative pages built from external code-generation tools (such as GitHub Copilot or Claude Code) reached general availability on April 2, 2026 in all regions; the in-app 'Describe a page' option remained available only in the United States.",
+      "confidence": "high",
+      "sourceIds": ["mc-genpages-external-2026"]
+    },
+    {
+      "claim": "For apps on the Copilot Managed Runtime (generally available from November 2026), Microsoft said a spending policy of 100 Copilot Credits (US$1) per user per month covered typical use, and that users with a Power Apps Premium license could run apps without a spending policy.",
+      "confidence": "high",
+      "sourceIds": ["mc-cmr-ga-2026"]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "ms-build-2023",
+      "title": "Reinvent your AI assistants with generative answers, actions, and more in Microsoft Power Virtual Agents",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/reinvent-your-ai-assistants-with-generative-answers-actions-and-more-in-microsoft-power-virtual-agents/",
+      "author": "Omar Aftab",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2023-05-23",
+      "sourceType": "official",
+      "note": "Fetched; dated May 23, 2023; lists 'New Generative Actions capabilities—Limited preview'. Same source the conversational-ai page cites."
+    },
+    {
+      "id": "ms-cs-march-2025",
+      "title": "What's new in Copilot Studio: March 2025",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/whats-new-in-copilot-studio-march-2025/",
+      "author": "Omar Aftab",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2025-03-31",
+      "sourceType": "official",
+      "note": "Fetched; dated March 31, 2025; states generative orchestration is 'now available in general availability for English (en-US) agents'."
+    },
+    {
+      "id": "mscopilot-dataverse-multiagent-2025",
+      "title": "Announcing new Microsoft Dataverse capabilities for multi-agent operations",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/announcing-new-microsoft-dataverse-capabilities-for-multi-agent-operations/",
+      "author": "Nirav Shah",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2025-05-20",
+      "sourceType": "official",
+      "note": "Added by fact-check. Fetched; dated May 20, 2025, byline Nirav Shah, Corporate Vice President, Dataverse; states 'The Dataverse Model Context Protocol (MCP) server, now in public preview'. Microsoft's MC1187276 GA notice also says the server 'has been available in preview since May 2025'. Same source dataverse.json cites for this event."
+    },
+    {
+      "id": "ms-dataverse-mcp-2025",
+      "title": "Dataverse MCP Server: A Game Changer for AI-Driven Workflows",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/07/07/dataverse-mcp/",
+      "author": "Julie Koesmarno",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-07-07",
+      "sourceType": "official",
+      "note": "Fetched; dated July 7, 2025; 'This is a preview capability', 'not yet production-ready', usable from Copilot Studio, Claude desktop or GitHub Copilot in VS Code; private preview of remote server 'Starting end of July'."
+    },
+    {
+      "id": "ignite-bon-2025",
+      "title": "Microsoft Ignite 2025 Book of News",
+      "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+      "publisher": "Microsoft News",
+      "date": "2025-11-18",
+      "sourceType": "conference",
+      "note": "Fetched; 'Dataverse Model Context Protocol (MCP) Server, now generally available'; 'The new Power Apps Model Context Protocol (MCP) Server, in preview'; new maker workspace in preview."
+    },
+    {
+      "id": "ms-newpowerapps-ignite-2025",
+      "title": "Inside the new Power Apps: The future of app development",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/11/18/inside-the-new-power-apps-the-future-of-app-development/",
+      "author": "Ryan Cunningham",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-11-18",
+      "sourceType": "official",
+      "note": "Fetched; dated November 18, 2025; describes 'a completely new developer experience at vibe.powerapps.com' combining vibe coding with Power Platform scale, and agents using app capabilities through the Power Apps MCP Server."
+    },
+    {
+      "id": "siliconangle-powerplatform-2025",
+      "title": "Microsoft Power Platform get new agentic and governance capabilities",
+      "url": "https://siliconangle.com/2025/11/18/microsoft-power-platform-get-new-agentic-governance-capabilities/",
+      "author": "Paul Gillin",
+      "publisher": "SiliconANGLE",
+      "date": "2025-11-18",
+      "sourceType": "press",
+      "note": "Fetched; dated November 18, 2025; corroborates the preview maker workspace generating multi-page apps and the preview Power Apps MCP Server."
+    },
+    {
+      "id": "ms-m365-appbuilder-2025",
+      "title": "Microsoft 365 Copilot now enables you to build apps and workflows",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/10/28/microsoft-365-copilot-now-enables-you-to-build-apps-and-workflows/",
+      "author": "Charles Lamanna",
+      "publisher": "Microsoft 365 Blog",
+      "date": "2025-10-28",
+      "sourceType": "official",
+      "note": "Fetched; dated October 28, 2025; App Builder creates apps 'in minutes, no database setup required' with Microsoft Lists; App Builder and Workflows available to Frontier program customers; Workflows 'built on the same infrastructure that powers Agent Flows'."
+    },
+    {
+      "id": "mslearn-aib-credits-end",
+      "title": "End of AI Builder credits",
+      "url": "https://learn.microsoft.com/en-us/ai-builder/endofaibcredits",
+      "publisher": "Microsoft Learn",
+      "date": "2026-10-02",
+      "sourceType": "official",
+      "note": "Fetched (ms.date 2026-10-02); 'In October 2025, Microsoft announced a progressive end of AI Builder credits'; calendar table for 11/01/2025 and 11/01/2026; features 'continue to be supported in all contexts, using Copilot Credits'; no automatic conversion; Basic/Standard/Premium/Content Processing tiers."
+    },
+    {
+      "id": "mc-genpages-external-2026",
+      "title": "MC1268500 - Power Apps: Build generative pages using external code generation tools",
+      "url": "https://mc.merill.net/message/MC1268500",
+      "publisher": "Microsoft 365 Message Center (mirrored by mc.merill.net)",
+      "date": "2026-04-02",
+      "sourceType": "primary-archive",
+      "note": "Fetched; message text gives public preview in US regions on February 25, 2026 and general availability on April 2, 2026, with external tools usable in any region and 'Describe a page' US-only."
+    },
+    {
+      "id": "ms-prompt-columns-ga-2026",
+      "title": "Prompt Columns in GA: Turning Business Apps Data into Persisted AI Insights",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/07/29/prompt-columns-july2026/",
+      "author": "Vaishanavi Mirapurkar",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-07-29",
+      "sourceType": "official",
+      "note": "Fetched; dated July 29, 2026; 'Prompt Columns in Microsoft Dataverse is now Generally Available'; links a public-preview post from August 2025; filtering reduces 'AIB or Copilot credit consumption'."
+    },
+    {
+      "id": "ms-pp-oct-2026",
+      "title": "What's new in Power Platform: October/November 2026 feature update",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-october-2026-feature-update/",
+      "author": "Tiffany Treacy",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-11-10",
+      "sourceType": "official",
+      "note": "Fetched (first two of three parts); lists public previews of GitHub-integrated agentic authoring of canvas apps, generative pages calling Dataverse custom APIs, and business apps in Work IQ, plus a 'Migrate apps created from Power Apps Vibe' article."
+    },
+    {
+      "id": "mc-appbuilder-retire-2026",
+      "title": "MC1505609: Microsoft 365 Copilot and Power Apps: Retirement of App Builder agent and vibe.powerapps.com",
+      "url": "https://msmessagecenter.com/MC1505609/",
+      "publisher": "Microsoft 365 Message Center (mirrored by msmessagecenter.com)",
+      "date": "2026-10-12",
+      "sourceType": "primary-archive",
+      "note": "Fetched; published 2026-10-12; timeline of September 8, early October, mid-October and November 30, 2026 retirement; Copilot Cowork and Copilot Studio 'will become the primary experiences for creating apps using natural language'."
+    },
+    {
+      "id": "mc-cmr-ga-2026",
+      "title": "MC1558033 - Microsoft 365 Copilot: Copilot Managed Runtime expands app building at general availability",
+      "url": "https://mc.merill.net/message/MC1558033",
+      "publisher": "Microsoft 365 Message Center (mirrored by mc.merill.net)",
+      "date": "2026-11-17",
+      "sourceType": "primary-archive",
+      "note": "Fetched; published November 17, 2026; public preview since September 2026, GA rollout mid-November to mid-December 2026, app creation in Copilot Cowork, Copilot Studio, Copilot Code and CLI; 100 credits (US$1) per user per month; Power Apps Premium users need no spending policy."
+    },
+    {
+      "id": "ms-copilot-ignite-2026",
+      "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+      "author": "Jared Spataro",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2026-11-17",
+      "sourceType": "official",
+      "note": "Fetched; dated November 17, 2026; 'Copilot Managed Runtime for securely hosting and managing apps is now generally available'."
+    },
+    {
+      "id": "ms-d365-ignite-2026",
+      "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+      "author": "Jeff Teper",
+      "publisher": "Microsoft Dynamics 365 Blog",
+      "date": "2026-11-17",
+      "sourceType": "official",
+      "note": "Fetched; dated November 17, 2026; 'starting today, app creation is generally available and runs on the Copilot Managed Runtime'."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "section:Generative pages and generative actions (2025)",
+      "original": "In parallel, Copilot Studio's 2025 release wave 1 introduced generative actions (also framed as generative orchestration)",
+      "corrected": "Generative actions had first appeared in limited preview at Build in May 2023, and generative orchestration reached general availability for English (en-US) agents on March 31, 2025.",
+      "reason": "The capability was not introduced in the 2025 release wave 1: Microsoft's May 23, 2023 Build post lists generative actions in limited preview, and the March 31, 2025 Copilot Studio roundup states generative orchestration's GA for en-US agents."
+    },
+    {
+      "field": "timeline:2025-05-19",
+      "original": "Generative actions (generative orchestration) surface in Copilot Studio's 2025 release wave 1.",
+      "corrected": "Separately, generative orchestration in Copilot Studio (generative actions had been in limited preview since May 2023) reached general availability for English agents on March 31, 2025.",
+      "reason": "Same as above; the event implied a 2025 debut and gave no date. Sources: ms-build-2023, ms-cs-march-2025."
+    },
+    {
+      "field": "keyFacts[13]",
+      "original": "appeared as a Copilot Studio capability in the 2025 release wave 1.",
+      "corrected": "is described as a Copilot Studio capability in the 2025 release wave 1 plan.",
+      "reason": "Narrowed the claim to what its cited release-plan source supports; the dated history is in a new key fact citing ms-build-2023 and ms-cs-march-2025."
+    }
+  ]
+}

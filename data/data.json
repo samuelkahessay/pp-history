@@ -5769,7 +5769,7 @@
   {
    "stream": "Conversational AI in Power Platform: Power Virtual Agents to Microsoft Copilot Studio",
    "title": "History of Conversational AI in Microsoft Power Platform: Power Virtual Agents and Microsoft Copilot Studio",
-   "summary": "Conversational AI became a first-class member of the Microsoft Power Platform with Power Virtual Agents (PVA), a low-code/no-code chatbot builder that Microsoft announced in public preview at the Ignite conference on November 4, 2019 and released to general availability on December 2, 2019. PVA joined Power Apps, Power BI and the newly renamed Power Automate (previously Microsoft Flow) as the fourth pillar of the platform, and was pitched as letting \"subject matter experts\" in customer service, HR, sales and other functions build conversational agents through a guided graphical interface without writing code or requiring data scientists.\n\nTechnically, Power Virtual Agents was not a from-scratch product but a low-code layer over Microsoft's existing professional bot stack: it was built on the Azure Bot Framework and Azure Bot Service, used Azure Cognitive Services (including LUIS-style natural-language understanding and QnA Maker) for intent and entity recognition, and integrated with Power Automate connectors to take actions in external systems. Microsoft emphasized a \"no cliffs\" philosophy in which makers could start no-code and later extend bots with pro-code Bot Framework skills and Azure, rather than abandoning the platform.\n\nOver 2020-2022 the product matured and broadened its reach. A free edition embedded in Microsoft Teams entered public preview on September 22, 2020, letting employees build internal bots without a separate subscription, backed by Dataverse for Teams; solution export/import and other application-lifecycle features followed in later release waves.\n\nThe generative-AI era transformed the product in 2023. On March 16, 2023 Microsoft introduced \"Copilot in Power Virtual Agents\" (natural-language bot authoring) and a \"boost conversations\"/generative-answers capability that used the Azure OpenAI Service and OpenAI GPT models to answer questions from a website without hand-built topics; generative answers reached public preview on April 1, 2023. At Microsoft Build on May 23, 2023 Microsoft expanded generative answers to multiple knowledge sources and previewed generative \"actions,\" and generative answers reached general availability on October 2, 2023.\n\nThe most consequential rename came at Ignite on November 15, 2023, when Microsoft announced that Power Virtual Agents was becoming part of a broader low-code conversational-AI product, Microsoft Copilot Studio. Copilot Studio retained PVA's capabilities (existing bots continued to function without interruption), shifted terminology from \"bots\" toward \"copilots,\" and added generative orchestration, plugins/GPTs and tools to customize Microsoft 365 Copilot and build standalone copilots. The evolution continued toward agentic AI: on October 21, 2024 Microsoft announced autonomous-agent capabilities for Copilot Studio, which entered public preview at Ignite 2024 (November 19, 2024), reframing copilots as \"agents\" that can act on triggers without constant human interaction. Analysts noted throughout that Microsoft's split conversational-AI offering (PVA plus Azure Bot Service and Bot Framework) sat differently from single-platform competitors; Microsoft was historically excluded from Gartner's Magic Quadrant for (Enterprise) Conversational AI Platforms for not offering a single stand-alone platform, even as it was consistently rated a Leader in the adjacent low-code application-platform market.",
+   "summary": "Conversational AI became a first-class member of the Microsoft Power Platform with Power Virtual Agents (PVA), a low-code/no-code chatbot builder that Microsoft announced in public preview at the Ignite conference on November 4, 2019 and released to general availability on December 2, 2019. PVA joined Power Apps, Power BI and the newly renamed Power Automate (previously Microsoft Flow) as the fourth pillar of the platform, and was pitched as letting \"subject matter experts\" in customer service, HR, sales and other functions build conversational agents through a guided graphical interface without writing code or requiring data scientists.\n\nTechnically, Power Virtual Agents was not a from-scratch product but a low-code layer over Microsoft's existing professional bot stack: it was built on the Azure Bot Framework and Azure Bot Service, used Azure Cognitive Services (including LUIS-style natural-language understanding and QnA Maker) for intent and entity recognition, and integrated with Power Automate connectors to take actions in external systems. Microsoft emphasized a \"no cliffs\" philosophy in which makers could start no-code and later extend bots with pro-code Bot Framework skills and Azure, rather than abandoning the platform.\n\nOver 2020-2022 the product matured and broadened its reach. A free edition embedded in Microsoft Teams entered public preview on September 22, 2020, letting employees build internal bots without a separate subscription, backed by Dataverse for Teams; solution export/import and other application-lifecycle features followed in later release waves.\n\nThe generative-AI era transformed the product in 2023. On March 16, 2023 Microsoft introduced \"Copilot in Power Virtual Agents\" (natural-language bot authoring) and a \"boost conversations\"/generative-answers capability that used the Azure OpenAI Service and OpenAI GPT models to answer questions from a website without hand-built topics; generative answers reached public preview on April 1, 2023. At Microsoft Build on May 23, 2023 Microsoft expanded generative answers to multiple knowledge sources and previewed generative \"actions,\" and generative answers reached general availability on October 2, 2023.\n\nThe most consequential rename came at Ignite on November 15, 2023, when Microsoft announced that Power Virtual Agents was becoming part of a broader low-code conversational-AI product, Microsoft Copilot Studio. Copilot Studio retained PVA's capabilities (existing bots continued to function without interruption), shifted terminology from \"bots\" toward \"copilots,\" and added generative orchestration, plugins/GPTs and tools to customize Microsoft 365 Copilot and build standalone copilots. The evolution continued toward agentic AI: on October 21, 2024 Microsoft announced autonomous-agent capabilities for Copilot Studio, which entered public preview at Ignite 2024 (November 19, 2024), reframing copilots as \"agents\" that can act on triggers without constant human interaction. Autonomous agents, generative orchestration and agent flows reached general availability on March 31, 2025 [ms-cs-march-2025], and Model Context Protocol (MCP) support was declared generally available at Build on May 19, 2025 [ms-cs-build-2025]. On September 1, 2025 Microsoft renamed the product's billing unit from messages to Copilot Credits, leaving pack sizes and rates unchanged [mslearn-cs-billing-credits]. Governance of Copilot Studio agents moved toward Microsoft Agent 365, a control plane for Microsoft and third-party agents, which was offered in early access at Ignite in November 2025 and reached general availability on May 1, 2026 [constellation-agent365-2025][techcommunity-m365e7-2026]. In 2026 Microsoft rebuilt Copilot Studio around agent 'harnesses': a new runtime launched as the GitHub Copilot harness reached general availability on August 3, 2026 with usage-based Copilot Credit billing, was renamed the Microsoft Copilot harness in October, and at Ignite on November 17, 2026 Microsoft described Copilot Studio as the place to build and automate business processes across agents, workflows and apps [techcommunity-harness-2026][andersjensen-harness-2026][ms-copilot-harness-2026][ms-d365-ignite-2026].\n\nAnalysts noted throughout that Microsoft's split conversational-AI offering (PVA plus Azure Bot Service and Bot Framework) sat differently from single-platform competitors; Microsoft was historically excluded from Gartner's Magic Quadrant for (Enterprise) Conversational AI Platforms for not offering a single stand-alone platform, even as it was consistently rated a Leader in the adjacent low-code application-platform market.",
    "timeline": [
     {
      "sortKey": "2019-11-04",
@@ -5875,6 +5875,111 @@
      "sourceIds": [
       "ppblog-agents-2024",
       "ignite-bon-2024"
+     ]
+    },
+    {
+     "sortKey": "2025-03-31",
+     "date": "March 31, 2025",
+     "event": "Microsoft announces general availability of autonomous agents in Copilot Studio, general availability of generative orchestration for English (en-US) agents, and general availability of agent flows; MCP support and deep reasoning remain in preview.",
+     "significance": "Moves the agentic capabilities previewed at Ignite 2024 into production use about four months later.",
+     "sourceIds": [
+      "ms-cs-march-2025"
+     ],
+     "highlight": true
+    },
+    {
+     "sortKey": "2025-05-19",
+     "date": "May 19, 2025",
+     "event": "At Microsoft Build 2025, MCP support in Copilot Studio is declared generally available, publishing to Microsoft 365 Copilot becomes generally available, makers can bring Azure AI Foundry models into prompts and generative answers, multi-agent orchestration enters preview and computer use is offered through the Frontier program.",
+     "significance": "Opens Copilot Studio to the MCP tool ecosystem and multi-agent designs. Microsoft's two Build posts disagreed on whether multi-agent orchestration was in private or public preview.",
+     "sourceIds": [
+      "ms-cs-build-2025",
+      "ms-m365-build-2025",
+      "venturebeat-multiagent-2025"
+     ]
+    },
+    {
+     "sortKey": "2025-09-01",
+     "date": "September 1, 2025",
+     "event": "Copilot Studio's billing unit is renamed from messages to Copilot Credits, with no change to prepaid pack quantities or the pay-as-you-go rate.",
+     "significance": "Establishes the Copilot Credit as the unit of Copilot Studio consumption without a price change.",
+     "sourceIds": [
+      "mslearn-cs-billing-credits",
+      "topedia-credits-2025"
+     ],
+     "consolidated": false
+    },
+    {
+     "sortKey": "2025-11-18",
+     "date": "November 18, 2025",
+     "event": "At Ignite 2025, Microsoft introduces Agent 365 (Frontier program) as a control plane for agents, gives each Copilot Studio agent a Microsoft Entra Agent ID, previews agent evaluations and expanded computer use, and adds a 'Copy to Copilot Studio' path from Microsoft 365 Copilot's Agent Builder; Azure AI Foundry is rebranded Microsoft Foundry.",
+     "significance": "Places Copilot Studio inside a governance layer shared with Foundry and third-party agents, and positions it as the full-featured upgrade from Agent Builder.",
+     "sourceIds": [
+      "ignite-bon-2025",
+      "constellation-agent365-2025",
+      "ms-cs-nov-2025",
+      "directions-ignite-2025"
+     ]
+    },
+    {
+     "sortKey": "2026-05-01",
+     "date": "May 1, 2026",
+     "event": "Microsoft Agent 365 reaches general availability at US$15 per user per month, and as part of the new Microsoft 365 E7 suite at US$99 per user per month.",
+     "significance": "Makes agent governance a separately licensed product; Gartner called it a work in progress with limited net new functionality for its price.",
+     "sourceIds": [
+      "techcommunity-m365e7-2026",
+      "register-e7-2026"
+     ],
+     "consolidated": false
+    },
+    {
+     "sortKey": "2026-05-13",
+     "date": "May 13, 2026",
+     "event": "Computer use in Copilot Studio reaches general availability across all commercial Power Platform geographies.",
+     "significance": "Lets agents operate websites and desktop applications that lack APIs through their user interfaces, under governance controls.",
+     "sourceIds": [
+      "techcommunity-cua-ga-2026"
+     ]
+    },
+    {
+     "sortKey": "2026-06-09",
+     "date": "June 9, 2026",
+     "event": "Microsoft introduces a rebuilt Copilot Studio with a new authoring experience, an orchestrator built on a new coding harness and CLI layer, and Markdown skills; the release is labeled public preview after first being described as generally available.",
+     "significance": "Begins the move from topic-based authoring to goal-driven orchestration, with the classic experience kept alongside it.",
+     "sourceIds": [
+      "techcommunity-new-cs-2026"
+     ]
+    },
+    {
+     "sortKey": "2026-08-03",
+     "date": "August 3, 2026",
+     "event": "The GitHub Copilot harness becomes generally available in Copilot Studio, alongside the Copilot Chat and standard harnesses, with usage-based Copilot Credit billing that applies regardless of Microsoft 365 Copilot licensing.",
+     "significance": "Changes the runtime beneath Copilot Studio agents to the harness family used by Microsoft's coding tools, and decouples agent billing from Microsoft 365 Copilot licenses.",
+     "sourceIds": [
+      "techcommunity-harness-2026",
+      "andersjensen-harness-2026"
+     ],
+     "highlight": true
+    },
+    {
+     "sortKey": "2026-10-28",
+     "date": "October 28, 2026",
+     "event": "Microsoft renames the harness the Microsoft Copilot harness, says it powers Copilot Code, Copilot Studio, the GitHub Copilot app, CLI and VS Code, and makes it available through Microsoft Foundry.",
+     "significance": "Gives Copilot Studio and Microsoft Foundry a common agent runtime.",
+     "sourceIds": [
+      "ms-copilot-harness-2026",
+      "techcommunity-harness-2026",
+      "andersjensen-harness-2026"
+     ]
+    },
+    {
+     "sortKey": "2026-11-17",
+     "date": "November 17, 2026",
+     "event": "At Ignite 2026, Microsoft confirms the Microsoft Copilot harness as generally available in Copilot Studio, announces Agent Accounts for public preview in December 2026, and makes the Copilot Managed Runtime for apps generally available.",
+     "significance": "Repositions Copilot Studio as the build surface for agents, workflows and apps, including artifacts created in Copilot Cowork or Code.",
+     "sourceIds": [
+      "ms-d365-ignite-2026",
+      "ignite-bon-2026"
      ]
     }
    ],
@@ -6001,6 +6106,53 @@
      "sourceIds": [
       "licensingschool-pva-2019"
      ]
+    },
+    {
+     "claim": "At Build 2025 (May 19, 2025) Microsoft stated that more than 230,000 organizations, including 90% of the Fortune 500, had used Copilot Studio to create and customize agents, and that customers had created more than 1 million custom agents across SharePoint and Copilot Studio in the preceding quarter.",
+     "confidence": "high",
+     "sourceIds": [
+      "ms-m365-build-2025"
+     ]
+    },
+    {
+     "claim": "Copilot Studio's metering unit changed from messages to Copilot Credits on September 1, 2025 with no change in quantities or rates; as of November 2026 a capacity pack of 25,000 Copilot Credits cost US$200 per month (billed annually) and pay-as-you-go use cost US$0.01 per credit.",
+     "confidence": "high",
+     "sourceIds": [
+      "mslearn-cs-billing-credits",
+      "ms-licensing-cs-guidance",
+      "topedia-credits-2025"
+     ]
+    },
+    {
+     "claim": "The Copilot Credit Pre-Purchase Plan is a one-year prepaid option in which each Copilot Credit Commit Unit is worth US$1 and converts to 100 Copilot Credits, with tiered discounts from 5% to 20%; unused units do not roll over.",
+     "confidence": "high",
+     "sourceIds": [
+      "ms-licensing-cs-guidance"
+     ]
+    },
+    {
+     "claim": "Microsoft Agent 365, which governs agents including those built in Copilot Studio, became generally available on May 1, 2026 at US$15 per user per month standalone, and is included in Microsoft 365 E7 at US$99 per user per month.",
+     "confidence": "high",
+     "sourceIds": [
+      "techcommunity-m365e7-2026",
+      "register-e7-2026"
+     ]
+    },
+    {
+     "claim": "Microsoft's own Build 2025 posts conflict on the status of multi-agent orchestration in Copilot Studio: the Copilot Studio blog called it a private preview with a public preview coming soon, while the Microsoft 365 blog called it a public preview.",
+     "confidence": "medium",
+     "sourceIds": [
+      "ms-cs-build-2025",
+      "ms-m365-build-2025"
+     ]
+    },
+    {
+     "claim": "Agents on the harness introduced in August 2026 use usage-based Copilot Credit billing for all work regardless of Microsoft 365 Copilot licensing, whereas Microsoft 365 Copilot license holders using standard-harness agents in Copilot Chat, Teams or SharePoint are not charged for classic answers, generative answers or tenant graph grounding.",
+     "confidence": "high",
+     "sourceIds": [
+      "techcommunity-harness-2026",
+      "mslearn-cs-billing-credits"
+     ]
     }
    ],
    "narrativeSections": [
@@ -6027,6 +6179,18 @@
     {
      "heading": "Toward agentic AI (2024)",
      "body": "Copilot Studio continued to evolve rapidly toward autonomous, 'agentic' behavior. On October 21, 2024, Charles Lamanna (by then EVP for Copilot, Agents and Platform) announced a set of capabilities to build autonomous agents in Copilot Studio - agents that respond to triggers and events across business systems, plan dynamically, and act 'without the need for constant human intervention,' with support for advanced models such as OpenAI's o1 (in limited private preview) [ms-autonomous-2024][ciodive-agentic-2024]. These autonomous agents entered public preview at Ignite 2024 (November 19, 2024), accompanied by an agent library of scenario templates, multimodal image analysis (preview) and voice capabilities (private preview), and developer tooling to call Copilot Studio agents from code [ppblog-agents-2024][ignite-bon-2024]. The shift completed a terminology arc from 'virtual agents' (2019) to 'copilots' (2023) to 'agents' (2024)."
+    },
+    {
+     "heading": "Autonomous agents, MCP and the Agent 365 era (2025)",
+     "body": "The agent capabilities previewed at Ignite 2024 reached production status about four months later. In a March 31, 2025 roundup, Omar Aftab announced the general availability of autonomous agents, declared generative orchestration generally available for English (en-US) agents, and made agent flows generally available the same day; agent flows were structured, rules-based workflows that included AI actions, intended for consistent and repeatable processes. Model Context Protocol (MCP) support and 'deep reasoning' with models such as OpenAI's o1 remained in preview at that point [ms-cs-march-2025].\n\nAt Microsoft Build on May 19, 2025, Lili Cheng, Corporate Vice President for Copilot Studio, declared MCP support generally available as a way to connect agents to enterprise knowledge systems, made publishing agents to Microsoft 365 Copilot and the SharePoint channel generally available, and let makers bring their own models from the Azure AI Foundry catalog for prompts and generative answers [ms-cs-build-2025]. Microsoft's own accounts of multi-agent orchestration, in which agents delegate tasks to one another, differed: the Copilot Studio post said it was in private preview with a public preview coming, while Jared Spataro's Microsoft 365 post described it as in public preview [ms-cs-build-2025][ms-m365-build-2025]. Computer use, which let agents operate websites and desktop applications through their user interfaces, was offered only through the Microsoft 365 Copilot Frontier program to United States customers with at least 500,000 Copilot Studio messages [ms-cs-build-2025][venturebeat-multiagent-2025]. Spataro stated that more than 230,000 organizations, including 90% of the Fortune 500, had used Copilot Studio to create and customize agents, and that customers had created more than 1 million custom agents across SharePoint and Copilot Studio in the previous quarter [ms-m365-build-2025].\n\nIgnite 2025 (November 18-21) shifted attention from building agents to governing them. Microsoft introduced Agent 365, described by Constellation Research as a control plane for Microsoft and third-party agents, available through the Frontier early-access program, and said that every agent built in Copilot Studio would receive a Microsoft Entra Agent ID [constellation-agent365-2025][ignite-bon-2025]. The Book of News listed agent evaluations and an expanded computer-use capability in preview and real-time monitoring of agent runs as generally available [ignite-bon-2025]. Microsoft also added a one-click upgrade path from the Agent Builder in Microsoft 365 Copilot to Copilot Studio, through a 'Copy to Copilot Studio' action [ms-cs-nov-2025]. Directions on Microsoft reported that Azure AI Foundry had been rebranded Microsoft Foundry, that a metered 'Agent Factory' plan would cover agents built in Foundry, Copilot Studio or both, and that Microsoft would offer Anthropic's Claude models across its Copilot products, including Copilot Studio [directions-ignite-2025]. GPT-5 Chat became generally available for Copilot Studio orchestration in European and United States regions on November 24, 2025 [mslearn-cs-whatsnew]."
+    },
+    {
+     "heading": "Metering: from messages to Copilot Credits",
+     "body": "Copilot Studio was sold as prepaid capacity and pay-as-you-go consumption. Until August 2025 consumption was counted in 'messages'; starting September 1, 2025 the common currency for agents changed to Copilot Credits, and Microsoft stated that the quantity per prepaid pack and the pay-as-you-go rate did not change [mslearn-cs-billing-credits][topedia-credits-2025]. As of November 2026 Microsoft's licensing guidance priced a capacity pack of 25,000 Copilot Credits at US$200 per month, billed annually, and pay-as-you-go use at US$0.01 per credit, with a one-year Copilot Credit Pre-Purchase Plan in which each prepaid commit unit was worth US$1, converted to 100 credits and carried tiered discounts [ms-licensing-cs-guidance]. The number of credits a response consumed depended on the complexity of the task, such as retrieving information, responding to prompts or running actions [mslearn-cs-billing-credits].\n\nThe relationship with Microsoft 365 Copilot shaped how much of that metering customers saw. Under the standard harness, holders of a Microsoft 365 Copilot license were not charged for classic answers, generative answers or Microsoft Graph tenant grounding when they used agents in Copilot Chat, Teams or SharePoint under their own identity [mslearn-cs-billing-credits]. The harness introduced in August 2026 broke that link: Microsoft stated that agents on it used usage-based billing for all work regardless of Microsoft 365 Copilot licensing [techcommunity-harness-2026], and community analysts noted that credits accrued during authoring, testing and evaluation and that agents created before August 3, 2026 moved to the new billing on September 1, 2026 [andersjensen-harness-2026]. At Ignite 2026 Microsoft previewed Agent 365 Cost Management, which brought spend visibility and controls for Copilot Studio and other usage-based AI services into one place [ignite-bon-2026]."
+    },
+    {
+     "heading": "Harnesses and the rebuilt Copilot Studio (2026)",
+     "body": "The first half of 2026 brought several 2025 previews to general availability. Microsoft's release notes record a Copilot Studio extension for Visual Studio Code in January, agent evaluations and Anthropic Claude models for production agents (outside government clouds) in March, and agent-to-agent (A2A) protocol connections in April [mslearn-cs-whatsnew]. Computer use became generally available on May 13, 2026 across all commercial Power Platform geographies, with credential handling, human-in-the-loop checkpoints and run logs [techcommunity-cua-ga-2026]. Agent 365 reached general availability on May 1, 2026 as a US$15 per user per month standalone license and as part of a new Microsoft 365 E7 suite priced at US$99 per user per month [techcommunity-m365e7-2026]; The Register reported Gartner's view that Agent 365 was 'a work in progress with limited net new functionality' at that price [register-e7-2026].\n\nThe larger change was architectural. A week after Build 2026 (June 2-3, San Francisco), where Microsoft made its Microsoft IQ shared intelligence layer available across GitHub Copilot, Microsoft Foundry and Copilot Studio [build-2026-live], Microsoft introduced a 'rebuilt, revamped' Copilot Studio on June 9, 2026, with a new authoring experience and an orchestrator built on 'a new coding harness and CLI layer'; makers could write reusable skills in Markdown or import skills written for GitHub Copilot or Claude Code, and the classic experience continued alongside it. The post initially described the release as generally available and was later corrected to say it was in public preview [techcommunity-new-cs-2026]. On August 3, 2026, Ryan Cunningham declared the GitHub Copilot harness generally available in Copilot Studio, alongside the Copilot Chat and standard harnesses [techcommunity-harness-2026][andersjensen-harness-2026]. On October 28, 2026 Microsoft renamed it the Microsoft Copilot harness [techcommunity-harness-2026][andersjensen-harness-2026], stating that the same orchestration layer powered Copilot Code, Copilot Studio, the GitHub Copilot app, the GitHub Copilot CLI and Visual Studio Code, and made it available to developers through Microsoft Foundry with more than 20 frontier models [ms-copilot-harness-2026].\n\nBy November 2026 Microsoft documented three harnesses: the Microsoft Copilot harness for reasoning-heavy, multistep work, which could create Word, Excel, PowerPoint and PDF files and supported skills and memory; the Customer Conversation harness for customer-facing voice and chat agents that escalate to human representatives, previewed in October 2026; and the standard harness for rule-based agents and agent flows in which makers define topics, prompts and paths [mslearn-cs-harnesses][mslearn-cs-whatsnew]. October 2026 releases also previewed agents with their own accounts, mailboxes and Teams presence, event triggers for the new harness, MCP and A2A publishing channels, and connected agents hosted in Microsoft Foundry [mslearn-cs-whatsnew].\n\nAt Ignite 2026 (November 17-20, San Francisco), Jeff Teper, Executive Vice President for Microsoft Apps and Agents, described Copilot Studio as 'the place to build and automate complete business processes across agents, workflows, and apps', said artifacts built from natural language in Copilot Cowork or Code would appear in Copilot Studio, confirmed the Microsoft Copilot harness as generally available, and announced Agent Accounts for public preview in December 2026 [ms-d365-ignite-2026]. The Book of News added general availability of the Copilot Managed Runtime for hosting apps, a first iteration of local, command-line authoring of Copilot Studio agents and workflows, and Windows 365 for Agents as a computer-use tool in the standard harness, with a preview in the Microsoft Copilot harness scheduled for December [ignite-bon-2026]. Seven years after Power Virtual Agents, the product had moved from authored dialog topics to goal-driven orchestration on the same runtime as Microsoft's coding agents, while keeping the older model available as the standard harness."
     },
     {
      "heading": "Reception and analyst context",
@@ -6228,6 +6392,227 @@
      "date": "2023-01-01",
      "sourceType": "community",
      "note": "Independent expert analysis explaining why Microsoft's non-singular conversational-AI stack fell outside Gartner's conversational-AI quadrant inclusion criteria. URL verified live."
+    },
+    {
+     "id": "ms-cs-march-2025",
+     "title": "What's new in Copilot Studio: March 2025",
+     "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/whats-new-in-copilot-studio-march-2025/",
+     "author": "Omar Aftab",
+     "publisher": "Microsoft Copilot Blog",
+     "date": "2025-03-31",
+     "sourceType": "official",
+     "note": "Fetched and re-read; dated March 31, 2025; states general availability of autonomous agents, generative orchestration GA for en-US agents, agent flows 'Generally available on March 31st', and MCP and deep reasoning in preview."
+    },
+    {
+     "id": "ms-cs-build-2025",
+     "title": "Multi-agent orchestration, maker controls, and more: Microsoft Copilot Studio announcements at Microsoft Build 2025",
+     "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/multi-agent-orchestration-maker-controls-and-more-microsoft-copilot-studio-announcements-at-microsoft-build-2025/",
+     "author": "Lili Cheng",
+     "publisher": "Microsoft Copilot Blog",
+     "date": "2025-05-19",
+     "sourceType": "official",
+     "note": "Fetched; dated May 19, 2025; states MCP 'generally available', publishing to Copilot and SharePoint channel GA, bring-your-own Foundry models, multi-agent orchestration 'in private preview with a public preview coming soon', computer use via Frontier program with a 500,000-message threshold. The live page (edited September 2026) uses the later 'Microsoft Foundry' name and drops the private-preview and 500,000-message wording. Fact-check: both phrases and the 'Azure AI Foundry' name confirmed in the archive.org capture of May 19, 2025 (17:11 UTC)."
+    },
+    {
+     "id": "ms-m365-build-2025",
+     "title": "Introducing Microsoft 365 Copilot Tuning, multi-agent orchestration, and more from Microsoft Build 2025",
+     "url": "https://microsoft.com/en-us/microsoft-365/blog/2025/05/19/introducing-microsoft-365-copilot-tuning-multi-agent-orchestration-and-more-from-microsoft-build-2025/",
+     "author": "Jared Spataro",
+     "publisher": "Microsoft 365 Blog",
+     "date": "2025-05-19",
+     "sourceType": "official",
+     "note": "Fetched; states more than 230,000 organizations including 90% of the Fortune 500 use Copilot Studio, more than 1 million custom agents created last quarter, and multi-agent orchestration 'In public preview'."
+    },
+    {
+     "id": "venturebeat-multiagent-2025",
+     "title": "Microsoft just taught its AI agents to talk to each other—and it could transform how we work",
+     "url": "https://venturebeat.com/ai/microsoft-just-taught-its-ai-agents-to-talk-to-each-other-and-it-could-transform-how-we-work",
+     "author": "Michael Nuñez",
+     "publisher": "VentureBeat",
+     "date": "2025-05-19",
+     "sourceType": "press",
+     "note": "Fetched; dated May 19, 2025; corroborates multi-agent systems and computer use through the Frontier program for customers with 500,000+ Copilot Studio messages in a U.S. environment. Fact-check: live page returned HTTP 429; re-read the archive.org capture of May 28, 2025, which carries the May 19, 2025 date and the 500,000-message condition."
+    },
+    {
+     "id": "mslearn-cs-billing-credits",
+     "title": "Standard harness licensing - Microsoft Copilot Studio",
+     "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/billing-licensing",
+     "publisher": "Microsoft Learn",
+     "date": "2026-11-04",
+     "sourceType": "official",
+     "note": "Fetched (ms.date 2026-11-04); states 'Starting on September 1, 2025, the common currency for agents changed from messages to Copilot Credits. There's no change in the quantity per prepaid pack or to the pay-as-you-go rate', and describes non-billed usage for Microsoft 365 Copilot license holders."
+    },
+    {
+     "id": "topedia-credits-2025",
+     "title": "Messages in Copilot Studio are now Copilot Credits",
+     "url": "https://blog.topedia.com/2025/09/messages-in-copilot-studio-are-now-copilot-credits/",
+     "author": "Tobias Asböck",
+     "publisher": "Topedia Blog",
+     "date": "2025-09-02",
+     "sourceType": "community",
+     "note": "Fetched; dated September 2, 2025; reports the rename on September 1 citing the September 2025 Copilot Studio licensing guide, with pricing unchanged at 200 USD per pack per month."
+    },
+    {
+     "id": "ms-licensing-cs-guidance",
+     "title": "Microsoft Copilot Studio (licensing guidance)",
+     "url": "https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio",
+     "publisher": "Microsoft Licensing Resources",
+     "date": "2026",
+     "sourceType": "official",
+     "note": "Fetched November 2026; page undated. States '1 capacity pack = 25,000 Copilot Credits', '$200 per pack/month (Billed annually)', '$0.01/Copilot Credit', and that each CCCU is worth $1 and converts to 100 Copilot Credits with 5% to 20% tier discounts."
+    },
+    {
+     "id": "ignite-bon-2025",
+     "title": "Microsoft Ignite 2025 Book of News",
+     "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+     "publisher": "Microsoft News",
+     "date": "2025-11-18",
+     "sourceType": "conference",
+     "note": "Fetched (first two-thirds read); Agent 365 'available now in Microsoft 365 admin center with the Frontier program'; Copilot Studio agent evaluations and computer use in preview, real-time monitoring generally available."
+    },
+    {
+     "id": "constellation-agent365-2025",
+     "title": "Microsoft launches Agent 365, a parade of AI agents at Ignite 2025",
+     "url": "https://www.constellationr.com/blog-news/insights/microsoft-launches-agent-365-parade-ai-agents-ignite-2025",
+     "author": "Larry Dignan",
+     "publisher": "Constellation Research",
+     "date": "2025-11-18",
+     "sourceType": "analyst",
+     "note": "Fetched; dated November 18, 2025; describes Agent 365 as 'the control plane for native and third party AI agents', available through the Frontier program, and states Copilot Studio agents each get an Entra Agent ID. Fact-check: live page returned HTTP 403; re-read the archive.org capture of December 15, 2025, dated Nov 18, 2025, byline Larry Dignan."
+    },
+    {
+     "id": "ms-cs-nov-2025",
+     "title": "What's new in Microsoft Copilot Studio: November 2025",
+     "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/whats-new-in-microsoft-copilot-studio-november-2025/",
+     "author": "Nitasha Chopra",
+     "publisher": "Microsoft Copilot Blog",
+     "date": "2025-12-15",
+     "sourceType": "official",
+     "note": "Fetched; published December 15, 2025; describes the one-click upgrade path from Agent Builder in Microsoft 365 Copilot and the generally available 'Copy to Copilot Studio' action."
+    },
+    {
+     "id": "directions-ignite-2025",
+     "title": "Microsoft Ignite 2025: Ten Things You Need to Know",
+     "url": "https://www.directionsonmicrosoft.com/microsoft-ignite-2025-ten-things-you-need-to-know/",
+     "author": "Mary Jo Foley",
+     "publisher": "Directions on Microsoft",
+     "date": "2025-11-18",
+     "sourceType": "analyst",
+     "note": "Fetched; dated November 18, 2025; reports the metered Agent Factory plan across Foundry and Copilot Studio, Claude access across the Copilot family including Copilot Studio, and Microsoft Foundry as 'the rebranded Azure Foundry'."
+    },
+    {
+     "id": "mslearn-cs-whatsnew",
+     "title": "What's new in Copilot Studio",
+     "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new",
+     "publisher": "Microsoft Learn",
+     "date": "2026-11-04",
+     "sourceType": "official",
+     "note": "Fetched (updated 2026-11-12); monthly entries confirm GPT-5 Chat GA on November 24, 2025, VS Code extension GA (January 2026), agent evaluations and Claude models GA (March 2026), A2A GA (April 2026), and October 2026 previews of the Customer Conversation harness, agent accounts, triggers, MCP/A2A channels and Foundry-hosted connected agents."
+    },
+    {
+     "id": "techcommunity-cua-ga-2026",
+     "title": "Computer-using agents in Microsoft Copilot Studio are now generally available",
+     "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/computer-using-agents-in-microsoft-copilot-studio-are-now-generally-available/4519427",
+     "publisher": "Microsoft Tech Community (Copilot Studio Blog)",
+     "date": "2026-05-13",
+     "sourceType": "official",
+     "note": "Fetched; dated May 13, 2026; states computer use 'is now generally available' and expanded to all commercial geographies in Power Platform."
+    },
+    {
+     "id": "techcommunity-m365e7-2026",
+     "title": "Microsoft 365 E7 and Agent 365 are now generally available",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295",
+     "publisher": "Microsoft Tech Community (Microsoft 365 Blog)",
+     "date": "2026-05-01",
+     "sourceType": "official",
+     "note": "Fetched; dated May 1, 2026; states 'Today also marks the general availability of Microsoft Agent 365', US$15 per user per month standalone, and E7 at US$99 per user per month."
+    },
+    {
+     "id": "register-e7-2026",
+     "title": "Microsoft 365 confirms new premium tier, stuffed with AI and few discounts",
+     "url": "https://www.theregister.com/2026/03/09/microsoft_adds_a_premium_tier/",
+     "author": "Richard Speed",
+     "publisher": "The Register",
+     "date": "2026-03-09",
+     "sourceType": "press",
+     "note": "Fetched; dated March 9, 2026; reports Agent 365 at US$15 due for GA on May 1 and quotes Gartner calling it 'a work in progress with limited net new functionality to justify its $15 pupm price point'."
+    },
+    {
+     "id": "techcommunity-new-cs-2026",
+     "title": "Meet the new Copilot Studio: rebuilt for more complex, multi-step work",
+     "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/meet-the-new-copilot-studio-rebuilt-for-more-complex-multi-step-work/4526488",
+     "author": "Ben Appleby",
+     "publisher": "Microsoft Tech Community (Copilot Studio Blog)",
+     "date": "2026-06-09",
+     "sourceType": "official",
+     "note": "Fetched; dated June 9, 2026 (updated June 17); orchestrator 'Built on a new coding harness and CLI layer'; skills importable from GitHub Copilot or Claude Code; note states features first described as GA 'are currently in public preview'."
+    },
+    {
+     "id": "techcommunity-harness-2026",
+     "title": "More powerful agents and workflows for autonomous business processes: Introducing a new harness for Copilot Studio",
+     "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/more-powerful-agents-and-workflows-for-autonomous-business-processes-introducing/4542969",
+     "author": "Ryan Cunningham",
+     "publisher": "Microsoft Tech Community (Copilot Studio Blog)",
+     "date": "2026-08-03",
+     "sourceType": "official",
+     "note": "Fetched; dated August 3, 2026 (updated November 3); 'The GitHub Copilot harness is generally available now'; names Copilot Chat, Standard and GitHub Copilot harnesses; usage-based billing 'regardless of Microsoft 365 Copilot licensing'."
+    },
+    {
+     "id": "andersjensen-harness-2026",
+     "title": "The new Copilot Studio explained (Microsoft Copilot harness)",
+     "url": "https://www.andersjensen.org/en/articles/new-copilot-studio-explained/",
+     "author": "Anders Jensen",
+     "publisher": "Anders Jensen (independent)",
+     "date": "2026-08-12",
+     "sourceType": "community",
+     "note": "Fetched; corroborates August 3, 2026 GA under the GitHub Copilot harness name, credits charged during authoring and testing, and agents created before August 3 moving to credit billing on September 1, 2026."
+    },
+    {
+     "id": "ms-copilot-harness-2026",
+     "title": "Introducing the Microsoft Copilot harness: Unlocking the potential of truly multi-model agentic work",
+     "url": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/",
+     "author": "Tina Schuchman; Vladimir Fedorov",
+     "publisher": "The Official Microsoft Blog",
+     "date": "2026-10-28",
+     "sourceType": "official",
+     "note": "Fetched; dated October 28, 2026; harness 'powers Copilot Code, Copilot Studio, the GitHub Copilot app, the CLI, VS Code, and more', made available through Microsoft Foundry, '20+ frontier models plus bring your own key'."
+    },
+    {
+     "id": "mslearn-cs-harnesses",
+     "title": "Harnesses in Copilot Studio",
+     "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview",
+     "publisher": "Microsoft Learn",
+     "date": "2026-11-13",
+     "sourceType": "official",
+     "note": "Fetched (ms.date 2026-11-13); defines the Microsoft Copilot, Customer Conversation and standard harnesses, file creation, skills and memory on the Copilot harness, and the standard harness for rule-based agents and agent flows."
+    },
+    {
+     "id": "ms-d365-ignite-2026",
+     "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot",
+     "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+     "author": "Jeff Teper",
+     "publisher": "Microsoft Dynamics 365 Blog",
+     "date": "2026-11-17",
+     "sourceType": "official",
+     "note": "Fetched twice; dated November 17, 2026; quotes Copilot Studio as 'the place to build and automate complete business processes across agents, workflows, and apps', 'new Microsoft Copilot harness (generally available)', and Agent Accounts 'entering public preview in December 2026'."
+    },
+    {
+     "id": "ignite-bon-2026",
+     "title": "Microsoft Ignite 2026 | Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "publisher": "Microsoft News",
+     "date": "2026-11-17",
+     "sourceType": "conference",
+     "note": "Fetched in full (two passes); Copilot Managed Runtime 'now generally available', local Copilot Studio agent and workflow building as a first iteration, Agent 365 Cost Management in preview covering Copilot Studio, Windows 365 for Agents in the standard harness with Copilot-harness preview in December."
+    },
+    {
+     "id": "build-2026-live",
+     "title": "Microsoft Build Live",
+     "url": "https://news.microsoft.com/build-2026-live-blog/microsoft-build-2026-live/",
+     "publisher": "Microsoft News",
+     "date": "2026-06-02",
+     "sourceType": "conference",
+     "note": "Fetched; gives Build 2026 dates as June 2-3, 2026 (San Francisco and online) and states Microsoft IQ is accessible 'across GitHub Copilot, Microsoft Foundry and Copilot Studio'."
     }
    ],
    "corrections": [
@@ -6731,7 +7116,7 @@
   {
    "stream": "AI in Power Platform: AI Builder (2019) and generative AI / Copilot (2023-2025)",
    "title": "AI in Microsoft Power Platform: AI Builder and the Copilot / Generative-AI Era",
-   "summary": "Artificial intelligence entered Microsoft Power Platform as a first-class, low-code capability with AI Builder, unveiled by Charles Lamanna at the Microsoft Business Applications Summit and in a company blog on June 10, 2019. AI Builder packaged Azure Cognitive Services-style capabilities—prediction (binary classification), form processing, object detection, text classification, and a business-card reader—behind guided, point-and-click experiences so that makers could add AI to Power Apps and Power Automate (then \"Flow\") without writing code, drawing on data in the Common Data Service (later Dataverse). The first set of AI Builder capabilities reached general availability on October 1, 2019 as part of the 2019 release wave 2, while some models (form processing, object detection, and the text/language models) remained in preview and reached GA later.\n\nThe platform's second, much larger AI inflection came with generative AI. After an initial Power Automate \"describe-it-to-design-it\" preview in October 2022, Microsoft announced Copilot across Power Platform on March 16, 2023 at its \"Future of Work with AI\" event—simultaneously in Power Apps, Power Automate, and Power Virtual Agents—explicitly powered by the Azure OpenAI Service and GPT. These were experimental previews (initially US/English by signup, not for production). Copilot let makers build apps, flows, and bots from natural-language descriptions and gave app users conversational data experiences.\n\nThrough 2023 the previews matured into shipping products. Copilot in Power Automate cloud flows reached public preview on May 23, 2023 and general availability in October 2023 alongside a redesigned cloud-flows designer. Copilot in Power Apps reached general availability on October 18, 2023, by which point Microsoft said more than 126,000 organizations had used Copilot in Power Platform. At Microsoft Ignite on November 15, 2023, Power Virtual Agents was folded into the newly announced Microsoft Copilot Studio, a low-code conversational-AI/\"copilot\"-building tool adding generative answers, plugins, and GPTs.\n\nCopilot expanded to Power Pages as a public preview announced at Build 2023 (May 2023); the Power Pages \"Maker Copilot\" reached general availability on May 2, 2024, letting makers generate whole sites, pages, themes, forms, text, and images from natural language. The generative wave continued with generative pages in Power Apps—natural-language authoring that emits React/TypeScript pages—first demonstrated at Microsoft Build 2025 (May 2025), brought to public preview on July 21, 2025 (North America), and made generally available in U.S. environments on November 5, 2025, alongside generative actions (AI dynamically selecting and orchestrating plugins/actions) in Copilot Studio's 2025 release waves.\n\nAcross this history Microsoft repeatedly rebranded and re-scoped its AI surfaces, so announcement, public-preview, and general-availability dates frequently differ and product names shifted (notably Power Virtual Agents to Copilot Studio). The trajectory moved from discrete, model-based \"no-code AI\" (AI Builder, 2019) to pervasive generative \"copilots\" embedded in every design studio (2023 onward) and, by 2025, to agent-style generation of application UI and actions.",
+   "summary": "Artificial intelligence entered Microsoft Power Platform as a first-class, low-code capability with AI Builder, unveiled by Charles Lamanna at the Microsoft Business Applications Summit and in a company blog on June 10, 2019. AI Builder packaged Azure Cognitive Services-style capabilities—prediction (binary classification), form processing, object detection, text classification, and a business-card reader—behind guided, point-and-click experiences so that makers could add AI to Power Apps and Power Automate (then \"Flow\") without writing code, drawing on data in the Common Data Service (later Dataverse). The first set of AI Builder capabilities reached general availability on October 1, 2019 as part of the 2019 release wave 2, while some models (form processing, object detection, and the text/language models) remained in preview and reached GA later.\n\nThe platform's second, much larger AI inflection came with generative AI. After an initial Power Automate \"describe-it-to-design-it\" preview in October 2022, Microsoft announced Copilot across Power Platform on March 16, 2023 at its \"Future of Work with AI\" event—simultaneously in Power Apps, Power Automate, and Power Virtual Agents—explicitly powered by the Azure OpenAI Service and GPT. These were experimental previews (initially US/English by signup, not for production). Copilot let makers build apps, flows, and bots from natural-language descriptions and gave app users conversational data experiences.\n\nThrough 2023 the previews matured into shipping products. Copilot in Power Automate cloud flows reached public preview on May 23, 2023 and general availability in October 2023 alongside a redesigned cloud-flows designer. Copilot in Power Apps reached general availability on October 18, 2023, by which point Microsoft said more than 126,000 organizations had used Copilot in Power Platform. At Microsoft Ignite on November 15, 2023, Power Virtual Agents was folded into the newly announced Microsoft Copilot Studio, a low-code conversational-AI/\"copilot\"-building tool adding generative answers, plugins, and GPTs.\n\nCopilot expanded to Power Pages as a public preview announced at Build 2023 (May 2023); the Power Pages \"Maker Copilot\" reached general availability on May 2, 2024, letting makers generate whole sites, pages, themes, forms, text, and images from natural language. The generative wave continued with generative pages in Power Apps—natural-language authoring that emits React/TypeScript pages—first demonstrated at Microsoft Build 2025 (May 2025), brought to public preview on July 21, 2025 (North America), and made generally available in U.S. environments on November 5, 2025, alongside generative actions (AI dynamically selecting and orchestrating plugins/actions) in Copilot Studio's 2025 release waves.\n\nAcross this history Microsoft repeatedly rebranded and re-scoped its AI surfaces, so announcement, public-preview, and general-availability dates frequently differ and product names shifted (notably Power Virtual Agents to Copilot Studio). The trajectory moved from discrete, model-based \"no-code AI\" (AI Builder, 2019) to pervasive generative \"copilots\" embedded in every design studio (2023 onward) and, by 2025, to agent-style generation of application UI and actions.\n\nFrom late 2025 the platform's AI layer was reorganized around agents, the Model Context Protocol (MCP) and a single consumption currency. A Dataverse MCP server, in public preview from May 2025, was declared generally available at Ignite in November 2025, alongside a preview Power Apps MCP server and a vibe-coding app builder at vibe.powerapps.com [mscopilot-dataverse-multiagent-2025][ignite-bon-2025][ms-newpowerapps-ignite-2025]. Microsoft phased out AI Builder's own credits in favor of Copilot Credits between November 1, 2025 and November 1, 2026, while AI Builder features continued to run [mslearn-aib-credits-end]. In October 2026 Microsoft announced that vibe.powerapps.com and the App Builder agent in Microsoft 365 Copilot would retire on November 30, 2026, naming Copilot Cowork and Copilot Studio as the primary experiences for creating apps from natural language, and on November 17, 2026 app creation on the Copilot Managed Runtime reached general availability [mc-appbuilder-retire-2026][mc-cmr-ga-2026][ms-d365-ignite-2026].",
    "timeline": [
     {
      "sortKey": "2019-06-10",
@@ -6826,7 +7211,8 @@
      "sourceIds": [
       "ms-pva-copilotstudio-2023",
       "rishona-copilotstudio-2023"
-     ]
+     ],
+     "consolidated": false
     },
     {
      "sortKey": "2024-05-02",
@@ -6835,18 +7221,48 @@
      "significance": "Generative site generation, page/theme/text/form creation, and a learning assistant become GA; French localization for Canada set for June 2024.",
      "sourceIds": [
       "ms-powerpages-copilot-ga-2024"
-     ]
+     ],
+     "consolidated": false
     },
     {
      "sortKey": "2025-05-19",
      "date": "May 2025 (Microsoft Build) → public preview July 21, 2025",
-     "event": "Generative pages in Power Apps are first demonstrated at Microsoft Build 2025 (May 2025) as part of 'the new Power Apps' vision, then enter public preview on July 21, 2025 (expanding to all of North America; blog by Ryan Cunningham). Generative actions (generative orchestration) surface in Copilot Studio's 2025 release wave 1.",
+     "event": "Generative pages in Power Apps are first demonstrated at Microsoft Build 2025 (May 2025) as part of 'the new Power Apps' vision, then enter public preview on July 21, 2025 (expanding to all of North America; blog by Ryan Cunningham). Separately, generative orchestration in Copilot Studio (generative actions had been in limited preview since May 2023) reached general availability for English agents on March 31, 2025.",
      "significance": "Shifts from Copilot assistance to agent-generated application UI (React/TypeScript pages) and dynamically orchestrated actions.",
      "sourceIds": [
       "ms-newpowerapps-preview-2025",
       "ms-genpages-ga-2025",
       "ms-copilotstudio-genactions-2025"
      ]
+    },
+    {
+     "sortKey": "2025-05-20",
+     "date": "May 20, 2025",
+     "event": "Microsoft announces the Dataverse MCP Server in public preview for Copilot Studio agents. A July 7, 2025 follow-up post shows it working with Claude desktop and GitHub Copilot in VS Code and announces a private preview of a remote server and table-management tools from the end of July.",
+     "significance": "First step in exposing Dataverse to AI agents, including third-party ones, through the Model Context Protocol.",
+     "sourceIds": [
+      "mscopilot-dataverse-multiagent-2025",
+      "ms-dataverse-mcp-2025"
+     ]
+    },
+    {
+     "sortKey": "2025-10-28",
+     "date": "October 28, 2025",
+     "event": "App Builder and Workflows agents become available in Microsoft 365 Copilot for Frontier program customers, generating apps backed by Microsoft Lists and flows built on Copilot Studio's agent-flow infrastructure.",
+     "significance": "Brings natural-language app and flow creation into Microsoft 365 Copilot, outside the Power Apps and Power Automate makers' studios.",
+     "sourceIds": [
+      "ms-m365-appbuilder-2025"
+     ]
+    },
+    {
+     "sortKey": "2025-11-01",
+     "date": "November 1, 2025",
+     "event": "AI Builder capacity add-ons reach end of sale for new add-on customers, the first stage of the end of AI Builder credits announced in October 2025.",
+     "significance": "Starts the move of AI Builder consumption onto Copilot Credits.",
+     "sourceIds": [
+      "mslearn-aib-credits-end"
+     ],
+     "consolidated": false
     },
     {
      "sortKey": "2025-11-05",
@@ -6856,6 +7272,67 @@
      "sourceIds": [
       "ms-genpages-ga-2025"
      ]
+    },
+    {
+     "sortKey": "2025-11-18",
+     "date": "November 18, 2025",
+     "event": "At Ignite 2025, Microsoft introduces 'the new Power Apps' at vibe.powerapps.com, a Power Apps MCP Server in preview, and general availability of the Dataverse MCP Server.",
+     "significance": "Combines vibe-coding app generation with MCP access to Power Platform apps and data.",
+     "sourceIds": [
+      "ms-newpowerapps-ignite-2025",
+      "ignite-bon-2025",
+      "siliconangle-powerplatform-2025"
+     ]
+    },
+    {
+     "sortKey": "2026-04-02",
+     "date": "April 2, 2026",
+     "event": "Building and editing generative pages from external code-generation tools such as GitHub Copilot and Claude Code reaches general availability, after a U.S. public preview from February 25, 2026.",
+     "significance": "Opens generative pages to third-party coding agents in every region, while in-app page generation stays U.S.-only.",
+     "sourceIds": [
+      "mc-genpages-external-2026"
+     ]
+    },
+    {
+     "sortKey": "2026-07-29",
+     "date": "July 29, 2026",
+     "event": "Prompt columns in Microsoft Dataverse reach general availability, storing the output of natural-language prompts over table data as persisted column values.",
+     "significance": "Persists AI-generated values in Dataverse, where apps, flows, reports and agents can reuse them.",
+     "sourceIds": [
+      "ms-prompt-columns-ga-2026"
+     ],
+     "consolidated": false
+    },
+    {
+     "sortKey": "2026-10-12",
+     "date": "October 12, 2026",
+     "event": "Microsoft announces (MC1505609) that the App Builder agent and vibe.powerapps.com will retire on November 30, 2026, with Copilot Cowork and Copilot Studio as the replacements for natural-language app creation.",
+     "significance": "Ends Power Apps' standalone vibe-coding experience less than a year after its launch.",
+     "sourceIds": [
+      "mc-appbuilder-retire-2026"
+     ]
+    },
+    {
+     "sortKey": "2026-11-01",
+     "date": "November 1, 2026",
+     "event": "AI Builder capacity add-ons reach end of life and new premium licenses stop carrying seeded AI Builder credits; existing entitlements are honored to the end of their terms.",
+     "significance": "Completes the switch of AI Builder to Copilot Credits for new purchases.",
+     "sourceIds": [
+      "mslearn-aib-credits-end"
+     ],
+     "consolidated": false
+    },
+    {
+     "sortKey": "2026-11-17",
+     "date": "November 17, 2026",
+     "event": "At Ignite 2026, app creation becomes generally available on the Copilot Managed Runtime, hosting apps built in Copilot Cowork, Copilot Studio, Copilot Code and a CLI inside the tenant.",
+     "significance": "Makes Microsoft's Copilot products, governed through Power Platform environments and Copilot Credits, the main route for generating apps from natural language.",
+     "sourceIds": [
+      "ms-d365-ignite-2026",
+      "mc-cmr-ga-2026",
+      "ms-copilot-ignite-2026"
+     ],
+     "highlight": true
     }
    ],
    "keyFacts": [
@@ -6958,10 +7435,47 @@
      ]
     },
     {
-     "claim": "Generative actions (also framed as generative orchestration)—where AI dynamically selects and orchestrates the plugins/actions/tools needed to fulfill a request—appeared as a Copilot Studio capability in the 2025 release wave 1.",
+     "claim": "Generative actions (also framed as generative orchestration)—where AI dynamically selects and orchestrates the plugins/actions/tools needed to fulfill a request—is described as a Copilot Studio capability in the 2025 release wave 1 plan.",
      "confidence": "medium",
      "sourceIds": [
       "ms-copilotstudio-genactions-2025"
+     ]
+    },
+    {
+     "claim": "Generative actions first appeared in Power Virtual Agents in limited preview at Build on May 23, 2023, and generative orchestration reached general availability in Copilot Studio for English (en-US) agents on March 31, 2025.",
+     "confidence": "high",
+     "sourceIds": [
+      "ms-build-2023",
+      "ms-cs-march-2025"
+     ]
+    },
+    {
+     "claim": "AI Builder credits ended in two stages: AI Builder capacity add-ons reached end of sale for new add-on customers on November 1, 2025, and add-ons and seeded credits in new premium licenses reached end of life on November 1, 2026. AI Builder features continued to run on Copilot Credits, with no automatic conversion between the currencies.",
+     "confidence": "high",
+     "sourceIds": [
+      "mslearn-aib-credits-end"
+     ]
+    },
+    {
+     "claim": "The Dataverse MCP Server entered public preview on May 20, 2025 and was declared generally available in the Ignite 2025 Book of News (November 18, 2025).",
+     "confidence": "high",
+     "sourceIds": [
+      "mscopilot-dataverse-multiagent-2025",
+      "ignite-bon-2025"
+     ]
+    },
+    {
+     "claim": "Generative pages built from external code-generation tools (such as GitHub Copilot or Claude Code) reached general availability on April 2, 2026 in all regions; the in-app 'Describe a page' option remained available only in the United States.",
+     "confidence": "high",
+     "sourceIds": [
+      "mc-genpages-external-2026"
+     ]
+    },
+    {
+     "claim": "For apps on the Copilot Managed Runtime (generally available from November 2026), Microsoft said a spending policy of 100 Copilot Credits (US$1) per user per month covered typical use, and that users with a Power Apps Premium license could run apps without a spending policy.",
+     "confidence": "high",
+     "sourceIds": [
+      "mc-cmr-ga-2026"
      ]
     }
    ],
@@ -6988,7 +7502,19 @@
     },
     {
      "heading": "Generative pages and generative actions (2025)",
-     "body": "By 2025 the generative wave moved from assistance toward agent-generated application surfaces. Generative pages in Power Apps let makers describe a page in natural language and receive a fully functional page; Microsoft first demonstrated the capability at Microsoft Build 2025 (May 2025) and brought it to public preview on July 21, 2025, expanding access to all of North America in a post by Ryan Cunningham [ms-newpowerapps-preview-2025]. It reached general availability in U.S. environments on November 5, 2025, in a post by Jason Green, generating React (and TypeScript) pages with Fluent UI controls, solution-aware components, and GPT-5-powered code generation [ms-genpages-ga-2025]. In parallel, Copilot Studio's 2025 release wave 1 introduced generative actions (also framed as generative orchestration), in which the AI dynamically chooses and orchestrates the plugins/actions/tools needed to satisfy a request rather than following pre-authored topics—extending the platform's generative model from authoring UI to orchestrating behavior [ms-copilotstudio-genactions-2025]. The through-line across the period is a steady abstraction upward: from discrete, trainable AI models in 2019 to pervasive natural-language copilots in 2023-2024 and, by 2025, to agentic generation of both pages and actions."
+     "body": "By 2025 the generative wave moved from assistance toward agent-generated application surfaces. Generative pages in Power Apps let makers describe a page in natural language and receive a fully functional page; Microsoft first demonstrated the capability at Microsoft Build 2025 (May 2025) and brought it to public preview on July 21, 2025, expanding access to all of North America in a post by Ryan Cunningham [ms-newpowerapps-preview-2025]. It reached general availability in U.S. environments on November 5, 2025, in a post by Jason Green, generating React (and TypeScript) pages with Fluent UI controls, solution-aware components, and GPT-5-powered code generation [ms-genpages-ga-2025]. In parallel, generative orchestration matured in Copilot Studio. Generative actions had first appeared in limited preview at Build in May 2023 [ms-build-2023], and generative orchestration reached general availability for English (en-US) agents on March 31, 2025 [ms-cs-march-2025]. In this mode the AI dynamically chooses and orchestrates the plugins/actions/tools needed to satisfy a request rather than following pre-authored topics—extending the platform's generative model from authoring UI to orchestrating behavior [ms-copilotstudio-genactions-2025]. The through-line across the period is a steady abstraction upward: from discrete, trainable AI models in 2019 to pervasive natural-language copilots in 2023-2024 and, by 2025, to agentic generation of both pages and actions."
+    },
+    {
+     "heading": "MCP, prompts and agents across the platform (2025-2026)",
+     "body": "In 2025 Microsoft began exposing Power Platform data and apps to AI agents through the Model Context Protocol (MCP), an open standard for connecting models to tools and data. On May 20, 2025 Nirav Shah, corporate vice president for Dataverse, announced a Dataverse MCP Server in public preview that made Dataverse data queryable by Copilot Studio agents [mscopilot-dataverse-multiagent-2025]. In a July 7, 2025 follow-up post, Julie Koesmarno described the server as a preview capability, 'not yet production-ready', that could be used from Microsoft Copilot Studio, Claude desktop or GitHub Copilot in Visual Studio Code, and announced a private preview of a remote server with fuller table operations from the end of that month [ms-dataverse-mcp-2025]. At Ignite in November 2025 the Book of News declared the Dataverse MCP Server generally available and introduced a Power Apps MCP Server in preview [ignite-bon-2025]; through it, Microsoft said, agents could call capabilities built into apps such as submitting approvals, filling out forms, retrieving records or requesting user input [ignite-bon-2025][siliconangle-powerplatform-2025], and Ryan Cunningham cited 'intelligent form filling' as an example [ms-newpowerapps-ignite-2025].\n\nThe same approach opened the platform's generative tools to third-party coding agents. Building and editing generative pages for model-driven apps from external code-generation tools such as GitHub Copilot or Claude Code, connected to a Dataverse environment, entered public preview in United States regions on February 25, 2026 and reached general availability on April 2, 2026; the external-tool route was supported in all regions while the in-app 'Describe a page' option remained limited to the United States [mc-genpages-external-2026]. Microsoft's October/November 2026 feature update listed public previews of GitHub-integrated agentic authoring of canvas apps in Power Apps studio, billed through GitHub, of generative pages that call Dataverse custom APIs, and of business apps in Work IQ, which let users find and update model-driven app data through natural-language conversation without opening the app [ms-pp-oct-2026].\n\nAI-generated values also moved into the data layer. Prompt columns let makers define a prompt over other columns of a Dataverse table and store the generated classifications, summaries or recommendations in the table for apps, flows, reports and agents to use. Microsoft announced their general availability on July 29, 2026, after a public preview from 2025, and said filtering which records a prompt runs on reduced AI Builder or Copilot credit consumption [ms-prompt-columns-ga-2026]."
+    },
+    {
+     "heading": "From AI Builder credits to Copilot Credits",
+     "body": "AI Builder had been sold since 2019 as a separately priced capacity add-on [wayback-aibuilder-2019], and its credits were also seeded into premium Power Apps, Power Automate and Dynamics 365 licenses. In October 2025 Microsoft announced a progressive end of AI Builder credits [mslearn-aib-credits-end]. On November 1, 2025 AI Builder capacity add-ons were withdrawn from sale to customers that did not already hold them. On November 1, 2026 the add-ons reached end of life and future premium licenses stopped carrying seeded AI Builder credits, although existing seeded credits and active add-ons were honored to the end of their contract terms [mslearn-aib-credits-end].\n\nMicrosoft stated that the change did not affect AI Builder features, which continued to be supported in all contexts using Copilot Credits, the currency already used by Copilot Studio. There was no automatic conversion between the two currencies: environments consumed AI Builder credits first and then Copilot Credits, and blocked AI Builder features when neither was available. Microsoft also regrouped AI Builder workloads into capability tiers (Basic, Standard, Premium and Content Processing), mapping, for example, sentiment analysis to the Basic tier and entity extraction to the Standard tier [mslearn-aib-credits-end]. For new purchases the transition ended AI Builder's separate metering, while its features remained available across the platform."
+    },
+    {
+     "heading": "App generation moves into Copilot (2025-2026)",
+     "body": "Natural-language app generation spread beyond Power Apps in late 2025. On October 28, 2025, Charles Lamanna announced App Builder, an agent in Microsoft 365 Copilot that created and deployed apps such as dashboards, charts, calculators and lists 'in minutes, no database setup required', storing data in Microsoft Lists, together with a Workflows agent built on the same infrastructure as Copilot Studio's agent flows; both were offered to customers in the Frontier early-access program [ms-m365-appbuilder-2025]. At Ignite on November 18, 2025, Ryan Cunningham introduced 'the new Power Apps', a developer experience at vibe.powerapps.com that he said combined 'the speed and simplicity of vibe coding' with the enterprise scalability of Power Platform; SiliconANGLE described a preview maker workspace that brought planning, data modeling and application design into one AI-powered canvas [ms-newpowerapps-ignite-2025][siliconangle-powerplatform-2025].\n\nBoth experiences were short-lived. A Message Center notice published on October 12, 2026 announced the retirement of the App Builder agent and vibe.powerapps.com on November 30, 2026. Apps in Copilot Cowork had reached Frontier customers on September 8, 2026, a public preview of apps in Copilot Studio began in early October, and new app creation in the retiring tools stopped in mid-October, when in-product migration became available. Microsoft said Copilot Cowork and Copilot Studio would 'become the primary experiences for creating apps using natural language' [mc-appbuilder-retire-2026].\n\nAt Ignite on November 17, 2026, Microsoft declared app creation generally available on the Copilot Managed Runtime [ms-d365-ignite-2026][ms-copilot-ignite-2026]. The runtime, an IT-governed platform for running code inside the Microsoft 365 tenant boundary, had entered public preview in September 2026 and supported apps created in Copilot Cowork, Copilot Studio, Copilot Code and a command-line tool, with worldwide rollout scheduled from mid-November to mid-December 2026. Users with a Power Apps Premium license could run such apps without a spending policy; for others, administrators set Copilot Credit spending policies, with Microsoft suggesting 100 credits (US$1) per user per month for typical use [mc-cmr-ga-2026]. Within about a year Microsoft had launched a Power Apps-branded vibe-coding site and scheduled its retirement, while generative pages and the established canvas and model-driven app types continued to receive AI features inside Power Apps [ms-pp-oct-2026]."
     }
    ],
    "citations": [
@@ -7144,6 +7670,161 @@
      "date": "2025",
      "sourceType": "official",
      "note": "Generative actions in Copilot Studio 2025 release wave 1: AI dynamically selects/orchestrates plugins, tools, topics, and actions ('generative orchestration'). Capability independently confirmed via Microsoft Learn ('Orchestrate agent behavior with generative AI'); exact preview/GA day not pinned here."
+    },
+    {
+     "id": "ms-build-2023",
+     "title": "Reinvent your AI assistants with generative answers, actions, and more in Microsoft Power Virtual Agents",
+     "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/reinvent-your-ai-assistants-with-generative-answers-actions-and-more-in-microsoft-power-virtual-agents/",
+     "author": "Omar Aftab",
+     "publisher": "Microsoft Copilot Blog",
+     "date": "2023-05-23",
+     "sourceType": "official",
+     "note": "Fetched; dated May 23, 2023; lists 'New Generative Actions capabilities—Limited preview'. Same source the conversational-ai page cites."
+    },
+    {
+     "id": "ms-cs-march-2025",
+     "title": "What's new in Copilot Studio: March 2025",
+     "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/whats-new-in-copilot-studio-march-2025/",
+     "author": "Omar Aftab",
+     "publisher": "Microsoft Copilot Blog",
+     "date": "2025-03-31",
+     "sourceType": "official",
+     "note": "Fetched; dated March 31, 2025; states generative orchestration is 'now available in general availability for English (en-US) agents'."
+    },
+    {
+     "id": "mscopilot-dataverse-multiagent-2025",
+     "title": "Announcing new Microsoft Dataverse capabilities for multi-agent operations",
+     "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/announcing-new-microsoft-dataverse-capabilities-for-multi-agent-operations/",
+     "author": "Nirav Shah",
+     "publisher": "Microsoft Copilot Blog",
+     "date": "2025-05-20",
+     "sourceType": "official",
+     "note": "Added by fact-check. Fetched; dated May 20, 2025, byline Nirav Shah, Corporate Vice President, Dataverse; states 'The Dataverse Model Context Protocol (MCP) server, now in public preview'. Microsoft's MC1187276 GA notice also says the server 'has been available in preview since May 2025'. Same source dataverse.json cites for this event."
+    },
+    {
+     "id": "ms-dataverse-mcp-2025",
+     "title": "Dataverse MCP Server: A Game Changer for AI-Driven Workflows",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/07/07/dataverse-mcp/",
+     "author": "Julie Koesmarno",
+     "publisher": "Microsoft Power Platform Blog",
+     "date": "2025-07-07",
+     "sourceType": "official",
+     "note": "Fetched; dated July 7, 2025; 'This is a preview capability', 'not yet production-ready', usable from Copilot Studio, Claude desktop or GitHub Copilot in VS Code; private preview of remote server 'Starting end of July'."
+    },
+    {
+     "id": "ignite-bon-2025",
+     "title": "Microsoft Ignite 2025 Book of News",
+     "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+     "publisher": "Microsoft News",
+     "date": "2025-11-18",
+     "sourceType": "conference",
+     "note": "Fetched; 'Dataverse Model Context Protocol (MCP) Server, now generally available'; 'The new Power Apps Model Context Protocol (MCP) Server, in preview'; new maker workspace in preview."
+    },
+    {
+     "id": "ms-newpowerapps-ignite-2025",
+     "title": "Inside the new Power Apps: The future of app development",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/11/18/inside-the-new-power-apps-the-future-of-app-development/",
+     "author": "Ryan Cunningham",
+     "publisher": "Microsoft Power Platform Blog",
+     "date": "2025-11-18",
+     "sourceType": "official",
+     "note": "Fetched; dated November 18, 2025; describes 'a completely new developer experience at vibe.powerapps.com' combining vibe coding with Power Platform scale, and agents using app capabilities through the Power Apps MCP Server."
+    },
+    {
+     "id": "siliconangle-powerplatform-2025",
+     "title": "Microsoft Power Platform get new agentic and governance capabilities",
+     "url": "https://siliconangle.com/2025/11/18/microsoft-power-platform-get-new-agentic-governance-capabilities/",
+     "author": "Paul Gillin",
+     "publisher": "SiliconANGLE",
+     "date": "2025-11-18",
+     "sourceType": "press",
+     "note": "Fetched; dated November 18, 2025; corroborates the preview maker workspace generating multi-page apps and the preview Power Apps MCP Server."
+    },
+    {
+     "id": "ms-m365-appbuilder-2025",
+     "title": "Microsoft 365 Copilot now enables you to build apps and workflows",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/10/28/microsoft-365-copilot-now-enables-you-to-build-apps-and-workflows/",
+     "author": "Charles Lamanna",
+     "publisher": "Microsoft 365 Blog",
+     "date": "2025-10-28",
+     "sourceType": "official",
+     "note": "Fetched; dated October 28, 2025; App Builder creates apps 'in minutes, no database setup required' with Microsoft Lists; App Builder and Workflows available to Frontier program customers; Workflows 'built on the same infrastructure that powers Agent Flows'."
+    },
+    {
+     "id": "mslearn-aib-credits-end",
+     "title": "End of AI Builder credits",
+     "url": "https://learn.microsoft.com/en-us/ai-builder/endofaibcredits",
+     "publisher": "Microsoft Learn",
+     "date": "2026-10-02",
+     "sourceType": "official",
+     "note": "Fetched (ms.date 2026-10-02); 'In October 2025, Microsoft announced a progressive end of AI Builder credits'; calendar table for 11/01/2025 and 11/01/2026; features 'continue to be supported in all contexts, using Copilot Credits'; no automatic conversion; Basic/Standard/Premium/Content Processing tiers."
+    },
+    {
+     "id": "mc-genpages-external-2026",
+     "title": "MC1268500 - Power Apps: Build generative pages using external code generation tools",
+     "url": "https://mc.merill.net/message/MC1268500",
+     "publisher": "Microsoft 365 Message Center (mirrored by mc.merill.net)",
+     "date": "2026-04-02",
+     "sourceType": "primary-archive",
+     "note": "Fetched; message text gives public preview in US regions on February 25, 2026 and general availability on April 2, 2026, with external tools usable in any region and 'Describe a page' US-only."
+    },
+    {
+     "id": "ms-prompt-columns-ga-2026",
+     "title": "Prompt Columns in GA: Turning Business Apps Data into Persisted AI Insights",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/07/29/prompt-columns-july2026/",
+     "author": "Vaishanavi Mirapurkar",
+     "publisher": "Microsoft Power Platform Blog",
+     "date": "2026-07-29",
+     "sourceType": "official",
+     "note": "Fetched; dated July 29, 2026; 'Prompt Columns in Microsoft Dataverse is now Generally Available'; links a public-preview post from August 2025; filtering reduces 'AIB or Copilot credit consumption'."
+    },
+    {
+     "id": "ms-pp-oct-2026",
+     "title": "What's new in Power Platform: October/November 2026 feature update",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-october-2026-feature-update/",
+     "author": "Tiffany Treacy",
+     "publisher": "Microsoft Power Platform Blog",
+     "date": "2026-11-10",
+     "sourceType": "official",
+     "note": "Fetched (first two of three parts); lists public previews of GitHub-integrated agentic authoring of canvas apps, generative pages calling Dataverse custom APIs, and business apps in Work IQ, plus a 'Migrate apps created from Power Apps Vibe' article."
+    },
+    {
+     "id": "mc-appbuilder-retire-2026",
+     "title": "MC1505609: Microsoft 365 Copilot and Power Apps: Retirement of App Builder agent and vibe.powerapps.com",
+     "url": "https://msmessagecenter.com/MC1505609/",
+     "publisher": "Microsoft 365 Message Center (mirrored by msmessagecenter.com)",
+     "date": "2026-10-12",
+     "sourceType": "primary-archive",
+     "note": "Fetched; published 2026-10-12; timeline of September 8, early October, mid-October and November 30, 2026 retirement; Copilot Cowork and Copilot Studio 'will become the primary experiences for creating apps using natural language'."
+    },
+    {
+     "id": "mc-cmr-ga-2026",
+     "title": "MC1558033 - Microsoft 365 Copilot: Copilot Managed Runtime expands app building at general availability",
+     "url": "https://mc.merill.net/message/MC1558033",
+     "publisher": "Microsoft 365 Message Center (mirrored by mc.merill.net)",
+     "date": "2026-11-17",
+     "sourceType": "primary-archive",
+     "note": "Fetched; published November 17, 2026; public preview since September 2026, GA rollout mid-November to mid-December 2026, app creation in Copilot Cowork, Copilot Studio, Copilot Code and CLI; 100 credits (US$1) per user per month; Power Apps Premium users need no spending policy."
+    },
+    {
+     "id": "ms-copilot-ignite-2026",
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "author": "Jared Spataro",
+     "publisher": "Microsoft Copilot Blog",
+     "date": "2026-11-17",
+     "sourceType": "official",
+     "note": "Fetched; dated November 17, 2026; 'Copilot Managed Runtime for securely hosting and managing apps is now generally available'."
+    },
+    {
+     "id": "ms-d365-ignite-2026",
+     "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot",
+     "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+     "author": "Jeff Teper",
+     "publisher": "Microsoft Dynamics 365 Blog",
+     "date": "2026-11-17",
+     "sourceType": "official",
+     "note": "Fetched; dated November 17, 2026; 'starting today, app creation is generally available and runs on the Copilot Managed Runtime'."
     }
    ],
    "corrections": [
@@ -7176,6 +7857,24 @@
      "original": "AI Builder USD 500 per unit/month pricing carried at confidence 'medium' resting solely on a Wayback capture.",
      "corrected": "Raised the pricing key fact to 'high' and annotated the corroboration; noted the Wayback URL could not be directly re-fetched by the verifying tool.",
      "reason": "The USD 500 per-unit/month AI Builder capacity add-on price is independently corroborated by Microsoft Power Platform licensing documentation of the period, so the underlying claim is well-supported even though the archive.org capture itself was not directly retrievable during verification."
+    },
+    {
+     "field": "section:Generative pages and generative actions (2025)",
+     "original": "In parallel, Copilot Studio's 2025 release wave 1 introduced generative actions (also framed as generative orchestration)",
+     "corrected": "Generative actions had first appeared in limited preview at Build in May 2023, and generative orchestration reached general availability for English (en-US) agents on March 31, 2025.",
+     "reason": "The capability was not introduced in the 2025 release wave 1: Microsoft's May 23, 2023 Build post lists generative actions in limited preview, and the March 31, 2025 Copilot Studio roundup states generative orchestration's GA for en-US agents."
+    },
+    {
+     "field": "timeline:2025-05-19",
+     "original": "Generative actions (generative orchestration) surface in Copilot Studio's 2025 release wave 1.",
+     "corrected": "Separately, generative orchestration in Copilot Studio (generative actions had been in limited preview since May 2023) reached general availability for English agents on March 31, 2025.",
+     "reason": "Same as above; the event implied a 2025 debut and gave no date. Sources: ms-build-2023, ms-cs-march-2025."
+    },
+    {
+     "field": "keyFacts[13]",
+     "original": "appeared as a Copilot Studio capability in the 2025 release wave 1.",
+     "corrected": "is described as a Copilot Studio capability in the 2025 release wave 1 plan.",
+     "reason": "Narrowed the claim to what its cited release-plan source supports; the dated history is in a new key fact citing ms-build-2023 and ms-cs-march-2025."
     }
    ],
    "verificationNotes": "All timeline dates, GA/preview distinctions, renames, and citations were checked against primary Microsoft sources (release-plan pages and product-blog posts) plus corroborating press. Confirmed exactly: AI Builder announced/public-preview June 10, 2019 at the Business Applications Summit by Charles Lamanna (intro blog verified; capabilities include binary classification, text classification, object detection, business-card reader, form processing, on Common Data Service); AI Builder core GA Oct 1, 2019 with form processing/object detection still preview and text/language models preview Oct 4, 2019 (2019 wave 2 release plan verified line-by-line, incl. enhanced Power Automate integration GA Feb 17, 2020). Copilot platform-wide announcement March 16, 2023 at 'Future of Work with AI', powered by Azure OpenAI Service with GPT, experimental previews US/English-by-signup (both Microsoft blogs verified; US/English-by-signup is stated in Ryan Cunningham's Power Apps next-gen blog; TechCrunch confirmed). October 2022 Power Automate preview and ~50% flow-dev-time reduction verified in the platform blog. Power Automate 2023 wave 2 release plan verified: Copilot-in-cloud-flows-designer public preview May 23, 2023 / GA Oct 14, 2023, new cloud-flows designer GA Oct 8, 2023 (the two distinct dates in the package are correct). Copilot in Power Apps GA Oct 18, 2023 and the 126,000+ organizations figure confirmed. PVA -> Copilot Studio at Ignite Nov 15, 2023 (Omar Aftab) confirmed; the Rishona Elijah MVP blog exists at the cited URL/date. Power Pages Maker Copilot GA May 2, 2024 (Meera Mahabala) verified, including the Build 2023 public-preview origin, learning assistant, worldwide rollout, and French-Canada localization in June 2024. Generative pages GA in U.S. environments Nov 5, 2025 (Jason Green) verified, including GPT-5/React/Fluent UI/solution-aware components. Two substantive fixes: (1) the missing neowin-bizapps-2019 citation was added with a real matching article; (2) the generative-pages preview timing was corrected — Build 2025 (May) was the demonstration, public preview began July 21, 2025 (North America) per Cunningham's blog, now added as a citation. Generative-actions confidence was raised from low to medium after independently confirming 'generative orchestration' in Copilot Studio 2025 wave 1. The only source not directly re-fetchable was the archive.org AI Builder capture (web.archive.org blocked for the tool), but the USD 500 per-unit/month price is independently corroborated by Microsoft licensing docs, so it is retained.",
@@ -9523,7 +10222,7 @@
   {
    "title": "History of Microsoft Power Platform: Governance, ALM, and Architecture",
    "stream": "Governance, application lifecycle management (ALM), and architecture — environments, solutions (managed vs. unmanaged), the Center of Excellence (CoE) Starter Kit, Power Platform pipelines and ALM tooling, the Power Platform Admin Center, the Dataverse security model, and Managed Environments.",
-   "summary": "The governance, application-lifecycle-management (ALM), and architectural machinery of Microsoft Power Platform did not appear with the \"Power Platform\" brand in 2018; it was inherited from more than a decade of Dynamics CRM engineering. The concept of packaging customizations into managed and unmanaged solutions was introduced with Microsoft Dynamics CRM 2011, and the role-based security model built on business units, teams, and column-level (field) security likewise originates from the CRM/XRM platform. When Microsoft introduced PowerApps, Microsoft Flow, and the Common Data Model in 2016 (PowerApps and Flow reached general availability on October 31 / November 1, 2016), and then rebuilt the data backbone as \"Common Data Service for Apps\" on the Dynamics 365/XRM platform in the 2018 spring wave, these older ALM and security primitives were carried forward largely intact.\n\nMicrosoft coined the \"Power Platform\" umbrella in 2018 to unify Power BI, PowerApps, and Microsoft Flow, and it launched the Power Platform Admin Center in public preview on September 25, 2018 as a converged destination for environments, Common Data Service (for Apps) analytics, and support. The underlying data service was renamed several times: from Common Data Service to Common Data Service for Apps and, on November 16, 2020, to Microsoft Dataverse — a rename accompanied by terminology changes (entities became tables, fields became columns, option sets became choices, records became rows). These frequent renames are a recurring feature of the platform's history and a common source of confusion between announcement, preview, and general-availability (GA) milestones.\n\nGovernance tooling initially took the form of a community-driven, low-code reference implementation. The PowerApps Center of Excellence (CoE) Starter Kit was first published on the Power Apps blog on June 20, 2019 (author Denise Moran), offering Core, Governance, and Nurture components built from Power Apps, Power Automate, Power BI, and Dataverse to inventory and govern tenant-wide assets. It grew through near-monthly releases and later absorbed the ALM Accelerator (introduced January 18, 2022) for source-control-based deployment on Azure DevOps.\n\nOver 2022–2023 Microsoft shifted governance and ALM from downloadable kits toward in-product, first-party capabilities. Managed Environments entered public preview on July 12, 2022 and reached general availability on October 12, 2022, delivering weekly admin digests, sharing limits, and one-click activation with no additional license required. Power Platform pipelines — first-party deployment automation that runs inside Managed Environments — entered public preview on December 7, 2022 and became generally available on March 1, 2023. The Power Platform Admin Center itself was later redesigned, entering public preview in November 2024 (Microsoft's release plan lists November 18, 2024; a Microsoft community post frames November 24, 2024 as availability to all customers) and reaching GA on May 19, 2025.\n\nBy 2026 this shift had come full circle: Microsoft ceased ongoing feature investment in the CoE Starter Kit — monthly releases stopped around February 2026 and Microsoft's documentation now declares it \"no longer actively maintained\" — folding its governance, monitoring, and adoption capabilities into the Power Platform Admin Center and Managed Environments. The arc of the platform's governance and ALM story is therefore one of continuity beneath renaming — CRM-era solution and security concepts, surfaced first through community low-code kits, then progressively productized as native, license-inclusive administrative capabilities.",
+   "summary": "The governance, application-lifecycle-management (ALM), and architectural machinery of Microsoft Power Platform did not appear with the \"Power Platform\" brand in 2018; it was inherited from more than a decade of Dynamics CRM engineering. The concept of packaging customizations into managed and unmanaged solutions was introduced with Microsoft Dynamics CRM 2011, and the role-based security model built on business units, teams, and column-level (field) security likewise originates from the CRM/XRM platform. When Microsoft introduced PowerApps, Microsoft Flow, and the Common Data Model in 2016 (PowerApps and Flow reached general availability on October 31 / November 1, 2016), and then rebuilt the data backbone as \"Common Data Service for Apps\" on the Dynamics 365/XRM platform in the 2018 spring wave, these older ALM and security primitives were carried forward largely intact.\n\nMicrosoft coined the \"Power Platform\" umbrella in 2018 to unify Power BI, PowerApps, and Microsoft Flow, and it launched the Power Platform Admin Center in public preview on September 25, 2018 as a converged destination for environments, Common Data Service (for Apps) analytics, and support. The underlying data service was renamed several times: from Common Data Service to Common Data Service for Apps and, on November 16, 2020, to Microsoft Dataverse — a rename accompanied by terminology changes (entities became tables, fields became columns, option sets became choices, records became rows). These frequent renames are a recurring feature of the platform's history and a common source of confusion between announcement, preview, and general-availability (GA) milestones.\n\nGovernance tooling initially took the form of a community-driven, low-code reference implementation. The PowerApps Center of Excellence (CoE) Starter Kit was first published on the Power Apps blog on June 20, 2019 (author Denise Moran), offering Core, Governance, and Nurture components built from Power Apps, Power Automate, Power BI, and Dataverse to inventory and govern tenant-wide assets. It grew through near-monthly releases and later absorbed the ALM Accelerator (introduced January 18, 2022) for source-control-based deployment on Azure DevOps.\n\nOver 2022–2023 Microsoft shifted governance and ALM from downloadable kits toward in-product, first-party capabilities. Managed Environments entered public preview on July 12, 2022 and reached general availability on October 12, 2022, delivering weekly admin digests, sharing limits, and one-click activation with no additional license required. Power Platform pipelines — first-party deployment automation that runs inside Managed Environments — entered public preview on December 7, 2022 and became generally available on March 1, 2023. The Power Platform Admin Center itself was later redesigned, entering public preview in November 2024 (Microsoft's release plan lists November 18, 2024; a Microsoft community post frames November 24, 2024 as availability to all customers) and reaching GA on May 19, 2025.\n\nBy 2026 this shift had come full circle: Microsoft ceased ongoing feature investment in the CoE Starter Kit — its final monthly release was published on February 10, 2026 [github-coe-feb2026-release], Microsoft's documentation declared it \"no longer actively maintained\" by May 2026 [coe-transition-learn], and its GitHub repository was archived on July 2, 2026 [github-coe-repo-2026] — folding its governance, monitoring, and adoption capabilities into the Power Platform Admin Center and Managed Environments. Over 2024–2026 governance also turned toward source control and AI agents. Environment groups and rules reached general availability in May 2024 [msblog-environment-groups-ga-2024]; native Git integration entered public preview in November 2024 and reached GA on April 22, 2025 [msblog-git-integration-preview-2024][msblog-git-integration-ga-2025]; the admin center's inventory added Copilot Studio agents and reached GA in March 2026 [releaseplan-agent-inventory-2025][msblog-march-2026-feature-update]; and Microsoft Agent 365, a control plane for agents announced in November 2025, reached GA on May 1, 2026 [ms365blog-agent-365-2025][mssecurity-agent-365-ga-2026]. From November 15, 2026 new developer environments had to be Managed Environments, as Microsoft deprecated unmanaged developer environments [learn-important-changes-dev-env-2026]. The arc of the platform's governance and ALM story is therefore one of continuity beneath renaming — CRM-era solution and security concepts, surfaced first through community low-code kits, then progressively productized as native, license-inclusive administrative capabilities.",
    "timeline": [
     {
      "sortKey": "2011-01-01",
@@ -9642,6 +10341,24 @@
      ]
     },
     {
+     "sortKey": "2024-05-16",
+     "date": "May 16, 2024",
+     "event": "Microsoft announces general availability of environment groups and rules, together with environment routing.",
+     "significance": "Lets admins apply Managed Environments policies to sets of environments and steer makers away from the shared default environment.",
+     "sourceIds": [
+      "msblog-environment-groups-ga-2024"
+     ]
+    },
+    {
+     "sortKey": "2024-11-11",
+     "date": "November 11, 2024",
+     "event": "Git integration in Power Platform enters public preview (authors Casey Burke and Shan McArthur), initially requiring an Azure DevOps Git repository.",
+     "significance": "Brings source control into the solutions experience, replacing the need for the ALM Accelerator's external tooling.",
+     "sourceIds": [
+      "msblog-git-integration-preview-2024"
+     ]
+    },
+    {
      "sortKey": "2024-11-18",
      "date": "November 2024 (release plan: November 18, 2024)",
      "event": "The redesigned ('new and improved') Power Platform Admin Center enters public preview, reorganizing functionality into task-oriented pages and adding monitoring experiences. Microsoft's 2024 release wave 2 release plan lists the public-preview date as November 18, 2024; a Microsoft community post frames November 24, 2024 as availability to all customers.",
@@ -9650,6 +10367,16 @@
       "ppac-new-2024",
       "ppac-new-community-2024"
      ]
+    },
+    {
+     "sortKey": "2025-04-22",
+     "date": "April 22, 2025",
+     "event": "Git integration in Power Platform reaches general availability, with most solution components supported and availability in Copilot Studio and other maker portals.",
+     "significance": "Pairs first-party source control with pipelines, giving makers a native inner and outer ALM loop for apps and agents.",
+     "sourceIds": [
+      "msblog-git-integration-ga-2025"
+     ],
+     "highlight": true
     },
     {
      "sortKey": "2025-05-19",
@@ -9661,13 +10388,99 @@
      ]
     },
     {
-     "sortKey": "2026-02-01",
-     "date": "2026",
-     "event": "Microsoft ends ongoing feature investment in the CoE Starter Kit (monthly releases cease around February 2026; documentation declares it 'no longer actively maintained' by mid-2026), folding its capabilities into the Power Platform Admin Center and Managed Environments.",
+     "sortKey": "2025-06-02",
+     "date": "June 2, 2025",
+     "event": "A Copilot Studio agent inventory page in the Power Platform Admin Center enters public preview (GA March 31, 2026, per the release plan).",
+     "significance": "Extends tenant-wide inventory from apps and flows to agents.",
+     "sourceIds": [
+      "releaseplan-agent-inventory-2025"
+     ]
+    },
+    {
+     "sortKey": "2025-11-18",
+     "date": "November 18, 2025",
+     "event": "Microsoft announces Microsoft Agent 365, a control plane for AI agents, in early access through its Frontier program.",
+     "significance": "Shifts cross-platform agent governance to a Microsoft 365-level product rather than the Power Platform Admin Center alone.",
+     "sourceIds": [
+      "ms365blog-agent-365-2025",
+      "computerworld-agent-365-2025"
+     ],
+     "consolidated": false
+    },
+    {
+     "sortKey": "2026-02-10",
+     "date": "February 10, 2026",
+     "event": "The final monthly release of the CoE Starter Kit, \"CoE Starter Kit February 2026,\" is published on GitHub.",
+     "significance": "Ends the near-monthly release cadence the kit had kept since 2019.",
+     "sourceIds": [
+      "github-coe-feb2026-release",
+      "rencore-coe-eol-2026"
+     ]
+    },
+    {
+     "sortKey": "2026-03-19",
+     "date": "March 19, 2026",
+     "event": "Microsoft's March 2026 feature update announces general availability of Power Platform inventory, a unified admin-center view of flows, agent flows and workflows across environments.",
+     "significance": "Provides the first-party replacement for the CoE Starter Kit's inventory components.",
+     "sourceIds": [
+      "msblog-march-2026-feature-update",
+      "learn-ppac-inventory-2026"
+     ]
+    },
+    {
+     "sortKey": "2026-05-01",
+     "date": "May 1, 2026",
+     "event": "Microsoft Agent 365 reaches general availability at US$15 per user per month standalone, or included in Microsoft 365 E7.",
+     "significance": "Makes a licensed, cross-platform agent registry and governance layer available alongside the Power Platform Admin Center.",
+     "sourceIds": [
+      "mssecurity-agent-365-ga-2026"
+     ],
+     "highlight": true
+    },
+    {
+     "sortKey": "2026-05-07",
+     "date": "May 7, 2026",
+     "event": "Microsoft ends ongoing feature investment in the CoE Starter Kit. Its Microsoft Learn transition page, dated May 7, 2026, declares the kit 'no longer actively maintained', says issues are no longer reviewed, and maps its scenarios to the Power Platform Admin Center's Inventory, Usage, Monitor, and Actions experiences.",
      "significance": "Completes the transition from community low-code governance kit to first-party, in-product governance.",
      "sourceIds": [
       "coe-learn-overview",
       "coe-transition-learn"
+     ]
+    },
+    {
+     "sortKey": "2026-07-02",
+     "date": "July 2, 2026",
+     "event": "Microsoft archives the CoE Starter Kit GitHub repository, making it read-only.",
+     "significance": "Formally closes the community-facing development of the kit.",
+     "sourceIds": [
+      "github-coe-repo-2026"
+     ]
+    },
+    {
+     "sortKey": "2026-08-31",
+     "date": "August 31, 2026",
+     "event": "GitHub support for Power Platform's native Git integration enters public preview, adding a second Git provider beside Azure DevOps.",
+     "significance": "Opens first-party source control to the most widely used Git host.",
+     "sourceIds": [
+      "releaseplan-github-git-2026"
+     ]
+    },
+    {
+     "sortKey": "2026-11-15",
+     "date": "November 15, 2026",
+     "event": "Creation of unmanaged developer environments ends, including those created by the Power Apps Developer Plan; existing ones are scheduled for suspension from December 15, 2026 and deletion from January 15, 2027.",
+     "significance": "Makes Managed Environments mandatory for developer environments, bringing them under admin policies and insights.",
+     "sourceIds": [
+      "learn-important-changes-dev-env-2026"
+     ]
+    },
+    {
+     "sortKey": "2026-11-17",
+     "date": "November 17–20, 2026",
+     "event": "At Ignite 2026 Microsoft expands Agent 365: usage insights for its prebuilt agents become generally available without an Agent 365 license, and an action center for inactive and ownerless agents is announced for private preview in December.",
+     "significance": "Continues the move of agent governance into Agent 365 and the Microsoft 365 admin center.",
+     "sourceIds": [
+      "ms-ignite-2026-book-of-news"
      ]
     }
    ],
@@ -9745,7 +10558,7 @@
      ]
     },
     {
-     "claim": "By 2026 Microsoft ended ongoing feature investment in the CoE Starter Kit, with its capabilities being delivered natively via the Power Platform Admin Center and Managed Environments; monthly releases stopped around February 2026 and Microsoft documentation now states the kit is no longer actively maintained.",
+     "claim": "By 2026 Microsoft ended ongoing feature investment in the CoE Starter Kit, with its capabilities being delivered natively via the Power Platform Admin Center and Managed Environments; the final monthly release was published on February 10, 2026, Microsoft's transition page (dated May 7, 2026) states the kit is no longer actively maintained, and the GitHub repository was archived on July 2, 2026.",
      "confidence": "high",
      "sourceIds": [
       "coe-learn-overview",
@@ -9775,6 +10588,44 @@
       "cnbc-2019",
       "cds-cdm-2016"
      ]
+    },
+    {
+     "claim": "Microsoft Agent 365 became generally available on May 1, 2026, priced at US$15 per user per month standalone and included in Microsoft 365 E7.",
+     "confidence": "high",
+     "sourceIds": [
+      "mssecurity-agent-365-ga-2026"
+     ]
+    },
+    {
+     "claim": "Power Platform inventory reflects created, updated or deleted resources within 15 minutes and, as of November 2026, covered agents, apps, flows, Power Pages sites (preview), connectors, environments and environment groups.",
+     "confidence": "high",
+     "sourceIds": [
+      "learn-ppac-inventory-2026"
+     ]
+    },
+    {
+     "claim": "Managed Environments are an entitlement of standalone Power Apps, Power Automate, Copilot Studio, Power Pages and Dynamics 365 licenses but not of the Power Apps Developer Plan; from November 15, 2026 each user can create only one managed developer environment.",
+     "confidence": "high",
+     "sourceIds": [
+      "learn-important-changes-dev-env-2026"
+     ]
+    },
+    {
+     "claim": "Git integration in Power Platform went from public preview (November 11, 2024, Azure DevOps only) to general availability (April 22, 2025), with GitHub support entering public preview on August 31, 2026.",
+     "confidence": "high",
+     "sourceIds": [
+      "msblog-git-integration-preview-2024",
+      "msblog-git-integration-ga-2025",
+      "releaseplan-github-git-2026"
+     ]
+    },
+    {
+     "claim": "Microsoft's March 2026 feature update (March 19, 2026) announced Power Platform inventory as generally available, while the release plan for the Copilot Studio agent inventory page lists GA on March 31, 2026.",
+     "confidence": "medium",
+     "sourceIds": [
+      "msblog-march-2026-feature-update",
+      "releaseplan-agent-inventory-2025"
+     ]
     }
    ],
    "narrativeSections": [
@@ -9791,12 +10642,20 @@
      "body": "Power Platform ALM is built on the solution model inherited from Dynamics CRM. Microsoft's guidance codifies the discipline: unmanaged solutions are edited in development environments and treated as the source of truth, while managed solutions are produced by exporting an unmanaged solution as managed and are deployed as build artifacts to downstream test, UAT, and production environments where their components cannot be edited directly [solutions-alm-learn].\n\nFor years, source-control-based ALM required stitching together external tooling. The ALM Accelerator for Power Platform, introduced on January 18, 2022 in public preview, packaged this into a canvas app — originally developed for Microsoft's own internal CoE and then open-sourced within the CoE Starter Kit — that lets makers export solution components to Git and raise deployment requests on top of Azure DevOps pipelines [alm-accelerator-2022].\n\nMicrosoft then brought deployment automation in-product with Power Platform pipelines, announced in public preview on December 7, 2022 and generally available on March 1, 2023. Pipelines run inside Managed Environments and are pitched as simpler and more approachable than external DevOps tooling: admins configure a pipeline in minutes, makers deploy through a guided interface with automatic connection and environment-variable mapping, and pro developers can trigger runs via the Power Platform CLI. Pipelines require one or more Managed Environments, an enforcement Microsoft indicated it would apply in the second half of 2023, and include safeguards such as pre-deployment validation [pipelines-preview-2022][pipelines-ga-2023][pipelines-overview-learn]."
     },
     {
+     "heading": "Native Git integration (2024–2026)",
+     "body": "Microsoft moved source control into the product on November 11, 2024, when Casey Burke and Shan McArthur announced Git integration in Power Platform in public preview. The first release required an Azure DevOps Git repository [msblog-git-integration-preview-2024]. Where the ALM Accelerator had layered Git over Azure DevOps pipelines from a canvas app [alm-accelerator-2022], the native feature worked from the solutions experience itself.\n\nGit integration reached general availability on April 22, 2025. Microsoft said most solution components were supported, that the feature was available in Copilot Studio and other maker portals, and that it paired with pipelines to cover both the inner loop of development and the outer loop of deployment for agents and apps [msblog-git-integration-ga-2025]. Microsoft's 2026 release wave 1 plan recorded a public preview of GitHub as a second Git provider on August 31, 2026, along with new public APIs for automation [releaseplan-github-git-2026][releaseplan-ppgov-2026wave1]."
+    },
+    {
      "heading": "The Center of Excellence (CoE) Starter Kit",
-     "body": "The CoE Starter Kit was Microsoft's first broadly adopted governance and adoption toolkit and, notably, was itself a low-code reference implementation. It was first published on the Power Apps blog on June 20, 2019 as the 'PowerApps Center of Excellence Starter Kit' (author Denise Moran), organized into three pillars: Core Components for inventory and administration, Governance Components for compliance and archival processes, and Nurture Components for community onboarding and training [powerapps-coe-2019]. A Wayback Machine capture of the original powerapps.microsoft.com announcement page, dated July 15, 2019 (HTTP 200), preserves this first-release description at a URL that has since been retired [wayback-coe-2019].\n\nThe kit's foundation is a Dataverse data model plus flows that use the admin connectors (Power Platform for Admins, Power Apps for Admins, Power Automate Management) to collect tenant-wide resource information, surfaced through Power Apps and Power BI dashboards [coe-learn-overview]. Through 2021–2022 it expanded rapidly via near-monthly releases and grew to cover additional products.\n\nBy 2026 Microsoft's strategy had shifted decisively toward delivering these capabilities natively. Microsoft ended ongoing feature investment in the CoE Starter Kit — monthly releases stopped around February 2026 — and current documentation states the kit is no longer actively maintained, with its core capabilities now delivered through the Power Platform Admin Center's Inventory, Usage, Monitor, and Actions experiences and through Managed Environments [coe-learn-overview][coe-transition-learn]."
+     "body": "The CoE Starter Kit was Microsoft's first broadly adopted governance and adoption toolkit and, notably, was itself a low-code reference implementation. It was first published on the Power Apps blog on June 20, 2019 as the 'PowerApps Center of Excellence Starter Kit' (author Denise Moran), organized into three pillars: Core Components for inventory and administration, Governance Components for compliance and archival processes, and Nurture Components for community onboarding and training [powerapps-coe-2019]. A Wayback Machine capture of the original powerapps.microsoft.com announcement page, dated July 15, 2019 (HTTP 200), preserves this first-release description at a URL that has since been retired [wayback-coe-2019].\n\nThe kit's foundation is a Dataverse data model plus flows that use the admin connectors (Power Platform for Admins, Power Apps for Admins, Power Automate Management) to collect tenant-wide resource information, surfaced through Power Apps and Power BI dashboards [coe-learn-overview]. Through 2021–2022 it expanded rapidly via near-monthly releases and grew to cover additional products.\n\nBy 2026 Microsoft's strategy had shifted decisively toward delivering these capabilities natively. Microsoft ended ongoing feature investment in the CoE Starter Kit. Its last monthly release, \"CoE Starter Kit February 2026,\" was published on GitHub on February 10, 2026 [github-coe-feb2026-release]. Microsoft's transition page, dated May 7, 2026, stated that the kit was no longer actively maintained and that issues were no longer reviewed, and it mapped the kit's scenarios to the Power Platform Admin Center's Inventory, Usage, Monitor, and Actions experiences; the overview page added that Managed Environments would replace certain CoE features [coe-transition-learn][coe-learn-overview].\n\nMicrosoft archived the kit's GitHub repository on July 2, 2026, leaving it read-only, with a notice that the kit was \"no longer receiving ongoing feature investments or updates\" [github-coe-repo-2026]. The transition page said the kit remained available for existing and new deployments but would not gain new capabilities, and it pointed administrators to the Power Platform CLI, the Power Platform API, the inventory API and the Power Platform for Admins V2 connector for programmatic governance [coe-transition-learn]. Commentators noted that deployed flows, apps and dashboards kept running, and some argued that the admin center did not yet cover every CoE scenario [rencore-coe-eol-2026]."
     },
     {
      "heading": "Managed Environments and the shift to in-product governance",
-     "body": "Managed Environments marked Microsoft's move from optional, community-maintained governance kits to first-party governance built into the platform. Announced in public preview on July 12, 2022 (author Julie Strauss), the first wave delivered three capabilities: a weekly admin digest surfacing adoption insights and inactive apps/flows without requiring a custom data-lake setup; sharing limits letting admins cap how widely a canvas app is shared or block sharing with security groups; and one-click 'easy activation' from the Power Platform Admin Center. Crucially, Managed Environments was included with existing standalone Power Apps and Power Automate licenses at no extra cost [managed-env-preview-2022].\n\nManaged Environments reached general availability on October 12, 2022 (announced by Ryan Cunningham), rolling out progressively across regions and framed as the way to 'govern low-code apps without stifling innovation' [managed-env-ga-2022][managed-env-future-2022]. It became a structural dependency for later features — most notably Power Platform pipelines, which run only within Managed Environments. Microsoft's own guidance now frames Managed Environments as the successor to portions of the CoE Starter Kit, explicitly noting that Managed Environments features (welcome content, weekly digest, sharing limits, data-policy visibility) parallel and will progressively replace equivalent CoE Starter Kit capabilities [coe-learn-overview]."
+     "body": "Managed Environments marked Microsoft's move from optional, community-maintained governance kits to first-party governance built into the platform. Announced in public preview on July 12, 2022 (author Julie Strauss), the first wave delivered three capabilities: a weekly admin digest surfacing adoption insights and inactive apps/flows without requiring a custom data-lake setup; sharing limits letting admins cap how widely a canvas app is shared or block sharing with security groups; and one-click 'easy activation' from the Power Platform Admin Center. Crucially, Managed Environments was included with existing standalone Power Apps and Power Automate licenses at no extra cost [managed-env-preview-2022].\n\nManaged Environments reached general availability on October 12, 2022 (announced by Ryan Cunningham), rolling out progressively across regions and framed as the way to 'govern low-code apps without stifling innovation' [managed-env-ga-2022][managed-env-future-2022]. It became a structural dependency for later features — most notably Power Platform pipelines, which run only within Managed Environments. Microsoft's guidance framed Managed Environments as the successor to portions of the CoE Starter Kit, explicitly noting that Managed Environments features (welcome content, weekly digest, sharing limits, data-policy visibility) parallel and will progressively replace equivalent CoE Starter Kit capabilities [coe-learn-overview].\n\nEnvironment groups extended Managed Environments from single environments to sets of them. Microsoft announced general availability of environment groups and rules on May 16, 2024, letting admins apply Managed Environments capabilities to every environment in a group, together with environment routing, which directs makers to personal developer environments instead of the shared default environment [msblog-environment-groups-ga-2024][learn-important-changes-dev-env-2026].\n\nIn 2026 Microsoft made Managed Environments the only form of developer environment. From November 15, 2026 users could no longer create unmanaged developer environments, including those provisioned by the free Power Apps Developer Plan; existing ones were scheduled for suspension from December 15, 2026 and deletion from January 15, 2027, and each user could create only one managed developer environment. Microsoft said unmanaged developer environments sat outside governance controls such as Managed Environments policies, usage insights and sharing limits. The same guidance listed Managed Environments as an entitlement of standalone Power Apps, Power Automate, Copilot Studio, Power Pages and Dynamics 365 licenses, but not of the Developer Plan [learn-important-changes-dev-env-2026]. Microsoft's 2026 release wave 1 plan also described an \"Agentic Center of Enablement,\" three AI agents (Highlights, Insights and Action Plan) in the admin center's Actions area, enabled for tenants with at least one managed environment and announced for public preview in September 2026 [releaseplan-agentic-coe-2026]."
+    },
+    {
+     "heading": "Agent governance and Microsoft Agent 365 (2025–2026)",
+     "body": "As Copilot Studio agents spread, Microsoft extended the admin center's inventory to them. A Copilot Studio page in the Power Platform Admin Center gave administrators a tenant-wide list of custom agents, aimed at finding orphaned agents, agents in unapproved geographies and inactive agents; Microsoft's release plan records its public preview on June 2, 2025 and general availability on March 31, 2026 [releaseplan-agent-inventory-2025]. Microsoft's March 2026 feature update announced general availability of Power Platform inventory [msblog-march-2026-feature-update]. As of November 2026 the inventory covered agents built in Copilot Studio and Microsoft 365 Copilot Agent Builder alongside apps, flows, Power Pages sites (in preview), connectors and environments, reflected changes within 15 minutes, and let administrators block a published agent or canvas app [learn-ppac-inventory-2026]. The 2026 release wave 1 plan added environment-level policies that could require Microsoft Entra ID authentication for agents or prohibit anonymous access, in public preview from May 31, 2026 with general availability planned for September 2026 [releaseplan-agent-security-2026].\n\nAgent governance across products moved to Microsoft Agent 365. Charles Lamanna announced it on November 18, 2025 as \"the control plane for AI agents,\" built on five capabilities: registry, access control, visualization, interoperability and security [ms365blog-agent-365-2025]. Computerworld reported that it was available in early access through Microsoft's Frontier program, that each agent received a Microsoft Entra identity, and quoted Gartner's Alastair Woolcock that organizations \"won't want to govern agents via a multitude of control planes and vendors\" [computerworld-agent-365-2025]. Agent 365 reached general availability on May 1, 2026, at US$15 per user per month as a standalone product or as part of Microsoft 365 E7 [mssecurity-agent-365-ga-2026].\n\nAt Ignite 2026, held November 17–20 in San Francisco, the governance announcements centred on Agent 365 and the Microsoft 365 admin center rather than the Power Platform Admin Center. Microsoft made usage and activity insights for its prebuilt agents generally available without an Agent 365 license, announced an action center for cleaning up inactive and ownerless agents with a private preview expected in December 2026, put MCP server governance and local and shadow agent governance into preview, and previewed Agent 365 cost management with spending policies, limits and alerts [ms-ignite-2026-book-of-news]."
     },
     {
      "heading": "Data loss prevention and environment-level governance",
@@ -10033,6 +10892,168 @@
      "publisher": "MSDynamicsWorld",
      "sourceType": "press",
      "note": "Trade-press coverage of the 2018 admin center preview as a converged administration destination; URL confirmed in search results."
+    },
+    {
+     "id": "github-coe-feb2026-release",
+     "title": "CoE Starter Kit February 2026",
+     "url": "https://github.com/microsoft/coe-starter-kit/releases/tag/CoEStarterKit-February2026",
+     "publisher": "GitHub (microsoft/coe-starter-kit)",
+     "date": "2026-02-10",
+     "sourceType": "primary-archive",
+     "note": "Fetched with curl; release page shows 2026-02-10. The GitHub releases API lists it as the latest release (published 2026-02-10T05:02:55Z), after January 2026 (2026-01-13)."
+    },
+    {
+     "id": "github-coe-repo-2026",
+     "title": "microsoft/coe-starter-kit",
+     "url": "https://github.com/microsoft/coe-starter-kit",
+     "publisher": "GitHub",
+     "date": "2026-07-02",
+     "sourceType": "primary-archive",
+     "note": "Fetched with WebFetch and curl; page reads 'This repository was archived by the owner on Jul 2, 2026' and 'no longer receiving ongoing feature investments or updates'; API reports archived: true."
+    },
+    {
+     "id": "rencore-coe-eol-2026",
+     "title": "Power Platform COE Starter Kit: End of Life",
+     "url": "https://rencore.com/en/blog/power-platform-coe-starter-kit-end-of-life",
+     "publisher": "Rencore",
+     "date": "2026-06-03",
+     "sourceType": "community",
+     "note": "Fetched; dated 3 June 2026 (updated 4 November 2026), author Maximilian Götz; gives February 2026 (releases ceased) and May 2026 (confirmation), and says deployed components keep running."
+    },
+    {
+     "id": "msblog-environment-groups-ga-2024",
+     "title": "Announcing General Availability of environment groups and environment routing",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/announcing-general-availability-of-environment-groups-and-environment-routing/",
+     "publisher": "Microsoft Power Platform Blog",
+     "date": "2024-05-16",
+     "sourceType": "official",
+     "note": "Fetched at canonical URL and via ?p=27897; dated May 16, 2024, author Hazim SharafelDin; GA sentence for environment groups and rules quoted."
+    },
+    {
+     "id": "msblog-git-integration-preview-2024",
+     "title": "Introducing Git Integration in Power Platform (preview)",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/2024/11/11/introducing-git-integration-in-power-platform-preview/",
+     "publisher": "Microsoft Power Platform Blog",
+     "date": "2024-11-11",
+     "sourceType": "official",
+     "note": "Fetched; dated November 11, 2024, authors Casey Burke and Shan McArthur; 'Now in public preview'; requires an Azure DevOps Git repository."
+    },
+    {
+     "id": "msblog-git-integration-ga-2025",
+     "title": "Git Integration is Generally Available",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/git-integration-is-generally-available/",
+     "publisher": "Microsoft Power Platform Blog",
+     "date": "2025-04-22",
+     "sourceType": "official",
+     "note": "Fetched; dated April 22, 2025, authors Casey Burke and Marcel Ferreira; opens 'We're thrilled to announce the GA of Git integration in Power Platform!'"
+    },
+    {
+     "id": "releaseplan-agent-inventory-2025",
+     "title": "Search your inventory of custom agents from Copilot Studio",
+     "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2025wave1/power-platform-governance-administration/search-inventory-custom-agents-copilot-studio",
+     "publisher": "Microsoft Learn (2025 release wave 1 plan)",
+     "date": "2026-05-25",
+     "sourceType": "official",
+     "note": "Fetched (archived page, ms.date 2026-05-25); table shows public preview Jun 2, 2025 and general availability Mar 31, 2026, both checked."
+    },
+    {
+     "id": "msblog-march-2026-feature-update",
+     "title": "What's new in Power Platform: March 2026 feature update",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-march-2026-feature-update/",
+     "publisher": "Microsoft Power Platform Blog",
+     "date": "2026-03-19",
+     "sourceType": "official",
+     "note": "Fetched via ?p=133523 which resolved to this URL; dated March 19, 2026, author Tiffany Treacy; states 'Power Platform inventory is now generally available'."
+    },
+    {
+     "id": "learn-ppac-inventory-2026",
+     "title": "Power Platform inventory",
+     "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+     "publisher": "Microsoft Learn",
+     "date": "2026-11-06",
+     "sourceType": "official",
+     "note": "Fetched; ms.date 2026-11-06; lists supported resource types, the 15-minute update window and the Block action for published agents and canvas apps."
+    },
+    {
+     "id": "releaseplan-agent-security-2026",
+     "title": "Manage agent security with enhanced admin controls",
+     "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-platform-governance-administration/manage-copilot-security-enhanced-admin-controls",
+     "publisher": "Microsoft Learn (2026 release wave 1 plan)",
+     "date": "2026-07-13",
+     "sourceType": "official",
+     "note": "Fetched (archived page); public preview May 31, 2026 checked, GA listed as Sep 2026 without a checkmark; describes Entra ID requirements and prohibition of anonymous access."
+    },
+    {
+     "id": "releaseplan-ppgov-2026wave1",
+     "title": "New and planned features for Microsoft Power Platform governance and administration, 2026 release wave 1",
+     "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-platform-governance-administration/planned-features",
+     "publisher": "Microsoft Learn (2026 release wave 1 plan)",
+     "date": "2026-09-01",
+     "sourceType": "official",
+     "note": "Fetched (archived October 2026, ms.date 2026-09-01); lists GitHub support public preview Aug 31, 2026 (checked) and Agentic Center of Enablement public preview Sep 2026 (unchecked)."
+    },
+    {
+     "id": "releaseplan-github-git-2026",
+     "title": "GitHub support for source code integration in Power Platform",
+     "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-platform-governance-administration/github-support-source-code-integration-power-platform",
+     "publisher": "Microsoft Learn (2026 release wave 1 plan)",
+     "date": "2026-08-31",
+     "sourceType": "official",
+     "note": "Fetched; ms.date 2026-08-31; public preview Aug 31, 2026 checked; extends native source code integration from Azure DevOps to GitHub with new public APIs."
+    },
+    {
+     "id": "releaseplan-agentic-coe-2026",
+     "title": "Automate governance with Agentic Center of Enablement",
+     "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-platform-governance-administration/automate-governance-agentic-center-enablement",
+     "publisher": "Microsoft Learn (2026 release wave 1 plan)",
+     "date": "2026-08-18",
+     "sourceType": "official",
+     "note": "Fetched; ms.date 2026-08-18; public preview listed as Sep 2026 without a checkmark; describes Highlights, Insights and Action Plan agents and the managed-environment requirement. Release not confirmed, so cited only as a plan."
+    },
+    {
+     "id": "ms365blog-agent-365-2025",
+     "title": "Microsoft Agent 365: The control plane for AI agents",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/18/microsoft-agent-365-the-control-plane-for-ai-agents/",
+     "publisher": "Microsoft 365 Blog",
+     "date": "2025-11-18",
+     "sourceType": "official",
+     "note": "Fetched; dated November 18, 2025, author Charles Lamanna; 'Agent 365 is the control plane for AI agents'. The fetched page text described Agent 365 as generally available, likely a later edit, so launch status is taken from Computerworld."
+    },
+    {
+     "id": "computerworld-agent-365-2025",
+     "title": "Microsoft unveils Agent 365 to help IT manage AI 'agent sprawl'",
+     "url": "https://www.computerworld.com/article/4092436/microsoft-unveils-agent-365-to-help-it-manage-ai-agent-sprawl.html",
+     "publisher": "Computerworld",
+     "date": "2025-11-18",
+     "sourceType": "press",
+     "note": "Fetched; dated November 18, 2025, author Matthew Finnegan; 'available now in early access via Microsoft's Frontier program'; Entra ID per agent; Gartner quote from Alastair Woolcock."
+    },
+    {
+     "id": "mssecurity-agent-365-ga-2026",
+     "title": "Microsoft Agent 365, now generally available, expands capabilities and integrations",
+     "url": "https://microsoft.com/en-us/security/blog/2026/05/01/microsoft-agent-365-now-generally-available-expands-capabilities-and-integrations",
+     "publisher": "Microsoft Security Blog",
+     "date": "2026-05-01",
+     "sourceType": "official",
+     "note": "Fetched; dated May 1, 2026, authors Nirav Shah, Rob Lefferts and Jason Roszak; 'General availability starts today for Agent 365'; USD 15 per user per month or included in Microsoft 365 E7."
+    },
+    {
+     "id": "learn-important-changes-dev-env-2026",
+     "title": "Important changes (deprecations) coming in Power Platform",
+     "url": "https://learn.microsoft.com/en-us/power-platform/important-changes-coming",
+     "publisher": "Microsoft Learn",
+     "date": "2026-11-23",
+     "sourceType": "official",
+     "note": "Fetched; ms.date 2026-11-23; section 'Deprecation of unmanaged developer environments and the Power Apps Developer Plan' gives the November 15, 2026, December 15, 2026 and January 15, 2027 phases, the one-per-user limit and the Managed Environments licensing list; also notes routing-created developer environments are managed by default."
+    },
+    {
+     "id": "ms-ignite-2026-book-of-news",
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "publisher": "Microsoft",
+     "date": "2026-11",
+     "sourceType": "conference",
+     "note": "Fetched in two parts (offsets 0 and 100000); gives Ignite dates November 17–20, 2026 in San Francisco; Agent 365 items quoted (usage insights GA without license, action center private preview expected December, MCP and shadow agent governance preview, cost management preview). No item mentions the Power Platform Admin Center."
     }
    ],
    "corrections": [
@@ -10065,6 +11086,36 @@
      "original": "Microsoft introduces PowerApps and Microsoft Flow alongside the Common Data Model (2016)",
      "corrected": "Added that PowerApps and Microsoft Flow reached general availability on October 31 / November 1, 2016 and CDS (previous version) GA in November 2016",
      "reason": "Sharpened the announcement/GA distinction with a specific, verified GA date (Official Microsoft Blog, Oct 31, 2016) rather than a bare year."
+    },
+    {
+     "field": "timeline:2026-02-01",
+     "original": "Microsoft ends ongoing feature investment in the CoE Starter Kit (monthly releases cease around February 2026; documentation declares it 'no longer actively maintained' by mid-2026) ...",
+     "corrected": "Event text pinned to the Microsoft Learn transition page dated May 7, 2026; the final release (February 10, 2026) and repository archiving (July 2, 2026) added as separate dated events.",
+     "reason": "The entry was undated ('2026', sortKey 2026-02-01) with approximate wording. Primary sources: GitHub release CoEStarterKit-February2026 published 2026-02-10; coe/starter-kit Learn page ms.date 2026-05-07; repository archived July 2, 2026. The event is retimed to May 7, 2026 (sortKey 2026-05-07) by this patch's retimeTimeline entry, which runs after its textEdits. Wayback captures confirm the transition page did not exist on March 28, 2026 and carried the May 7, 2026 ms.date by June 9, 2026."
+    },
+    {
+     "field": "summary",
+     "original": "monthly releases stopped around February 2026 and Microsoft's documentation now declares it \"no longer actively maintained\"",
+     "corrected": "its final monthly release was published on February 10, 2026, Microsoft's documentation declared it \"no longer actively maintained\" by May 2026, and its GitHub repository was archived on July 2, 2026",
+     "reason": "Replaced an approximate date and 'now' with dated primary sources (github-coe-feb2026-release, coe-transition-learn, github-coe-repo-2026); lead also extended to cover 2024–2026 governance."
+    },
+    {
+     "field": "section:The Center of Excellence (CoE) Starter Kit",
+     "original": "monthly releases stopped around February 2026 — and current documentation states the kit is no longer actively maintained, with its core capabilities now delivered through ... and through Managed Environments",
+     "corrected": "Last release February 10, 2026; transition page dated May 7, 2026 maps scenarios to Inventory, Usage, Monitor, and Actions; the overview page says Managed Environments would replace certain CoE features.",
+     "reason": "The transition page names only Power Platform Admin Center experiences as replacements; the Managed Environments link comes from the overview page. Removed 'current' and 'now' per style."
+    },
+    {
+     "field": "keyFact:9",
+     "original": "monthly releases stopped around February 2026 and Microsoft documentation now states the kit is no longer actively maintained.",
+     "corrected": "the final monthly release was published on February 10, 2026, Microsoft's transition page (dated May 7, 2026) states the kit is no longer actively maintained, and the GitHub repository was archived on July 2, 2026.",
+     "reason": "Pinned to primary sources (GitHub releases API and repository page; Learn ms.date)."
+    },
+    {
+     "field": "section:Managed Environments and the shift to in-product governance",
+     "original": "Microsoft's own guidance now frames Managed Environments as the successor",
+     "corrected": "Microsoft's guidance framed Managed Environments as the successor",
+     "reason": "Style: removed 'now'; past tense, since by 2026 Microsoft named the Power Platform Admin Center as the kit's replacement (coe-transition-learn)."
     }
    ],
    "verificationNotes": "Method: independent web verification via WebSearch and direct WebFetch of primary sources (Microsoft Power Platform / Dynamics 365 blogs, Microsoft Learn release plans and docs, the archive.org availability API, and the CRM 2011 PDF).\n\nConfirmed against primary sources (dates and claims both hold): Managed Environments preview July 12, 2022 (Julie Strauss) and GA October 12, 2022 (Ryan Cunningham); Power Platform pipelines preview December 7, 2022 and GA March 1, 2023 (both Casey Burke), with the Managed Environments requirement and H2-2023 enforcement note; CoE Starter Kit first published June 20, 2019 (Denise Moran); the July 15, 2019 Wayback capture (HTTP 200); CDS→Dataverse rename November 16, 2020 with entities→tables/fields→columns/option sets→choices/records→rows and Dataverse for Teams GA the same day; ALM Accelerator January 18, 2022 (Marc Schweigert); Dynamics CRM 2011 as the origin of managed/unmanaged solutions; PowerApps/Flow GA Oct 31–Nov 1, 2016; Power Platform Admin Center preview September 25, 2018; the new PPAC GA May 19, 2025; and the CoE Starter Kit end of investment (docs declare it 'no longer actively maintained', monthly releases ceased ~February 2026). The Microsoft Learn citation URLs (solution-concepts-alm, wp-security-cds, coe/overview, coe/starter-kit, wp-data-loss-prevention) and the download.microsoft.com CRM 2011 PDF all resolve and support their claims.\n\nCorrections made: (1) the redesigned PPAC public-preview date — the cited official release plan lists November 18, 2024, whereas November 24, 2024 comes only from a Microsoft community-blog narrative ('all customers'); aligned to the release plan, added a supporting community citation, and downgraded that key fact to medium confidence; (2) removed DLP/data policies from the description of the initial September 2018 PPAC preview (not in the announcement; added later); (3) upgraded the 2018 PPAC citation to the canonical Dynamics 365 Blog URL; (4) fixed the CNBC AMP URL; (5) added the verified PowerApps/Flow GA date to the 2016 entry.\n\nLeft intentionally cautious: the exact GA date of 'Common Data Service for Apps' (2018 spring wave) remains low confidence — no crisp GA date is documented; the community source is dated January 25, 2019. The 'Power Platform' brand establishment (2018) remains medium confidence because there was no single crisp brand-launch announcement. The DLP Business/Non-Business/Blocked grouping is a well-established, correctly stated fact, though the current wp-data-loss-prevention overview page has been restructured and now documents the three-group model chiefly on companion policy-creation pages. No fabricated citations were found; every URL checked was real.",
