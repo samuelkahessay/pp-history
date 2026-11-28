@@ -1,0 +1,299 @@
+{
+  "stream": 10,
+  "researchedThrough": "2026-11-28",
+  "title": "Microsoft Power Platform: Analyst Recognition and Market History (2015-2026)",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "Microsoft was subsequently named a Leader in every successive LCAP Magic Quadrant through 2025, which Microsoft characterized as seven consecutive years [ms-gartner-2025].",
+      "replace": "Microsoft was subsequently named a Leader in every successive LCAP Magic Quadrant through 2025, which Microsoft characterized as seven consecutive years [ms-gartner-2025]. Gartner retitled the report the Magic Quadrant for AI-Augmented Low-Code Application Platforms for its 28 September 2026 edition, and Microsoft was again placed as a Leader, its eighth consecutive placement by Microsoft's count [ms-leader-two-evaluations-2026][outsystems-ailcap-2026]."
+    },
+    {
+      "target": "summary",
+      "find": "figures that reflect shifting definitions and should be read with that caveat [ms-gartner-2024][ms-gartner-2025].",
+      "replace": "figures that reflect shifting definitions and should be read with that caveat [ms-gartner-2024][ms-gartner-2025].\n\nFrom late 2024 Microsoft's market narrative shifted from low-code makers to AI agents. On earnings calls Satya Nadella reported Copilot Studio use by more than 100,000 organizations (October 2024), 230,000 organizations including 90% of the Fortune 500 (April 2025), and 3 million agents created with SharePoint and Copilot Studio in fiscal 2025 [ms-earnings-fy25q1][ms-earnings-fy25q3][ms-earnings-fy25q4]. By April 2026 he said nearly 90% of the Fortune 500 had active agents built with Microsoft's low-code and no-code tools [ms-earnings-fy26q3]. Analyst coverage followed: Forrester's 2025 and 2026 low-code Waves and Gartner's renamed 2026 low-code Magic Quadrant all placed Microsoft as a Leader, and Gartner's inaugural Magic Quadrant for AI Agent Management Platforms (27 October 2026) named Microsoft a Leader on the strength of Agent 365 [ms-forrester-2025][ms-leader-two-evaluations-2026][ms-agent-mq-2026]."
+    },
+    {
+      "target": "section:Adoption and market metrics — and the moving definitions behind them",
+      "find": "more than 56 million monthly active users in 2025",
+      "replace": "more than 56 million monthly active users in 2025 (a figure Satya Nadella gave on the April 30, 2025 earnings call as 56 million monthly active Power Platform users, up 27% year over year [ms-earnings-fy25q3])"
+    }
+  ],
+  "appendToSections": [
+    {
+      "heading": "From Challenger to perennial Leader: the Gartner Magic Quadrant trajectory",
+      "body": "In 2026 Gartner renamed the category a second time. Its 28 September 2026 report, by analysts Adrian Leow, Kyle Davis, Mukul Saha and Nitish Tyagi, was titled the Magic Quadrant for AI-Augmented Low-Code Application Platforms; a vendor footnote records the earlier titles as Enterprise High-Productivity Application Platform as a Service (2017–2018) and Enterprise Low-Code Application Platforms (2019–2025) [outsystems-ailcap-2026]. Microsoft announced on October 22, 2026 that it had again been placed as a Leader, which it counted as its eighth consecutive placement [ms-leader-two-evaluations-2026]. OutSystems, also a Leader, said it was positioned furthest for Completeness of Vision [outsystems-ailcap-2026]. Microsoft's announcement presented the result as part of \"turning a decade of low-code leadership into leadership of the next wave of AI-centric business software\" [ms-leader-two-evaluations-2026]."
+    },
+    {
+      "heading": "The Forrester Wave and the pro-developer pivot",
+      "body": "Forrester placed Microsoft among the Leaders again in its 2023, 2025 and 2026 low-code evaluations. Microsoft announced on June 27, 2023 that it was a Leader in The Forrester Wave: Low-Code Development Platforms for Professional Developers, Q2 2023 [ms-forrester-2023]. In The Forrester Wave: Low-Code Platforms for Professional Developers, Q2 2025 (published May 8, 2025, analyst John Bratincevic), Microsoft said it was \"ranked top for our strength of strategy and current offering\", and quoted the report's verdict that \"Microsoft's superior roadmap balances innovation with core product and commercial improvement\" [ms-forrester-2025]. Forrester then retitled its evaluation as well: in The Forrester Wave: AppGen And Low-Code Platforms, Q4 2026 (October 22, 2026), Microsoft was a Leader, and Forrester wrote that it \"excels in AI reliability, management, and governance and SDLC support\" [ms-leader-two-evaluations-2026]."
+    },
+    {
+      "heading": "Adoption and market metrics — and the moving definitions behind them",
+      "body": "From fiscal 2025 Microsoft's earnings calls reported agent adoption alongside low-code user counts. Satya Nadella said more than 100,000 organizations had used Copilot Studio by October 30, 2024, up more than twofold in a quarter, and that nearly 600,000 organizations had used AI capabilities in Power Platform [ms-earnings-fy25q1]. On January 29, 2025 he cited more than 160,000 organizations and more than 400,000 custom agents created in the previous three months [ms-earnings-fy25q2]; on April 30, 2025, more than 230,000 organizations including 90% of the Fortune 500, and over 1 million custom agents created that quarter across SharePoint and Copilot Studio [ms-earnings-fy25q3]; and on July 30, 2025, 3 million agents created during the fiscal year [ms-earnings-fy25q4].\n\nIn fiscal 2026 the metric moved again, to the share of large companies running agents and to consumption. Nadella said over 80% of the Fortune 500 had active agents built with low-code and no-code tools (January 28, 2026) and nearly 90% (April 29, 2026), and that the Copilot Credit consumptive offer was up nearly 2X quarter over quarter [ms-earnings-fy26q2][ms-earnings-fy26q3]. On October 28, 2026 he reported that the number of Copilot customers actively consuming credits through usage-based billing grew over 75 percent over the quarter [ms-earnings-fy27q1]. Microsoft's October 2026 analyst post cited 20% year-over-year growth in Power Apps daily active users, from internal telemetry [ms-leader-two-evaluations-2026]. None of these calls gave a Power Platform revenue figure comparable to the US$2 billion cited in 2022, and the counts mix organizations that tried Copilot Studio, agents created, and companies with active agents, so they do not form one series."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Agent platforms enter the analyst frame (2024–2026)",
+      "after": "The competitive set: Salesforce, OutSystems, Mendix, Appian, ServiceNow",
+      "body": "As Microsoft repositioned Copilot Studio as an agent-building tool, the competitive frame widened beyond the low-code vendors. Salesforce was the most vocal rival: when Microsoft announced autonomous agents in Copilot Studio on October 21, 2024, Salesforce CEO Marc Benioff called the move \"panic mode\" and compared Copilot to \"Clippy 2.0\" [bi-benioff-panic-2024]. Nine days later Nadella told investors that more than 100,000 organizations had used Copilot Studio [ms-earnings-fy25q1].\n\nGartner created new categories for the agent market. Its inaugural Magic Quadrant for AI Agent Management Platforms, dated October 27, 2026, named Microsoft a Leader; Microsoft attributed the placement to Agent 365, whose approach it said began with Entra Agent ID identities, and said more than 50 million agents had been registered in Agent 365 [ms-agent-mq-2026]. CX Today listed the Leaders as Microsoft, IBM and ServiceNow, with Amazon Web Services and Salesforce among the Challengers, and reported that Agent 365 \"garnered plaudits for its deep links to Entra, Defender, Purview, Intune, Copilot Studio, and Azure\" [cxtoday-agent-mq-2026]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2023-06-27",
+      "date": "June 27, 2023",
+      "event": "Microsoft announces it is a Leader in The Forrester Wave: Low-Code Development Platforms for Professional Developers, Q2 2023, citing over 30 million Power Platform monthly active users.",
+      "significance": "Followed Microsoft's Leader placements in Forrester's 2019 and 2021 low-code Waves.",
+      "sourceIds": ["ms-forrester-2023"]
+    },
+    {
+      "sortKey": "2024-10-30",
+      "date": "October 30, 2024",
+      "event": "On Microsoft's FY25 Q1 earnings call, Satya Nadella says more than 100,000 organizations have used Copilot Studio and nearly 600,000 have used AI capabilities in Power Platform.",
+      "significance": "One of a series of quarterly Copilot Studio adoption figures in Microsoft's investor messaging.",
+      "sourceIds": ["ms-earnings-fy25q1"]
+    },
+    {
+      "sortKey": "2025-01-29",
+      "date": "January 29, 2025",
+      "event": "Nadella reports more than 160,000 organizations have used Copilot Studio, creating more than 400,000 custom agents in the previous three months.",
+      "significance": "Added a count of agents created to the count of organizations.",
+      "sourceIds": ["ms-earnings-fy25q2"]
+    },
+    {
+      "sortKey": "2025-04-30",
+      "date": "April 30, 2025",
+      "event": "Nadella reports 56 million monthly active Power Platform users (up 27% year over year) and more than 230,000 organizations, including 90% of the Fortune 500, using Copilot Studio.",
+      "significance": "Primary source for the 56 million MAU figure Microsoft later repeated in analyst announcements.",
+      "sourceIds": ["ms-earnings-fy25q3"]
+    },
+    {
+      "sortKey": "2025-05-08",
+      "date": "May 8, 2025",
+      "event": "Forrester names Microsoft a Leader in The Forrester Wave: Low-Code Platforms for Professional Developers, Q2 2025; Microsoft said the report ranked it top for strength of strategy and current offering.",
+      "significance": "Microsoft quoted the report's view that its 'superior roadmap balances innovation with core product and commercial improvement'.",
+      "sourceIds": ["ms-forrester-2025"]
+    },
+    {
+      "sortKey": "2025-07-30",
+      "date": "July 30, 2025",
+      "event": "Nadella says customers created 3 million agents using SharePoint and Copilot Studio during fiscal 2025.",
+      "significance": "Microsoft repeated the figure as \"over 3 million agents built in FY25\" in its August 2025 Gartner announcement.",
+      "sourceIds": ["ms-earnings-fy25q4", "ms-gartner-2025"]
+    },
+    {
+      "sortKey": "2026-01-28",
+      "date": "January 28, 2026",
+      "event": "Nadella says over 80% of the Fortune 500 have active agents built with Microsoft's low-code/no-code tools, Copilot Studio and Agent Builder.",
+      "significance": "Moved the metric from agents created to large customers with active agents.",
+      "sourceIds": ["ms-earnings-fy26q2"]
+    },
+    {
+      "sortKey": "2026-04-29",
+      "date": "April 29, 2026",
+      "event": "Nadella says nearly 90% of the Fortune 500 have active agents built with low-code/no-code tools and the Copilot Credit consumptive offer grew nearly 2X quarter over quarter.",
+      "significance": "Tied an earnings-call growth figure to the Copilot Credits consumption model.",
+      "sourceIds": ["ms-earnings-fy26q3"]
+    },
+    {
+      "sortKey": "2026-09-28",
+      "date": "September 28, 2026 (Microsoft announced October 22, 2026)",
+      "event": "Gartner publishes the Magic Quadrant for AI-Augmented Low-Code Application Platforms, the renamed LCAP report; Microsoft is a Leader for the eighth consecutive time by its count.",
+      "significance": "The category's second rename, after hpaPaaS (2017–2018) and Enterprise LCAP (2019–2025), reframed low-code around AI-generated applications.",
+      "sourceIds": ["ms-leader-two-evaluations-2026", "outsystems-ailcap-2026"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-10-22",
+      "date": "October 22, 2026",
+      "event": "Forrester names Microsoft a Leader in The Forrester Wave: AppGen And Low-Code Platforms, Q4 2026.",
+      "significance": "Forrester, like Gartner, retitled its low-code evaluation around AI app generation in 2026.",
+      "sourceIds": ["ms-leader-two-evaluations-2026"]
+    },
+    {
+      "sortKey": "2026-10-27",
+      "date": "October 27, 2026 (Microsoft announced November 3, 2026)",
+      "event": "Gartner's inaugural Magic Quadrant for AI Agent Management Platforms names Microsoft a Leader, credited to Agent 365; other Leaders are IBM and ServiceNow.",
+      "significance": "First Gartner Magic Quadrant for governing agents across platforms, a market Copilot Studio agents feed into.",
+      "sourceIds": ["ms-agent-mq-2026", "cxtoday-agent-mq-2026"]
+    },
+    {
+      "sortKey": "2026-10-28",
+      "date": "October 28, 2026",
+      "event": "On the FY27 Q1 call, Nadella says the number of Copilot customers actively consuming credits through usage-based billing grew over 75 percent over the quarter.",
+      "significance": "Microsoft's latest adoption figure as of November 2026 measured paying consumers of agent credits rather than makers or agents.",
+      "sourceIds": ["ms-earnings-fy27q1"]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "Gartner's 28 September 2026 report was retitled the Magic Quadrant for AI-Augmented Low-Code Application Platforms (previously Enterprise hpaPaaS, 2017–2018, and Enterprise LCAP, 2019–2025); Microsoft was a Leader, which it counted as eight consecutive placements.",
+      "confidence": "high",
+      "sourceIds": ["ms-leader-two-evaluations-2026", "outsystems-ailcap-2026"]
+    },
+    {
+      "claim": "Forrester named Microsoft a Leader in its low-code Waves for Q2 2023, Q2 2025 (ranked top for strategy and current offering, per Microsoft) and Q4 2026 (retitled AppGen And Low-Code Platforms).",
+      "confidence": "high",
+      "sourceIds": ["ms-forrester-2023", "ms-forrester-2025", "ms-leader-two-evaluations-2026"]
+    },
+    {
+      "claim": "Copilot Studio adoption as reported on Microsoft earnings calls: more than 100,000 organizations (October 2024), 160,000 (January 2025), 230,000 including 90% of the Fortune 500 (April 2025), and 3 million agents created with SharePoint and Copilot Studio in FY25 (July 2025).",
+      "confidence": "high",
+      "sourceIds": ["ms-earnings-fy25q1", "ms-earnings-fy25q2", "ms-earnings-fy25q3", "ms-earnings-fy25q4"]
+    },
+    {
+      "claim": "Microsoft reported 56 million monthly active Power Platform users, up 27% year over year, on its April 30, 2025 earnings call.",
+      "confidence": "high",
+      "sourceIds": ["ms-earnings-fy25q3"]
+    },
+    {
+      "claim": "In Gartner's inaugural Magic Quadrant for AI Agent Management Platforms (27 October 2026), Microsoft was a Leader for Agent 365, alongside IBM and ServiceNow per CX Today; CX Today's own introduction listed ServiceNow as a Challenger, an inconsistency in its coverage.",
+      "confidence": "medium",
+      "sourceIds": ["ms-agent-mq-2026", "cxtoday-agent-mq-2026"]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "ms-leader-two-evaluations-2026",
+      "title": "Microsoft named a Leader in two evaluations of next-generation app development platforms",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/22/microsoft-named-a-leader-in-two-evaluations-of-next-generation-app-development-platforms/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-10-22",
+      "sourceType": "official",
+      "note": "Fetched; Ryan Cunningham post names the 2026 Gartner MQ for AI-Augmented LCAP (28 September 2026; Leow, Davis, Saha, Tyagi), 'eight consecutive times', the Forrester Wave AppGen And Low-Code Platforms Q4 2026 with quote, and 20% Power Apps DAU growth."
+    },
+    {
+      "id": "outsystems-ailcap-2026",
+      "title": "OutSystems is a Leader in the Gartner Magic Quadrant for AILCAP",
+      "url": "https://outsystems.com/blog/posts/gartner-augmented-ai-lcap-outsystems-a-leader",
+      "publisher": "OutSystems",
+      "date": "2026-09-30",
+      "sourceType": "community",
+      "note": "Fetched; vendor post dated 30 September 2026 gives the report date 28 September 2026 and authors, OutSystems furthest on Completeness of Vision, and a footnote with the report's prior titles (hpaPaaS 2017–2018, Enterprise LCAP 2019–2025)."
+    },
+    {
+      "id": "ms-forrester-2023",
+      "title": "Microsoft is a leader in 2023 Forrester Wave Low-Code Platforms for Professional Developers",
+      "url": "https://microsoft.com/en-us/power-platform/blog/?p=25335",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2023-06-27",
+      "sourceType": "official",
+      "note": "Fetched; post by Ryan Cunningham dated June 27, 2023 announces Leader placement in the Q2 2023 Wave and cites over 30M monthly active users."
+    },
+    {
+      "id": "ms-forrester-2025",
+      "title": "Microsoft is leader in 2025 Forrester Wave for low-code platforms ranked top in strength of strategy and offering",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/microsoft-is-a-leader-in-2025-forrester-wave-low-code-platforms-for-professional-developers/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-05-08",
+      "sourceType": "official",
+      "note": "Fetched; dated May 8, 2025; names the Q2 2025 Wave (analyst John Bratincevic), highest on strategy and current offering, quotes the roadmap verdict, cites 56M MAU from the FY25 Q3 call."
+    },
+    {
+      "id": "ms-earnings-fy25q1",
+      "title": "Microsoft Fiscal Year 2025 First Quarter Earnings Conference Call",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q1",
+      "publisher": "Microsoft Investor Relations",
+      "date": "2024-10-30",
+      "sourceType": "primary-archive",
+      "note": "Fetched transcript; Nadella: more than 100,000 organizations have used Copilot Studio, up over 2X QoQ; nearly 600,000 organizations have used AI capabilities in Power Platform."
+    },
+    {
+      "id": "ms-earnings-fy25q2",
+      "title": "Microsoft Fiscal Year 2025 Second Quarter Earnings Conference Call",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q2",
+      "publisher": "Microsoft Investor Relations",
+      "date": "2025-01-29",
+      "sourceType": "primary-archive",
+      "note": "Fetched transcript; Nadella: more than 160,000 organizations used Copilot Studio and created more than 400,000 custom agents in the last three months."
+    },
+    {
+      "id": "ms-earnings-fy25q3",
+      "title": "Microsoft Fiscal Year 2025 Third Quarter Earnings Conference Call",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q3",
+      "publisher": "Microsoft Investor Relations",
+      "date": "2025-04-30",
+      "sourceType": "primary-archive",
+      "note": "Fetched transcript; Nadella: 56 million monthly active Power Platform users, up 27% YoY; more than 230,000 organizations including 90% of the Fortune 500 used Copilot Studio; over 1 million custom agents this quarter."
+    },
+    {
+      "id": "ms-earnings-fy25q4",
+      "title": "Microsoft Fiscal Year 2025 Fourth Quarter Earnings Conference Call",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q4",
+      "publisher": "Microsoft Investor Relations",
+      "date": "2025-07-30",
+      "sourceType": "primary-archive",
+      "note": "Fetched transcript; Nadella: 'This year, customers created 3 million agents using SharePoint and Copilot Studio.'"
+    },
+    {
+      "id": "ms-earnings-fy26q2",
+      "title": "Microsoft Fiscal Year 2026 Second Quarter Earnings Conference Call",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q2",
+      "publisher": "Microsoft Investor Relations",
+      "date": "2026-01-28",
+      "sourceType": "primary-archive",
+      "note": "Fetched transcript; Nadella: 'Over 80% of the Fortune 500 have active agents built using these low-code/no-code tools' (Copilot Studio and Agent Builder)."
+    },
+    {
+      "id": "ms-earnings-fy26q3",
+      "title": "Microsoft Fiscal Year 2026 Third Quarter Earnings Conference Call",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3",
+      "publisher": "Microsoft Investor Relations",
+      "date": "2026-04-29",
+      "sourceType": "primary-archive",
+      "note": "Fetched transcript; Nadella: nearly 90% of the Fortune 500 have active agents built with low-code/no-code tools; Copilot Credit consumptive offer up nearly 2X QoQ."
+    },
+    {
+      "id": "ms-earnings-fy27q1",
+      "title": "Microsoft Fiscal Year 2027 First Quarter Earnings Conference Call",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "publisher": "Microsoft Investor Relations",
+      "date": "2026-10-28",
+      "sourceType": "primary-archive",
+      "note": "Fetched transcript (call October 28, 2026); Nadella: number of Copilot customers consuming credits through usage-based billing grew over 75% over the quarter. No Copilot Studio or Power Platform mentions."
+    },
+    {
+      "id": "ms-agent-mq-2026",
+      "title": "Microsoft named a Leader in the 2026 Gartner Magic Quadrant for AI Agent Management Platforms",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/03/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-ai-agent-management-platforms/",
+      "publisher": "Microsoft Security Blog",
+      "date": "2026-11-03",
+      "sourceType": "official",
+      "note": "Fetched; Nadim Abdo and Ray Smith post gives report date October 27, 2026 and analysts, Leader placement for Agent 365 and Entra Agent ID, and more than 50 million agents registered in Agent 365. The caption also uses the shorter 'AI Management Platforms' title."
+    },
+    {
+      "id": "cxtoday-agent-mq-2026",
+      "title": "Gartner Unveils Inaugural Magic Quadrant for AI Agent Management",
+      "url": "https://cxtoday.com/gartner-unveils-inaugural-magic-quadrant-for-ai-agent-management",
+      "publisher": "CX Today",
+      "date": "2026-11-02",
+      "sourceType": "press",
+      "note": "Fetched; Rhys Fisher, 2 November 2026, lists Leaders Microsoft, IBM, ServiceNow and Challengers including AWS and Salesforce; the introduction inconsistently calls ServiceNow a Challenger."
+    },
+    {
+      "id": "bi-benioff-panic-2024",
+      "title": "Marc Benioff says Microsoft rebranding Copilot as AI 'agents' shows they're in 'panic mode'",
+      "url": "https://www.aol.com/news/marc-benioff-says-microsoft-rebranding-225627045.html",
+      "publisher": "Business Insider (via AOL)",
+      "date": "2024-10-21",
+      "sourceType": "press",
+      "note": "Fetched AOL syndication of Kelsey Vlamis's Business Insider article (updated October 21, 2024) quoting Benioff's 'panic mode' and 'Clippy 2.0' posts on Microsoft's autonomous agents announcement."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "title",
+      "original": "Microsoft Power Platform: Analyst Recognition and Market History (2015-2025)",
+      "corrected": "Microsoft Power Platform: Analyst Recognition and Market History (2015-2026)",
+      "reason": "The page covers analyst events through November 2026."
+    },
+    {
+      "field": "section: Adoption and market metrics — and the moving definitions behind them",
+      "original": "more than 56 million monthly active users in 2025",
+      "corrected": "more than 56 million monthly active users in 2025 (a figure Satya Nadella gave on the April 30, 2025 earnings call as 56 million monthly active Power Platform users, up 27% year over year [ms-earnings-fy25q3])",
+      "reason": "The 56M figure was cited only to a secondary Microsoft blog; the FY25 Q3 earnings-call transcript (fetched) is its primary source and defines it as Power Platform MAU."
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "stream": 9,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "naming Microsoft a Leader in the (first) 2019 Enterprise Low-Code Application Platforms Magic Quadrant [gartner-mq-2019].",
+      "replace": "naming Microsoft a Leader in the (first) 2019 Enterprise Low-Code Application Platforms Magic Quadrant [gartner-mq-2019].\n\nFrom 2024 the conference record turned from new products and renames to AI agents. Build 2024 introduced agent capabilities in Copilot Studio, and Ignite 2024 put autonomous agents into public preview [ms-pp-build-2024][ms-pp-ignite-2024]. Build 2025 and Ignite 2025 added multi-agent orchestration, Model Context Protocol (MCP) support and an AI-generated Power Apps experience [ms-blog-build-2025][ms-pp-ignite-2025]. By Ignite 2026 (November 17–20, 2026) Microsoft said 80 million people used Power Platform each month [ms-pp-ignite-2026][techrepublic-ignite-2026]. Two newer events joined the calendar. The Power Platform Community Conference grew from more than 6,000 attendees in 2024 to more than 9,000 in 2026, when Microsoft announced it would be renamed Maker Con [ms-pp-ppcc-2024][ms-pp-ppcc-2026-recap]. The Microsoft Fabric Community Conference (FabCon), first held in March 2024, gave Power BI and Fabric a dedicated annual conference [ms-fabric-fabcon-register-2024]. In 2026 Microsoft said it was moving beyond twice-yearly Business Applications Launch Events and retired the twice-yearly release-wave model for publishing its business-applications roadmap, while saying that product release schedules were unchanged [ms-d365-wave1-2026][ms-d365-ai-at-work-roadmap-2026]."
+    },
+    {
+      "target": "keyFact:16",
+      "find": "shifting business-applications announcements to twice-yearly Release Waves plus Build and Ignite.",
+      "replace": "shifting business-applications announcements to twice-yearly Release Waves plus Build and Ignite (in August 2026 Microsoft retired the twice-yearly release-wave model for publishing roadmap plans, while saying the change did not alter how products were released)."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Agents at Build and Ignite (2024–2026)",
+      "after": "Consolidation and new members (2020–2023)",
+      "body": "From 2024 Microsoft's flagship conferences increasingly presented the Power Platform as a place to build and govern AI agents. At Build 2024 (May 21–23, 2024) Charles Lamanna announced agent capabilities for Copilot Studio in limited private preview, Copilot connectors drawing on more than 1,400 Power Platform, Microsoft Graph and Power Query connectors, and AI flows and an AI recorder for Power Automate in early access [ms-pp-build-2024][mstc-partner-build-2024]. Ignite 2024, held in Chicago, moved autonomous agents in Copilot Studio to public preview and previewed agent builder and plan designer in Power Apps. Microsoft said nearly 600,000 organizations had used AI capabilities in Power Platform, four times the figure a year earlier [ms-pp-ignite-2024][ciodive-ignite-2024][thurrott-ignite-2025-dates].\n\nMicrosoft framed Build 2025 (Seattle, May 19–22, 2025) around 'the age of AI agents'. It said more than 230,000 organizations had used Copilot Studio, announced multi-agent orchestration in Copilot Studio and first-party MCP support across its agent products, made plans in Power Apps generally available, and placed code-first apps and generated pages in an early access program [ms-blog-build-2025][ms-pp-build-2025-powerapps][engadget-build-2025-dates]. Trade press reported the move toward building agents and apps from natural-language prompts, though a Gartner analyst quoted by TechTarget said makers would still need to understand how the generated components fit together [techtarget-build-2025]. Ignite 2025 moved to the Moscone Center in San Francisco (November 18–21, 2025). There Microsoft introduced a vibe-coding experience for Power Apps, a Power Apps MCP server in preview, and inventory and usage reporting for apps, flows and agents in the Power Platform admin center, and made the Dataverse MCP server generally available [ms-pp-ignite-2025][siliconangle-ignite-2025][thurrott-ignite-2025-dates].\n\nBuild 2026 was a two-day event in San Francisco (June 2–3, 2026). Its Power Platform-relevant items were the general availability of Microsoft IQ, which Microsoft said was accessible across Copilot Studio, and a Copilot Studio preview of Windows 365 for Agents [ms-build-2026-liveblog]. At Ignite 2026 (San Francisco, November 17–20, 2026) Power Platform vice president Leon Welicki announced that Copilot in canvas apps would reach general availability that month, following model-driven apps in April. He said 80 million people used Power Platform each month and that AI usage in Power Apps had doubled [ms-pp-ignite-2026]. Ignite's wider announcements included general availability of the Copilot Managed Runtime, which TechRepublic described as Microsoft's hosting and governance layer for compatible apps, and Agent 365 Business Analytics for tracking AI spending [techrepublic-ignite-2026]."
+    },
+    {
+      "heading": "Community, data and launch events (2024–2026)",
+      "after": "Agents at Build and Ignite (2024–2026)",
+      "body": "The Power Platform Community Conference (PPCC) was held each year from 2024 to 2026 at the MGM Grand in Las Vegas. Its third edition in September 2024 drew more than 6,000 attendees, and Microsoft used it to put Copilot Studio agent builder into public preview [ms-pp-ppcc-2024]. The fourth, on October 28–30, 2025, opened with a keynote by Charles Lamanna in which, according to an MVP recap, Microsoft declared low code 'as we know it' dead and the platform 'reborn in the era of AI' [ms-pp-ppcc-2025-preview][vladtalkstech-ppcc-2025]. The fifth, on October 27–29, 2026, drew more than 9,000 people according to Microsoft. Microsoft said apps in Copilot Studio were in public preview and that makers could also build apps in Copilot Cowork, and announced that the conference would be renamed Maker Con, with the 2027 edition set for Chicago on November 2–4, 2027 [ms-365-ppcc-2026][ms-pp-ppcc-2026-recap].\n\nMicrosoft also created a dedicated conference for its data platform, where much Power BI news was announced. The first Microsoft Fabric Community Conference (FabCon) took place at the MGM Grand on March 26–28, 2024, and its announcements included Power BI visual updates and a planned metrics layer built from Power BI measures [ms-fabric-fabcon-register-2024][ms-fabric-fabcon-2024]. FabCon returned to Las Vegas in the week of March 31, 2025, when Microsoft said Copilot would be enabled on all paid Fabric capacities [ms-fabric-fabcon-2025]. The third FabCon moved to Atlanta in March 2026, co-located with the first SQLCon. Microsoft cited 8,000 attendees and announced general availability of Direct Lake on OneLake for Power BI semantic models [ms-azure-fabcon-2026].\n\nThe streamed Microsoft Business Applications Launch Event, tied to the twice-yearly release waves, continued into 2025, with an edition on April 30, 2025 covering Dynamics 365, Power Platform and Copilot Studio [ms-d365-launch-event-2025]. In March 2026 Microsoft said it was 'moving beyond bi-annual launch events to lighter, more frequent business applications updates' [ms-d365-wave1-2026]. In August 2026 it announced that it was retiring the twice-yearly release wave 1 and release wave 2 model for roadmap publishing in favor of continuous publishing to the AI at Work roadmap from September 2026, and said the change did not alter how products were built, released or deployed [ms-d365-ai-at-work-roadmap-2026]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2024-03-26",
+      "date": "March 26–28, 2024",
+      "event": "The first Microsoft Fabric Community Conference (FabCon) is held at the MGM Grand in Las Vegas; announcements include Power BI visual updates and a planned Fabric metrics layer built from Power BI measures.",
+      "significance": "Gave Power BI and Microsoft Fabric a dedicated annual conference alongside Build and Ignite.",
+      "sourceIds": [
+        "ms-fabric-fabcon-register-2024",
+        "ms-fabric-fabcon-2024"
+      ]
+    },
+    {
+      "sortKey": "2024-05-21",
+      "date": "May 21–23, 2024",
+      "event": "At Microsoft Build 2024, Microsoft announces agent capabilities for Copilot Studio (limited private preview), Copilot connectors built on more than 1,400 connectors, and AI flows and an AI recorder for Power Automate (early access).",
+      "significance": "Introduced agent capabilities in Copilot Studio six months before autonomous agents entered public preview at Ignite 2024.",
+      "sourceIds": [
+        "ms-pp-build-2024",
+        "mstc-partner-build-2024"
+      ]
+    },
+    {
+      "sortKey": "2024-09-18",
+      "date": "September 2024",
+      "event": "The third Power Platform Community Conference (MGM Grand, Las Vegas) draws more than 6,000 attendees; Copilot Studio agent builder and the AI recorder for desktop flows enter public preview.",
+      "significance": "Microsoft used the conference to put Copilot Studio agent builder and several Power Automate features into public preview.",
+      "sourceIds": [
+        "ms-pp-ppcc-2024"
+      ]
+    },
+    {
+      "sortKey": "2024-11-19",
+      "date": "November 19, 2024",
+      "event": "At Microsoft Ignite 2024 in Chicago, autonomous agents in Copilot Studio enter public preview, and agent builder and plan designer are previewed in Power Apps.",
+      "significance": "Microsoft said nearly 600,000 organizations had used AI capabilities in Power Platform, four times the previous year.",
+      "sourceIds": [
+        "ms-pp-ignite-2024",
+        "ciodive-ignite-2024",
+        "thurrott-ignite-2025-dates"
+      ],
+      "highlight": true
+    },
+    {
+      "sortKey": "2025-03-31",
+      "date": "Week of March 31, 2025",
+      "event": "FabCon 2025 returns to Las Vegas; Microsoft says Copilot and AI capabilities will be enabled on all paid Fabric capacities and previews Direct Lake semantic models in Power BI Desktop.",
+      "significance": "Extended Copilot in Power BI beyond the largest Fabric capacities.",
+      "sourceIds": [
+        "ms-fabric-fabcon-2025"
+      ]
+    },
+    {
+      "sortKey": "2025-04-30",
+      "date": "April 30, 2025",
+      "event": "Microsoft streams a Business Applications Launch Event covering 2025 release wave 1 for Dynamics 365, Power Platform and Copilot Studio.",
+      "significance": "Among the last of the twice-yearly launch events; in March 2026 Microsoft said it was moving beyond them.",
+      "sourceIds": [
+        "ms-d365-launch-event-2025",
+        "ms-d365-wave1-2026"
+      ]
+    },
+    {
+      "sortKey": "2025-05-19",
+      "date": "May 19–22, 2025",
+      "event": "At Microsoft Build 2025 (Seattle), Microsoft announces multi-agent orchestration and MCP support in Copilot Studio and makes plans in Power Apps generally available; code-first apps enter early access.",
+      "significance": "Microsoft said more than 230,000 organizations had used Copilot Studio to build agents and automations.",
+      "sourceIds": [
+        "ms-blog-build-2025",
+        "ms-pp-build-2025-powerapps",
+        "engadget-build-2025-dates",
+        "techtarget-build-2025"
+      ]
+    },
+    {
+      "sortKey": "2025-10-28",
+      "date": "October 28–30, 2025",
+      "event": "At the fourth Power Platform Community Conference in Las Vegas, Charles Lamanna's keynote declares low code 'as we know it' dead, according to an MVP recap; announcements include agents in Power Apps and generative pages.",
+      "significance": "The MVP recap read the line as meaning low code was 'evolving, not dying'.",
+      "sourceIds": [
+        "ms-pp-ppcc-2025-preview",
+        "vladtalkstech-ppcc-2025"
+      ]
+    },
+    {
+      "sortKey": "2025-11-18",
+      "date": "November 18–21, 2025",
+      "event": "At Microsoft Ignite 2025 (Moscone Center, San Francisco), Microsoft introduces a vibe-coding Power Apps experience and a Power Apps MCP server (preview), and makes the Dataverse MCP server generally available.",
+      "significance": "Ignite moved to San Francisco from Chicago; Microsoft described the new Power Apps as combining vibe coding with Power Platform's enterprise management.",
+      "sourceIds": [
+        "ms-pp-ignite-2025",
+        "siliconangle-ignite-2025",
+        "thurrott-ignite-2025-dates"
+      ]
+    },
+    {
+      "sortKey": "2026-03-18",
+      "date": "March 2026",
+      "event": "The third FabCon is held in Atlanta, co-located with the first SQLCon; Direct Lake on OneLake for Power BI semantic models becomes generally available.",
+      "significance": "Microsoft cited 8,000 attendees and more than 31,000 Fabric customers.",
+      "sourceIds": [
+        "ms-azure-fabcon-2026"
+      ]
+    },
+    {
+      "sortKey": "2026-06-02",
+      "date": "June 2–3, 2026",
+      "event": "Microsoft Build 2026 is held in San Francisco; Microsoft IQ becomes generally available, accessible across Copilot Studio, and Windows 365 for Agents is previewed in Copilot Studio.",
+      "significance": "Build moved from Seattle to San Francisco and ran two days; the Power Platform-relevant items in Microsoft's live blog concerned Copilot Studio.",
+      "sourceIds": [
+        "ms-build-2026-liveblog"
+      ]
+    },
+    {
+      "sortKey": "2026-10-27",
+      "date": "October 27–29, 2026",
+      "event": "The fifth Power Platform Community Conference draws more than 9,000 people to the MGM Grand; Microsoft says apps in Copilot Studio are in public preview and announces the conference will be renamed Maker Con (Chicago, November 2–4, 2027).",
+      "significance": "The rename dropped 'Power Platform' from the name of the platform's own community conference.",
+      "sourceIds": [
+        "ms-365-ppcc-2026",
+        "ms-pp-ppcc-2026-recap"
+      ],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-11-17",
+      "date": "November 17–20, 2026",
+      "event": "At Microsoft Ignite 2026 (San Francisco), Microsoft says Copilot in canvas apps reaches general availability in November; the Copilot Managed Runtime becomes generally available and Agent 365 Business Analytics rolls out.",
+      "significance": "Microsoft reported 80 million monthly Power Platform users and a doubling of AI usage in Power Apps.",
+      "sourceIds": [
+        "ms-pp-ignite-2026",
+        "techrepublic-ignite-2026"
+      ]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "Power Platform Community Conference attendance grew from more than 6,000 (third edition, September 2024) to more than 9,000 (fifth edition, October 2026), both held at the MGM Grand in Las Vegas.",
+      "confidence": "high",
+      "sourceIds": [
+        "ms-pp-ppcc-2024",
+        "ms-pp-ppcc-2026-recap"
+      ]
+    },
+    {
+      "claim": "Microsoft said at Ignite 2024 that nearly 600,000 organizations had used AI-powered capabilities in Power Platform, up four times year over year; at Build 2025 it said more than 230,000 organizations had used Copilot Studio.",
+      "confidence": "high",
+      "sourceIds": [
+        "ms-pp-ignite-2024",
+        "ms-blog-build-2025"
+      ]
+    },
+    {
+      "claim": "At Ignite 2026 Microsoft said 80 million people used Power Platform every month, and that over the previous year Power Apps daily active users and Power Automate flow runs had each grown 20%.",
+      "confidence": "high",
+      "sourceIds": [
+        "ms-pp-ignite-2026"
+      ]
+    },
+    {
+      "claim": "Ignite was held in Chicago in 2024 and moved to San Francisco's Moscone Center in 2025; Build was held in Seattle in 2025 and in San Francisco in 2026.",
+      "confidence": "high",
+      "sourceIds": [
+        "thurrott-ignite-2025-dates",
+        "engadget-build-2025-dates",
+        "ms-build-2026-liveblog"
+      ]
+    },
+    {
+      "claim": "Microsoft said in March 2026 it was moving beyond bi-annual Business Applications Launch Events, and in August 2026 retired the twice-yearly release wave model for publishing roadmap plans in favor of continuous publishing to the AI at Work roadmap from September 2026; it said product release schedules were unchanged.",
+      "confidence": "high",
+      "sourceIds": [
+        "ms-d365-wave1-2026",
+        "ms-d365-ai-at-work-roadmap-2026"
+      ]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "ms-pp-build-2024",
+      "title": "New ways of development with copilots and Microsoft Power Platform",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2024/05/21/new-ways-of-development-with-copilots-and-microsoft-power-platform/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-05-21",
+      "sourceType": "official",
+      "note": "Fetched; dated May 21, 2024, by Charles Lamanna; lists Copilot Studio agent capabilities (limited private preview), 1,400+ Copilot connectors, AI flows and AI recorder (early access)."
+    },
+    {
+      "id": "mstc-partner-build-2024",
+      "title": "Partner Alert: Microsoft Build May 21-23, 2024",
+      "url": "https://techcommunity.microsoft.com/discussions/businessapplicationsforpartners/partner-alert-microsoft-build-may-21-23-2024/4148038",
+      "publisher": "Microsoft Tech Community",
+      "date": "2024-05-21",
+      "sourceType": "official",
+      "note": "Fetched; Microsoft partner post giving Build dates May 21-23, 2024 and Copilot Studio agent capabilities in limited private preview."
+    },
+    {
+      "id": "ms-fabric-fabcon-register-2024",
+      "title": "Register now for the first-ever Microsoft Fabric Community Conference",
+      "url": "https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/01/17/register-now-for-the-first-ever-microsoft-fabric-community-conference/",
+      "publisher": "Microsoft Fabric Blog",
+      "date": "2024-01-17",
+      "sourceType": "official",
+      "note": "Fetched; Arun Ulag post stating the first-ever conference takes place March 26-28, 2024 at the MGM Grand, Las Vegas."
+    },
+    {
+      "id": "ms-fabric-fabcon-2024",
+      "title": "Announcements from the Microsoft Fabric Community Conference",
+      "url": "https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/03/26/announcements-from-the-microsoft-fabric-community-conference/",
+      "publisher": "Microsoft Fabric Blog",
+      "date": "2024-03-26",
+      "sourceType": "official",
+      "note": "Fetched; dated March 26, 2024; lists Power BI visual enhancements and a coming metrics layer built from Power BI measures."
+    },
+    {
+      "id": "ms-pp-ppcc-2024",
+      "title": "AI-powered business innovation with the Power Platform Community",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2024/09/18/ai-powered-business-innovation-with-the-power-platform-community/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-09-18",
+      "sourceType": "official",
+      "note": "Fetched; Richard Riley post calling it the third annual PPCC at the MGM Grand with 'over 6,000' attendees; lists Copilot Studio agent builder and AI recorder in public preview."
+    },
+    {
+      "id": "ms-pp-ignite-2024",
+      "title": "Redefine development: AI-first innovation with agents and Microsoft Copilot in Power Platform",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2024/11/19/redefine-development-ai-first-innovation-with-agents-and-microsoft-copilot-in-power-platform/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-11-19",
+      "sourceType": "official",
+      "note": "Fetched; dated November 19, 2024; lists autonomous agents, agent builder and plan designer previews; states nearly 600,000 organizations used AI capabilities, up 4x."
+    },
+    {
+      "id": "ciodive-ignite-2024",
+      "title": "Microsoft readies Copilot Studio for agentic AI",
+      "url": "https://www.ciodive.com/news/Microsoft-Copilot-Studio-AI-agents-Ignite-conference/733352/",
+      "publisher": "CIO Dive",
+      "date": "2024-11-19",
+      "sourceType": "press",
+      "note": "Fetched; dated Nov. 19, 2024; confirms autonomous agents in Copilot Studio entered public preview at Ignite 2024."
+    },
+    {
+      "id": "thurrott-ignite-2025-dates",
+      "title": "Microsoft Opens Registrations for Ignite 2025 in San Francisco on November 17–21",
+      "url": "https://www.thurrott.com/microsoft/322613/microsoft-opens-registrations-for-ignite-2025-in-san-francisco-on-november-17-21",
+      "publisher": "Thurrott.com",
+      "date": "2025-06-25",
+      "sourceType": "press",
+      "note": "Fetched; body gives November 18-21, 2025 at Moscone Center with optional pre-day November 17, and says the 2024 event was in Chicago. Its claim that 2024 was Chicago 'for the second time in a row' is wrong: Petri (petri.com/microsoft-opens-registrations-ignite-2023) gives Seattle for Ignite 2023, so only the 2024 location is used."
+    },
+    {
+      "id": "ms-fabric-fabcon-2025",
+      "title": "FabCon 2025: Fueling tomorrow's AI with new agentic capabilities and security innovations in Fabric",
+      "url": "https://www.microsoft.com/en-us/microsoft-fabric/blog/2025/03/31/fabcon-2025-fueling-tomorrows-ai-with-new-agentic-capabilities-and-security-innovations-in-fabric/",
+      "publisher": "Microsoft Fabric Blog",
+      "date": "2025-03-31",
+      "sourceType": "official",
+      "note": "Fetched; dated March 31, 2025; says FabCon 'returns to Las Vegas this week' and Copilot will be enabled for all paid SKUs (F2 and above)."
+    },
+    {
+      "id": "ms-d365-launch-event-2025",
+      "title": "Preview upcoming Dynamics 365 features at the Microsoft Business Applications Launch Event",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/04/16/preview-upcoming-dynamics-365-features-at-the-microsoft-business-applications-launch-event/",
+      "publisher": "Microsoft Dynamics 365 Blog",
+      "date": "2025-04-16",
+      "sourceType": "official",
+      "note": "Fetched; states the event streams live on Wednesday, April 30, 2025, covering Dynamics 365, Power Platform and Copilot Studio."
+    },
+    {
+      "id": "ms-d365-wave1-2026",
+      "title": "2026 release wave 1 plans for Microsoft Dynamics 365, Microsoft Power Platform, and Copilot Studio offerings",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/03/18/2026-release-wave-1-plans-for-microsoft-dynamics-365-microsoft-power-platform-and-copilot-studio-offerings/",
+      "publisher": "Microsoft Dynamics 365 Blog",
+      "date": "2026-03-18",
+      "sourceType": "official",
+      "note": "Fetched; contains the quoted sentence 'moving beyond bi-annual launch events to lighter, more frequent business applications updates'."
+    },
+    {
+      "id": "ms-d365-ai-at-work-roadmap-2026",
+      "title": "One always-on roadmap: Dynamics 365, Power Platform, and Dataverse join the AI at Work roadmap",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/08/25/one-always-on-roadmap-dynamics-365-power-platform-and-dataverse-join-the-ai-at-work-roadmap/",
+      "publisher": "Microsoft Dynamics 365 Blog",
+      "date": "2026-08-25",
+      "sourceType": "official",
+      "note": "Fetched; states Microsoft is 'retiring the twice-yearly release wave 1 and release wave 2 model in favor of continuous publishing', with new release plans no longer published from September 2026."
+    },
+    {
+      "id": "engadget-build-2025-dates",
+      "title": "Microsoft's Build 2025 developer conference kicks off on May 19th",
+      "url": "https://www.engadget.com/computing/microsofts-build-2025-developer-conference-kicks-off-on-may-19th-133025358.html",
+      "publisher": "Engadget",
+      "date": "2025-02-05",
+      "sourceType": "press",
+      "note": "Fetched; gives Build 2025 as May 19-22, 2025, in Seattle."
+    },
+    {
+      "id": "ms-blog-build-2025",
+      "title": "Microsoft Build 2025: The age of AI agents and building the open agentic web",
+      "url": "https://blogs.microsoft.com/blog/2025/05/19/microsoft-build-2025-the-age-of-ai-agents-and-building-the-open-agentic-web/",
+      "publisher": "Official Microsoft Blog",
+      "date": "2025-05-19",
+      "sourceType": "official",
+      "note": "Fetched; Frank X. Shaw post stating more than 230,000 organizations used Copilot Studio, announcing multi-agent orchestration in Copilot Studio and broad first-party MCP support."
+    },
+    {
+      "id": "ms-pp-build-2025-powerapps",
+      "title": "Reimagining human-agent collaboration for a new era of app development with Microsoft Power Apps",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/reimagining-human-agent-collaboration-for-a-new-era-of-app-development-with-microsoft-power-apps/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-05-19",
+      "sourceType": "official",
+      "note": "Fetched; Ryan Cunningham post dated May 19, 2025 with Build 2025 sessions; plans GA, generated pages and code-first apps in Early Access Program."
+    },
+    {
+      "id": "techtarget-build-2025",
+      "title": "Microsoft agent design, Power Apps evolve in sophistication",
+      "url": "https://www.techtarget.com/enterprise-software/news/366624208/Microsoft-agent-design-Power-Apps-evolve-in-sophistication",
+      "publisher": "TechTarget",
+      "date": "2025-05-21",
+      "sourceType": "press",
+      "note": "Fetched; Don Fluckinger report on Build 2025 with Gartner analyst Kyle Davis's caution about plain-language building."
+    },
+    {
+      "id": "ms-pp-ppcc-2025-preview",
+      "title": "Copilot, agents, and apps at the Power Platform Community Conference 2025",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/07/31/copilot-agents-and-apps-at-the-power-platform-community-conference-2025/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-07-31",
+      "sourceType": "official",
+      "note": "Fetched; gives main conference dates October 28-30, 2025, Las Vegas (MGM Grand), fourth year."
+    },
+    {
+      "id": "vladtalkstech-ppcc-2025",
+      "title": "Power Platform Reborn in the AI Era | Top #PPCC25 Keynote Announcements",
+      "url": "https://vladtalkstech.com/power-platform/power-platform-reborn-in-the-ai-era-top-ppcc25-keynote-announcements/",
+      "publisher": "Vlad Talks Tech (Vlad Catrinescu, MVP)",
+      "date": "2025-10-30",
+      "sourceType": "community",
+      "note": "Fetched; MVP keynote recap naming Charles Lamanna as keynote speaker, attributing 'low-code as we know it is dead' to Microsoft's keynote and framing the platform as 'reborn in the era of AI', listing agents in Power Apps and generative pages."
+    },
+    {
+      "id": "ms-pp-ignite-2025",
+      "title": "Inside the new Power Apps: The future of app development",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/11/18/inside-the-new-power-apps-the-future-of-app-development/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-11-18",
+      "sourceType": "official",
+      "note": "Fetched; Ryan Cunningham post 'this week at Microsoft Ignite 2025' describing vibe.powerapps.com, Power Apps MCP Server and admin center inventory/usage reporting."
+    },
+    {
+      "id": "siliconangle-ignite-2025",
+      "title": "Microsoft Power Platform get new agentic and governance capabilities",
+      "url": "https://siliconangle.com/2025/11/18/microsoft-power-platform-get-new-agentic-governance-capabilities/",
+      "publisher": "SiliconANGLE",
+      "date": "2025-11-18",
+      "sourceType": "press",
+      "note": "Fetched; places Ignite in San Francisco; Power Apps MCP Server in preview; Dataverse MCP Server generally available."
+    },
+    {
+      "id": "ms-azure-fabcon-2026",
+      "title": "FabCon and SQLCon 2026: Unifying databases and Fabric on a single data platform",
+      "url": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-unifying-databases-and-fabric-on-a-single-data-platform/",
+      "publisher": "Microsoft Azure Blog",
+      "date": "2026-03-18",
+      "sourceType": "official",
+      "note": "Fetched; Arun Ulag post naming Atlanta as host of the third annual FabCon and first SQLCon, citing 8,000 attendees and more than 31,000 Fabric customers, and announcing Direct Lake on OneLake GA."
+    },
+    {
+      "id": "ms-build-2026-liveblog",
+      "title": "Microsoft Build Live",
+      "url": "https://news.microsoft.com/build-2026-live-blog/",
+      "publisher": "Microsoft Source",
+      "date": "2026-06-02",
+      "sourceType": "conference",
+      "note": "Fetched; gives Build 2026 as June 2-3, 2026 in San Francisco and online; Microsoft IQ generally available and accessible across Copilot Studio; Windows 365 for Agents preview in Copilot Studio."
+    },
+    {
+      "id": "ms-365-ppcc-2026",
+      "title": "PPCC 2026: Bringing AI and your business processes together",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/09/03/ppcc-2026-bringing-ai-and-your-business-processes-together/",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2026-09-03",
+      "sourceType": "official",
+      "note": "Fetched; Ryan Cunningham post giving dates October 27-29, 2026 at the MGM Grand, the fifth annual PPCC."
+    },
+    {
+      "id": "ms-pp-ppcc-2026-recap",
+      "title": "Built by makers: Five years of Power Platform Community Conference",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/29/built-by-makers-five-years-of-power-platform-community-conference/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-10-29",
+      "sourceType": "official",
+      "note": "Fetched; Bryan Goode post: 'More than 9,000 people filled the MGM Grand'; apps can be created in Copilot Cowork and in Copilot Studio, 'where apps are now in public preview'; next edition 'the newly renamed Maker Con', Chicago, November 2-4, 2027."
+    },
+    {
+      "id": "techrepublic-ignite-2026",
+      "title": "Everything Microsoft Announced at Ignite 2026 So Far",
+      "url": "https://www.techrepublic.com/article/news-microsoft-ignite-2026-announcements/",
+      "publisher": "TechRepublic",
+      "date": "2026-11-19",
+      "sourceType": "press",
+      "note": "Fetched; Matt Gonzales roundup giving Ignite 2026 as Nov. 17-20, San Francisco and online; Copilot Managed Runtime GA; Agent 365 Business Analytics rolling out."
+    },
+    {
+      "id": "ms-pp-ignite-2026",
+      "title": "Turn AI ambition into real business value with Power Platform",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/18/turn-ai-ambition-into-real-business-value-with-power-platform/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-11-18",
+      "sourceType": "official",
+      "note": "Fetched; Leon Welicki post 'At Microsoft Ignite 2026': Copilot in canvas apps GA 'this November', model-driven GA in April; '80 million people use Power Platform every month'; AI usage in Power Apps doubled."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "keyFacts[16]",
+      "original": "...shifting business-applications announcements to twice-yearly Release Waves plus Build and Ignite.",
+      "corrected": "...shifting business-applications announcements to twice-yearly Release Waves plus Build and Ignite (in August 2026 Microsoft retired the twice-yearly release-wave model for publishing roadmap plans, while saying the change did not alter how products were released).",
+      "reason": "Stale as of November 2026: Microsoft's August 25, 2026 Dynamics 365 blog announced it was retiring the twice-yearly release wave model in favor of continuous publishing to the AI at Work roadmap (ms-d365-ai-at-work-roadmap-2026); a new key fact carries the source."
+    }
+  ]
+}

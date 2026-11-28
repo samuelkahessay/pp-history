@@ -1,0 +1,170 @@
+{
+  "stream": 7,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "By the mid-2020s the platform's positioning again shifted toward AI, with Copilot features and the renaming of Power Virtual Agents into Microsoft Copilot Studio.",
+      "replace": "From 2023 the platform's positioning shifted toward generative AI, beginning with Copilot features and the renaming of Power Virtual Agents into Microsoft Copilot Studio, and then toward AI agents. In July 2024 Lamanna took charge of a newly formed Business & Industry Copilot organization and told staff in an internal memo that 'all our business apps will need to include Copilot and generative AI' [verge-bic-2024]. At the October 2025 Power Platform Community Conference he declared low code 'as we know it' dead [mvpblog-ppcc-2025]. In March 2026, when Rajesh Jha announced his retirement, Lamanna became an executive vice president reporting to CEO Satya Nadella and one of the leaders of Microsoft 365 apps and the Copilot platform, a remit trade press described as including Power Platform and Copilot Studio [geekwire-jha-2026][ms-blog-copilot-leadership-2026][uctoday-copilot-leadership-2026].\n\nMicrosoft's messaging in 2026 described apps as 'services agents invoke' [ms-pp-apps-to-agents-2026]. It moved Copilot Studio's roadmap to the Microsoft 365 Roadmap, retired the twice-yearly release-wave model for publishing its business-applications roadmap, and announced that the Power Platform Community Conference would be renamed Maker Con from 2027 [mstc-copilot-studio-roadmap-2026][ms-d365-ai-at-work-roadmap-2026][ms-pp-ppcc-2026-recap-bs]. The Power Platform name stayed in use: at Ignite 2026 Microsoft said 80 million people used Power Platform each month [ms-pp-ignite-2026-bs]."
+    },
+    {
+      "target": "section:Leadership and organizational evolution",
+      "find": "became the platform's principal public figure and, in the mid-2020s, oversaw its pivot toward AI, including Copilot features and the renaming of Power Virtual Agents to Microsoft Copilot Studio [techcrunch-powerfx-2021].",
+      "replace": "became the platform's principal public figure [techcrunch-powerfx-2021]. His role in the platform's later turn toward Copilot and agents is described in the sections below."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Business & Industry Copilot and the agent pivot (2023–2025)",
+      "after": "Leadership and organizational evolution",
+      "body": "In July 2024 Microsoft reorganized its business-applications engineering around Copilot. The Verge reported that Lamanna had become head of a newly formed Business & Industry Copilot (BIC) organization, which took in the engineering teams for Microsoft's sales, service and marketing tools and the Cloud for Industry team led by Satish Thomas. Cloud and AI chief Scott Guthrie wrote in an internal memo that the alignment would 'further accelerate our business operations and copilot innovation' [verge-bic-2024]. Lamanna's own memo said 'all our business apps will need to include Copilot and generative AI' and cited 'over 2 million active users for our biz apps Copilots'. The Verge noted that the reshuffle still left no single engineering owner of Copilot across Microsoft, since the Copilot in Office apps and the consumer Copilot sat in other organizations [verge-bic-2024].\n\nMicrosoft also tied the platform's agent tooling to its Azure AI developer stack. At Ignite 2024 Microsoft connected Copilot Studio to the Azure AI Foundry portal so that customers could bring their own models, prompts and knowledge, and put autonomous agents in Copilot Studio into public preview [ms-pp-ignite-2024-bs]. At Ignite 2025 Azure AI Foundry was rebranded Microsoft Foundry, and Microsoft announced an Agent Factory plan under which developers could build agents in Foundry, Copilot Studio or both and deploy them to surfaces including Microsoft 365 Copilot, funded from one pre-purchase pool [directions-ignite-2025]. Ryan Cunningham wrote Microsoft's Power Apps announcements for Build 2025; by 2026 the blog's bylines gave his title as Corporate Vice President, Copilot Studio and Power Platform [ms-pp-build-2025-powerapps-bs].\n\nAt the Power Platform Community Conference in October 2025, according to an MVP quoted on Microsoft's MVP blog, Lamanna told the audience that 'low-code (as we know it) is dead' [mvpblog-ppcc-2025]. An MVP recap of the keynote summarized the platform as 'reborn in the era of AI' and reported a new Copilot Studio logo [vladtalkstech-ppcc-2025-bs]. Sources from that autumn give Lamanna different titles. Technology Record (September 2025) called him corporate vice president of business and industry copilot, while the MVP recap of the keynote (October 2025) called him President of Business and Industry Copilot [technologyrecord-ppcc-2025][vladtalkstech-ppcc-2025-bs]."
+    },
+    {
+      "heading": "Copilot platform reorganization and the AI at Work roadmap (2026)",
+      "after": "Business & Industry Copilot and the agent pivot (2023–2025)",
+      "body": "On March 12, 2026 Microsoft announced internally that Rajesh Jha, head of Experiences + Devices, would retire, transitioning out on July 1. Four executives were to report directly to Nadella: Perry Clarke, Pavan Davuluri, Ryan Roslansky and Lamanna, whom GeekWire listed as responsible for 'business and industry Copilot' and The Register described as becoming an EVP [geekwire-jha-2026][register-jha-2026]. Five days later Microsoft published a Copilot leadership update. Jacob Andreou became EVP, Copilot, leading the Copilot experience across consumer and commercial customers, and Nadella wrote that 'Ryan Roslansky, Perry Clarke, and Charles Lamanna will lead M365 apps and the Copilot platform' as part of a new Copilot Leadership Team [ms-blog-copilot-leadership-2026]. UC Today reported that Lamanna took the platform layer in the new structure, overseeing Power Platform and Copilot Studio [uctoday-copilot-leadership-2026]. By September 2026 Fortune identified him as executive vice president of Copilot, agents, and platform [fortune-copilot-superapp-2026].\n\nMicrosoft's product messaging recast apps as components of agent-driven work. A March 2026 post by Richard Riley, General Manager, Agents and Low Code, argued that 'in an agentic model, the agent becomes the primary interaction surface' and that 'applications shift from user destinations to services agents invoke', while maintaining that a managed platform was needed for such development to stay governable [ms-pp-apps-to-agents-2026]. App building also moved into Copilot itself. In September 2026 Microsoft unveiled a Copilot 'super app' whose coding feature targeted non-engineers who wanted to build apps and dashboards [fortune-copilot-superapp-2026]. At the Power Platform Community Conference in October 2026 it said that apps in Copilot Studio were in public preview, that makers could also build apps in Copilot Cowork, and that apps, flows and sites customers had built would become available to agents in Copilot through Work IQ [ms-pp-ppcc-2026-recap-bs]. Microsoft published its preview of that conference on its Microsoft Copilot Blog, at a Microsoft 365 blog address, rather than on the Power Platform blog [ms-365-ppcc-2026-bs].\n\nNaming and release processes followed the same direction. From July 2, 2026 feature updates for Copilot Studio were published on the Microsoft 365 Roadmap instead of the business-applications Release Planner [mstc-copilot-studio-roadmap-2026]. In March 2026 Microsoft said it was moving beyond bi-annual launch events [ms-d365-wave1-2026-bs], and in August it retired the twice-yearly release wave 1 and release wave 2 model for Dynamics 365 and Power Platform roadmap announcements, moving to continuous publishing on the AI at Work roadmap; it said the change did not alter how products were built, released or deployed [ms-d365-ai-at-work-roadmap-2026]. In October 2026 Microsoft announced that the Power Platform Community Conference would become Maker Con from its 2027 edition. The recap announcing the change was written by Bryan Goode, Corporate Vice President, AI Business Process [ms-pp-ppcc-2026-recap-bs]. The Power Platform brand persisted in product and executive naming: Leon Welicki, Vice President, Power Platform, presented the platform's Ignite 2026 announcements and reported 80 million monthly users [ms-pp-ignite-2026-bs]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2024-07-18",
+      "date": "July 2024",
+      "event": "Charles Lamanna becomes head of a newly formed Business & Industry Copilot (BIC) organization combining Microsoft's sales, service and marketing app engineering and its Cloud for Industry team, in a reorganization announced in a memo by Cloud and AI chief Scott Guthrie.",
+      "significance": "Reorganized the Power Platform's parent organization around Copilot; Lamanna's memo said all business apps would need to include Copilot and generative AI.",
+      "sourceIds": ["verge-bic-2024"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2024-11-19",
+      "date": "November 19, 2024",
+      "event": "At Ignite 2024 Microsoft puts autonomous agents in Copilot Studio into public preview and integrates Copilot Studio with the Azure AI Foundry portal for custom models, prompts and knowledge.",
+      "significance": "Linked Copilot Studio to Microsoft's pro-code AI development portal.",
+      "sourceIds": ["ms-pp-ignite-2024-bs"]
+    },
+    {
+      "sortKey": "2025-10-28",
+      "date": "October 28, 2025",
+      "event": "At the Power Platform Community Conference in Las Vegas, Lamanna tells attendees that 'low-code (as we know it) is dead'; Copilot Studio receives a new logo.",
+      "significance": "An MVP recap read the line as meaning low code was 'evolving, not dying'.",
+      "sourceIds": ["mvpblog-ppcc-2025", "vladtalkstech-ppcc-2025-bs"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2025-11-18",
+      "date": "November 18, 2025",
+      "event": "At Ignite 2025 Azure AI Foundry is rebranded Microsoft Foundry, and Microsoft announces an Agent Factory plan covering agents built in Foundry, Copilot Studio or both.",
+      "significance": "Joined the professional (Foundry) and low-code (Copilot Studio) agent builders under one metered commercial plan.",
+      "sourceIds": ["directions-ignite-2025"]
+    },
+    {
+      "sortKey": "2026-03-12",
+      "date": "March 12, 2026",
+      "event": "Microsoft announces that Experiences + Devices head Rajesh Jha will retire; Lamanna becomes one of four executive vice presidents reporting directly to Satya Nadella.",
+      "significance": "Made Lamanna a direct report to Nadella as an executive vice president.",
+      "sourceIds": ["geekwire-jha-2026", "register-jha-2026"]
+    },
+    {
+      "sortKey": "2026-03-17",
+      "date": "March 17, 2026",
+      "event": "A Copilot leadership update names Jacob Andreou EVP, Copilot, and assigns Ryan Roslansky, Perry Clarke and Lamanna to lead Microsoft 365 apps and the Copilot platform; Lamanna's platform remit includes Power Platform and Copilot Studio.",
+      "significance": "Placed Power Platform, as reported by UC Today, under the leadership group for Microsoft 365 apps and the Copilot platform.",
+      "sourceIds": ["ms-blog-copilot-leadership-2026", "uctoday-copilot-leadership-2026", "fortune-copilot-superapp-2026"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-07-02",
+      "date": "July 2, 2026",
+      "event": "Feature updates for Copilot Studio and Microsoft's sales, finance and service agents begin publishing on the Microsoft 365 Roadmap instead of Release Planner.",
+      "significance": "Moved Copilot Studio's public roadmap from the business-applications channel to the Microsoft 365 one.",
+      "sourceIds": ["mstc-copilot-studio-roadmap-2026"]
+    },
+    {
+      "sortKey": "2026-08-25",
+      "date": "August 25, 2026",
+      "event": "Microsoft announces it is retiring the twice-yearly release wave model for publishing Dynamics 365, Power Platform and Dataverse roadmap plans, moving to continuous publishing on the AI at Work roadmap from September 2026.",
+      "significance": "Ended the twice-yearly cadence of business-applications release-plan announcements; Microsoft said product release schedules were unchanged.",
+      "sourceIds": ["ms-d365-ai-at-work-roadmap-2026", "ms-d365-wave1-2026-bs"]
+    },
+    {
+      "sortKey": "2026-09-25",
+      "date": "September 25, 2026",
+      "event": "Microsoft unveils a Copilot 'super app' for business users with an Autopilot agent and a coding feature aimed at non-engineers building apps and dashboards.",
+      "significance": "Placed natural-language app building inside Microsoft's flagship Copilot app, outside the Power Platform brand.",
+      "sourceIds": ["fortune-copilot-superapp-2026"]
+    },
+    {
+      "sortKey": "2026-10-29",
+      "date": "October 29, 2026",
+      "event": "Microsoft announces that the Power Platform Community Conference will be renamed Maker Con, with the 2027 edition in Chicago on November 2–4, 2027.",
+      "significance": "Dropped 'Power Platform' from the name of the platform's own community conference.",
+      "sourceIds": ["ms-pp-ppcc-2026-recap-bs"]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "In a July 2024 internal memo on forming the Business & Industry Copilot organization, Lamanna cited 'over 2 million active users for our biz apps Copilots'.",
+      "confidence": "high",
+      "sourceIds": ["verge-bic-2024"]
+    },
+    {
+      "claim": "Sources give Lamanna different titles in autumn 2025: 'corporate vice president of business and industry copilot' (Technology Record, September 2025) and 'President of Business and Industry Copilot' (MVP keynote recap, October 2025). By September 2026 he was executive vice president of Copilot, agents, and platform.",
+      "confidence": "medium",
+      "sourceIds": ["technologyrecord-ppcc-2025", "vladtalkstech-ppcc-2025-bs", "fortune-copilot-superapp-2026"]
+    },
+    {
+      "claim": "After the March 12, 2026 announcement of Rajesh Jha's retirement, four executives reported directly to Satya Nadella: Perry Clarke, Charles Lamanna, Pavan Davuluri and Ryan Roslansky.",
+      "confidence": "high",
+      "sourceIds": ["geekwire-jha-2026", "register-jha-2026"]
+    },
+    {
+      "claim": "Microsoft's pro-code agent platform, to which Copilot Studio was connected as Azure AI Foundry at Ignite 2024, was rebranded Microsoft Foundry at Ignite 2025.",
+      "confidence": "high",
+      "sourceIds": ["ms-pp-ignite-2024-bs", "directions-ignite-2025"]
+    },
+    {
+      "claim": "Release Plans on Microsoft Learn stopped receiving new Dynamics 365, Power Platform and Dataverse plans from September 2026, and Microsoft said the transition to the AI at Work roadmap would complete, retiring Release Planner, by November 15, 2026.",
+      "confidence": "high",
+      "sourceIds": ["ms-d365-ai-at-work-roadmap-2026"]
+    },
+    {
+      "claim": "At Ignite 2026 Microsoft said 80 million people used Power Platform every month.",
+      "confidence": "high",
+      "sourceIds": ["ms-pp-ignite-2026-bs"]
+    }
+  ],
+  "addCitations": [
+    { "id": "verge-bic-2024", "title": "Inside Microsoft, nobody really owns Copilot", "url": "https://www.theverge.com/2024/7/18/24201096/microsoft-copilot-business-org-changes-notepad", "publisher": "The Verge", "date": "2024-07-18", "sourceType": "press", "note": "Loaded with curl (WebFetch blocked); Tom Warren, datePublished 2024-07-18; text states Lamanna is 'head of the newly formed Business & Industry Copilot (BIC) org' and quotes the Guthrie and Lamanna memos and the 2 million users figure." },
+    { "id": "ms-pp-ignite-2024-bs", "title": "Redefine development: AI-first innovation with agents and Microsoft Copilot in Power Platform", "url": "https://www.microsoft.com/en-us/power-platform/blog/2024/11/19/redefine-development-ai-first-innovation-with-agents-and-microsoft-copilot-in-power-platform/", "publisher": "Microsoft Power Platform Blog", "date": "2024-11-19", "sourceType": "official", "note": "Fetched; dated November 19, 2024; describes Copilot Studio integration with the Azure AI Foundry Portal and autonomous agents in preview." },
+    { "id": "ms-pp-build-2025-powerapps-bs", "title": "Reimagining human-agent collaboration for a new era of app development with Microsoft Power Apps", "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/reimagining-human-agent-collaboration-for-a-new-era-of-app-development-with-microsoft-power-apps/", "publisher": "Microsoft Power Platform Blog", "date": "2025-05-19", "sourceType": "official", "note": "Fetched; byline Ryan Cunningham, Corporate Vice President, Copilot Studio and Power Platform; Microsoft bylines are live author profiles (Lamanna's May 2024 post shows his 2026 EVP title), so this dates the title only to 2026." },
+    { "id": "technologyrecord-ppcc-2025", "title": "Power Platform Community Conference: exploring AI agents and low-code solutions", "url": "https://www.technologyrecord.com/article/power-platform-community-conference-exploring-ai-agents-and-low-code-solutions", "publisher": "Technology Record", "date": "2025-09-09", "sourceType": "press", "note": "Fetched; Alice Chambers, 9 September 2025; calls Lamanna 'corporate vice president of business and industry copilot'; gives PPCC dates 28-30 October 2025." },
+    { "id": "mvpblog-ppcc-2025", "title": "Power Platform Community Conference: MVPs, Community, Insights & Inspiration", "url": "https://techcommunity.microsoft.com/blog/mvp-blog/power-platform-community-conference-mvps-community-insights--inspiration/4469828", "publisher": "Microsoft Tech Community (MVP Blog)", "date": "2025-11-13", "sourceType": "official", "note": "Fetched; published Nov 13, 2025; reports Charles Lamanna said 'low-code (as we know it) is dead'." },
+    { "id": "vladtalkstech-ppcc-2025-bs", "title": "Power Platform Reborn in the AI Era | Top #PPCC25 Keynote Announcements", "url": "https://vladtalkstech.com/power-platform/power-platform-reborn-in-the-ai-era-top-ppcc25-keynote-announcements/", "publisher": "Vlad Talks Tech (Vlad Catrinescu, MVP)", "date": "2025-10-30", "sourceType": "community", "note": "Fetched; names keynote speaker as 'Charles Lamanna, President of Business and Industry Copilot'; the author's own framing is 'reborn in the era of AI'; lists new Copilot Studio logo." },
+    { "id": "directions-ignite-2025", "title": "Microsoft Ignite 2025: Ten Things You Need to Know", "url": "https://www.directionsonmicrosoft.com/microsoft-ignite-2025-ten-things-you-need-to-know/", "publisher": "Directions on Microsoft", "date": "2025-11-18", "sourceType": "analyst", "note": "Fetched; Mary Jo Foley, November 18, 2025; refers to 'Microsoft Foundry (the rebranded Azure Foundry)' and describes the Agent Factory plan spanning Foundry and Copilot Studio with one pool of funds (P3)." },
+    { "id": "geekwire-jha-2026", "title": "Microsoft EVP Rajesh Jha retiring after 35 years in latest exit from senior leadership team", "url": "https://www.geekwire.com/2026/microsoft-evp-rajesh-jha-retiring-after-35-years-in-latest-exit-from-senior-leadership-team/", "publisher": "GeekWire", "date": "2026-03-12", "sourceType": "press", "note": "Fetched; Todd Bishop, March 12, 2026; lists four executives reporting to Nadella including 'Charles Lamanna, business and industry Copilot'; Jha transitions out July 1." },
+    { "id": "register-jha-2026", "title": "Org changes at Microsoft as Rajesh Jha prepares to retire", "url": "https://www.theregister.com/2026/03/13/organizational_changes_at_microsoft_as/", "publisher": "The Register", "date": "2026-03-13", "sourceType": "press", "note": "Fetched; states Clarke, Lamanna, Davuluri and Roslansky 'will be direct reports to Microsoft boss Satya Nadella as EVPs'; title and date read from page metadata with curl." },
+    { "id": "ms-blog-copilot-leadership-2026", "title": "Announcing Copilot leadership update", "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/", "publisher": "Official Microsoft Blog", "date": "2026-03-17", "sourceType": "official", "note": "Fetched; Mar 17, 2026 messages from Satya Nadella and Mustafa Suleyman; quoted sentence on Roslansky, Clarke and Lamanna leading M365 apps and the Copilot platform; Andreou as EVP, Copilot." },
+    { "id": "uctoday-copilot-leadership-2026", "title": "Microsoft Overhauls Copilot Leadership to Drive Enterprise Adoption and Accelerate Agentic AI in M365", "url": "https://www.uctoday.com/productivity-automation/microsoft-overhauls-copilot-leadership-to-drive-enterprise-adoption-and-accelerate-agentic-ai-in-m365/", "publisher": "UC Today", "date": "2026-03-23", "sourceType": "press", "note": "Fetched; Marcus Law, 23 March 2026; states Lamanna 'takes on the platform layer' and 'oversees Power Platform and Copilot Studio'." },
+    { "id": "fortune-copilot-superapp-2026", "title": "Microsoft unveils Copilot super app, targeting business users with AI agents", "url": "https://fortune.com/2026/09/25/microsoft-unveils-copilot-super-app-targeting-business-users-with-ai-agents/", "publisher": "Fortune", "date": "2026-09-25", "sourceType": "press", "note": "Fetched; Sebastian Herrera, September 25, 2026; photo caption names Lamanna 'executive VP of Copilot, agents, and platform'; coding feature 'targets non-software engineers who want to build apps'." },
+    { "id": "ms-pp-apps-to-agents-2026", "title": "From apps to agents: Rearchitecting enterprise work around intent", "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/03/12/from-apps-to-agents-rearchitecting-enterprise-work-around-intent/", "publisher": "Microsoft Power Platform Blog", "date": "2026-03-12", "sourceType": "official", "note": "Fetched; Richard Riley, General Manager, Agents and Low Code; quoted sentences on the agent as primary interaction surface and apps as services agents invoke." },
+    { "id": "mstc-copilot-studio-roadmap-2026", "title": "📣 Microsoft Copilot Studio and Agent Roadmaps Have a New Home", "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/microsoft-copilot-studio-and-agent-roadmaps-have-a-new-home/4533217", "publisher": "Microsoft Tech Community", "date": "2026-07-02", "sourceType": "official", "note": "Fetched; Microsoft post dated Jul 02, 2026: Copilot Studio, Sales, Finance and Service Agent updates published on the Microsoft 365 Roadmap; Release Planner no longer a source." },
+    { "id": "ms-d365-wave1-2026-bs", "title": "2026 release wave 1 plans for Microsoft Dynamics 365, Microsoft Power Platform, and Copilot Studio offerings", "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/03/18/2026-release-wave-1-plans-for-microsoft-dynamics-365-microsoft-power-platform-and-copilot-studio-offerings/", "publisher": "Microsoft Dynamics 365 Blog", "date": "2026-03-18", "sourceType": "official", "note": "Fetched; contains 'moving beyond bi-annual launch events to lighter, more frequent business applications updates'." },
+    { "id": "ms-d365-ai-at-work-roadmap-2026", "title": "One always-on roadmap: Dynamics 365, Power Platform, and Dataverse join the AI at Work roadmap", "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/08/25/one-always-on-roadmap-dynamics-365-power-platform-and-dataverse-join-the-ai-at-work-roadmap/", "publisher": "Microsoft Dynamics 365 Blog", "date": "2026-08-25", "sourceType": "official", "note": "Fetched; Richard Riley; retires release wave 1/2 model; no new release plans from September 2026; transition and Release Planner retirement by November 15, 2026." },
+    { "id": "ms-365-ppcc-2026-bs", "title": "PPCC 2026: Bringing AI and your business processes together", "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/09/03/ppcc-2026-bringing-ai-and-your-business-processes-together/", "publisher": "Microsoft Copilot Blog", "date": "2026-09-03", "sourceType": "official", "note": "Fetched; published on the Microsoft 365 blog by Ryan Cunningham; keynote by Cunningham and Lamanna on 'what's next for Copilot, agents, and Power Platform'." },
+    { "id": "ms-pp-ppcc-2026-recap-bs", "title": "Built by makers: Five years of Power Platform Community Conference", "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/29/built-by-makers-five-years-of-power-platform-community-conference/", "publisher": "Microsoft Power Platform Blog", "date": "2026-10-29", "sourceType": "official", "note": "Fetched; Bryan Goode, Corporate Vice President, AI Business Process; 'newly renamed Maker Con' in Chicago, November 2-4, 2027; apps can be created in Copilot Cowork and in Copilot Studio, 'where apps are now in public preview'; Work IQ exposes apps, flows and sites to agents." },
+    { "id": "ms-pp-ignite-2026-bs", "title": "Turn AI ambition into real business value with Power Platform", "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/18/turn-ai-ambition-into-real-business-value-with-power-platform/", "publisher": "Microsoft Power Platform Blog", "date": "2026-11-18", "sourceType": "official", "note": "Fetched; Leon Welicki, Vice President, Power Platform; 'At Microsoft Ignite 2026'; '80 million people use Power Platform every month'." }
+  ],
+  "corrections": [
+    {
+      "field": "summary",
+      "original": "By the mid-2020s the platform's positioning again shifted toward AI, with Copilot features and the renaming of Power Virtual Agents into Microsoft Copilot Studio.",
+      "corrected": "From 2023 the platform's positioning shifted toward generative AI ... and then toward AI agents (followed by dated, cited sentences on the 2024 BIC organization, the 2025 'low code is dead' keynote, and the March 2026 reorganization).",
+      "reason": "Vague and stale: the lead ended in 2023 and dated nothing after it. Replaced with dated events sourced to The Verge (July 18, 2024), the Microsoft MVP Blog (Nov 13, 2025), GeekWire (Mar 12, 2026) and the Official Microsoft Blog (Mar 17, 2026)."
+    },
+    {
+      "field": "section:Leadership and organizational evolution",
+      "original": "became the platform's principal public figure and, in the mid-2020s, oversaw its pivot toward AI, including Copilot features and the renaming of Power Virtual Agents to Microsoft Copilot Studio [techcrunch-powerfx-2021].",
+      "corrected": "became the platform's principal public figure [techcrunch-powerfx-2021]. His role in the platform's later turn toward Copilot and agents is described in the sections below.",
+      "reason": "The mid-2020s AI claim was cited to a March 2021 TechCrunch article, which predates Copilot Studio (November 2023) and cannot support it. The claim now lives in the new sections with contemporaneous sources."
+    }
+  ]
+}

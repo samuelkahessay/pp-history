@@ -1,0 +1,25 @@
+{
+  "stream": 14,
+  "hideFromConsolidated": [
+    {
+      "sortKey": "2024-09-18",
+      "eventStartsWith": "The third Power Platform Community"
+    },
+    {
+      "sortKey": "2025-10-28",
+      "eventStartsWith": "At the fourth Power Platform"
+    },
+    {
+      "sortKey": "2026-07-02",
+      "eventStartsWith": "Microsoft archives the GitHub"
+    },
+    {
+      "sortKey": "2026-10-27",
+      "eventStartsWith": "The fifth Power Platform Community"
+    },
+    {
+      "sortKey": "2023-11-15",
+      "eventStartsWith": "At Ignite 2023, Microsoft announces"
+    }
+  ]
+}

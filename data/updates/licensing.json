@@ -1,0 +1,332 @@
+{
+  "stream": 12,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "steering customers toward Power Apps Premium and pay-as-you-go metering.",
+      "replace": "steering customers toward Power Apps Premium and pay-as-you-go metering.\n\nFrom 2024 a second commercial model grew alongside per-user licensing: consumption metering for AI agents. Copilot Studio added a pay-as-you-go meter at $0.01 per message on December 1, 2024, beside its 25,000-message capacity pack at $200 per month [ls-copilot-studio-payg-2024], and on September 1, 2025 Microsoft renamed the billing unit from messages to Copilot Credits without changing pack sizes or rates [ms-learn-copilot-studio-billing]. Microsoft then added one-year prepurchase plans for Copilot Credits (October 2025) and for a combined Copilot Credits and Microsoft Foundry pool (late 2025) [ms-p3-copilot-credit-2025][ms-agent-p3-2025], began moving AI Builder workloads onto Copilot Credits from November 1, 2025 [ms-learn-end-aib-credits], and raised default Dataverse capacity from December 2025 [ms-dataverse-capacity-2025]. In 2026 Microsoft bundled Microsoft 365 Copilot and the new Agent 365 governance product into a Microsoft 365 E7 suite priced at $99 per user per month (generally available May 1, 2026) [ms-e7-ga-2026], while Copilot Credits for agent consumption continued to be sold separately [ls-e7-capacity-promo-2026]."
+    },
+    {
+      "target": "section:The 2019 restructuring: per-app, per-user, request limits, and portal capacity",
+      "find": "and enforcement has repeatedly been deferred.",
+      "replace": "and enforcement has repeatedly been deferred. As of November 2026 Microsoft's documentation stated that, for Power Automate cloud flows running under user licenses, the official per-user request limits would replace the transition-period limits in a phased rollout starting April 2027 [ms-apilimits]."
+    },
+    {
+      "target": "keyFact:4",
+      "find": "(the per-user figure is now 40,000/24h)",
+      "replace": "(as of November 2026 the documented per-user figure was 40,000/24h, and Microsoft stated that for cloud flows running under user licenses these per-user limits would replace the transition-period limits in a phased rollout starting April 2027)"
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Copilot Credits and consumption pricing for agents (2024-2026)",
+      "after": "Consolidation toward per-user Premium and consumption pricing (2023-2026)",
+      "body": "Copilot Studio, the successor to Power Virtual Agents, was sold on capacity rather than per seat. By late 2024 a tenant could buy a capacity pack of 25,000 messages for $200 per month, and from December 1, 2024 it could instead pay $0.01 per message through an Azure-billed pay-as-you-go meter [ls-copilot-studio-payg-2024]. On January 15, 2025 Microsoft introduced Microsoft 365 Copilot Chat, which added pay-as-you-go agents, \"priced on a metered basis\", to its free chat experience for Microsoft 365 commercial customers [ms-copilot-chat-2025]. TechCrunch contrasted the metered model with the fixed $30-per-user Microsoft 365 Copilot license, which it called \"more rigid\" [techcrunch-copilot-chat-2025]. In June 2025 Copilot Studio licensing moved out of the Power Platform Licensing Guide into a separate Copilot Studio Licensing Guide, a change Microsoft did not formally announce [visuallabs-copilot-studio-guide-2025].\n\nOn September 1, 2025 the billing unit changed from messages to Copilot Credits. Microsoft said the quantity per prepaid pack and the pay-as-you-go rate were unchanged [ms-learn-copilot-studio-billing]. The renamed unit became a common currency across Microsoft's agent products. On October 27, 2025 Microsoft described a Copilot Credit Pre-Purchase Plan (P3), a one-year upfront commitment to Copilot Credit Commit Units usable across Copilot Studio, Dynamics 365 first-party agents and Copilot Chat, with discounts that rose by tier to 20%; its worked example was 15,000 commit units covering 1.5 million credits for $14,100, a 6% saving on pay-as-you-go [ms-p3-copilot-credit-2025]. By late November 2025 Microsoft had added a broader Agent Pre-Purchase Plan, sold as an Azure reservation of Agent Commit Units that could be spent on Copilot Credits and Microsoft Foundry from one pool; its Tier 1 was 20,000 units for $19,000 [ls-agent-p3-2025][ms-agent-p3-2025].\n\nAI Builder credits, which had been sold as capacity add-ons and seeded in Power Apps Premium and Power Automate Premium, were folded into the same currency. Microsoft ended the sale of AI Builder capacity add-ons to new customers on November 1, 2025. From that date AI Builder features consumed any remaining AI Builder credits first and then fell back to Copilot Credits, and November 1, 2026 marked the end of life of both the add-ons and the seeded credits, with existing entitlements honored to the end of each contract term [ms-learn-end-aib-credits][ls-aib-transition-2025].\n\nMicrosoft 365 Copilot licensing absorbed part of agent usage. As of November 2026 Microsoft's billing documentation stated that a Microsoft 365 Copilot license holder using agents in Copilot Chat, Teams or SharePoint for classic answers, generative answers or Microsoft Graph tenant grounding was not charged when the agent ran under that user's identity, and that the license included Copilot Studio agent capabilities used in those hosts [ms-learn-copilot-studio-billing]. Licensing School reported that the August 2026 Copilot Studio Licensing Guide renamed \"Microsoft 365 Copilot\" to \"Microsoft Copilot\" throughout as part of a rebranding [ls-copilot-studio-guide-aug-2026]. Microsoft announced Microsoft 365 E7, which it called the Frontier Suite, on March 9, 2026 and made it generally available on May 1, 2026 at $99 per user per month, bundling Microsoft 365 E5, Microsoft 365 Copilot, the Entra Suite and Agent 365, which was also sold alone at $15 per user per month [register-e7-2026][ms-e7-ga-2026]. Copilot Credits for agent consumption were sold separately from the suite. A CSP promotion running to December 31, 2026 added five Copilot Credits capacity packs for customers buying at least 300 new E7 licenses and five capacity packs on annual commitment [ls-e7-capacity-promo-2026]."
+    },
+    {
+      "heading": "Dataverse capacity, request limits and Process licensing (2025-2026)",
+      "after": "Copilot Credits and consumption pricing for agents (2024-2026)",
+      "body": "Dataverse storage, licensed as tenant-pooled database, file and log capacity since the 2019 restructuring, was enlarged at the end of 2025. In a December 4, 2025 post Microsoft said customer feedback showed that \"the base entitlement for business apps was not sufficient to get started\" and that AI scenarios were driving growth in metadata, solution artifacts and contextual data; it raised the default per-tenant capacity starting in December and pointed to the December 2025 Dynamics 365 Licensing Guide for the figures [ms-dataverse-capacity-2025]. Licensing School gave the increases in default Dataverse database capacity as \"10 GB for Power Platform, and 20 GB for Dynamics 365\" without saying whether these were increments or new totals, and noted that ERP customers' Dataverse and Finance and Operations entitlements became a single pool [ls-storage-2025].\n\nThe Process license, introduced in 2023 to replace the per-flow plan, gained a sharing mechanism in 2026. Flow groups let one Process license cover up to 25 solution-aware cloud flows that share its 250,000 daily requests. Microsoft's 2026 release wave 1 plan lists general availability on July 30, 2026 [ms-release-plan-flow-groups-2026], while a community write-up gave April 21, 2026 [schneider-flow-groups-2026]. By November 2026 Microsoft described the legacy per-flow plan as replaced by the Process license and advised customers to replace per-flow licenses rather than renew them [ms-apilimits].\n\nThe request-limit regime set out in 2019 stayed in place but was redrawn around agents. As of November 2026 agent flows were metered in Copilot Credits rather than Power Platform requests, cloud flows triggered by Copilot Studio agents shared a single tenant allowance of 250,000 requests per 24 hours however many Copilot Studio packs a tenant held, and running apps built in Copilot Cowork was included with Power Apps Premium but not with per-app, pay-as-you-go or Dynamics 365 licenses [ms-apilimits]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2024-12-01",
+      "date": "December 1, 2024",
+      "event": "Copilot Studio pay-as-you-go becomes available at $0.01 per message, beside the existing capacity pack of 25,000 messages for $200 per month.",
+      "significance": "Gave Copilot Studio a pure consumption option billed through Azure, the model Microsoft later applied across its agent products.",
+      "sourceIds": ["ls-copilot-studio-payg-2024"]
+    },
+    {
+      "sortKey": "2025-01-15",
+      "date": "January 15, 2025",
+      "event": "Microsoft launches Microsoft 365 Copilot Chat, adding metered pay-as-you-go agents to its free chat experience for Microsoft 365 commercial customers.",
+      "significance": "Brought metered agent billing to the free chat experience for Microsoft 365 commercial customers, alongside the $30-per-user-per-month Microsoft 365 Copilot license.",
+      "sourceIds": ["ms-copilot-chat-2025", "techcrunch-copilot-chat-2025"]
+    },
+    {
+      "sortKey": "2025-06-01",
+      "date": "June 2025",
+      "event": "Copilot Studio licensing moves out of the Power Platform Licensing Guide into its own Copilot Studio Licensing Guide, without a formal announcement.",
+      "significance": "Separated agent licensing from the Power Platform licensing documentation; the underlying usage-based model did not change.",
+      "sourceIds": ["visuallabs-copilot-studio-guide-2025"]
+    },
+    {
+      "sortKey": "2025-09-01",
+      "date": "September 1, 2025",
+      "event": "Copilot Studio's billing unit changes from messages to Copilot Credits; pack quantities and the pay-as-you-go rate are unchanged.",
+      "significance": "Created the common currency that AI Builder, Dynamics 365 agents, Copilot Chat and the prepurchase plans were later measured in.",
+      "sourceIds": ["ms-learn-copilot-studio-billing"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2025-10-27",
+      "date": "October 27, 2025",
+      "event": "Microsoft describes the Copilot Credit Pre-Purchase Plan (P3), a one-year prepaid pool of Copilot Credit Commit Units with tiered discounts up to 20% below pay-as-you-go.",
+      "significance": "Offered volume discounts on agent consumption without per-seat commitments.",
+      "sourceIds": ["ms-p3-copilot-credit-2025", "ls-p3-2025"]
+    },
+    {
+      "sortKey": "2025-11-01",
+      "date": "November 1, 2025",
+      "event": "AI Builder capacity add-ons reach end of sale for new customers; AI Builder features fall back to Copilot Credits once AI Builder credits are exhausted.",
+      "significance": "Began retiring AI Builder's separate credit currency in favor of Copilot Credits.",
+      "sourceIds": ["ms-learn-end-aib-credits", "ls-aib-transition-2025"]
+    },
+    {
+      "sortKey": "2025-11-27",
+      "date": "November 27, 2025 (reported)",
+      "event": "Microsoft makes the Agent Pre-Purchase Plan available: an Azure reservation of Agent Commit Units spendable on both Copilot Credits and Microsoft Foundry.",
+      "significance": "Joined low-code agent consumption and pro-code Foundry spending in one prepaid budget.",
+      "sourceIds": ["ls-agent-p3-2025", "ms-agent-p3-2025"]
+    },
+    {
+      "sortKey": "2025-12-04",
+      "date": "December 2025 (announced December 4, 2025)",
+      "event": "Microsoft raises the default per-tenant Dataverse capacity for business apps and pools ERP customers' Dataverse and Operations storage.",
+      "significance": "Microsoft said base entitlements had been too small to get started and that AI scenarios were increasing stored metadata and context.",
+      "sourceIds": ["ms-dataverse-capacity-2025", "ls-storage-2025"]
+    },
+    {
+      "sortKey": "2026-05-01",
+      "date": "May 1, 2026 (announced March 9, 2026)",
+      "event": "Microsoft 365 E7, the Frontier Suite, becomes generally available at $99 per user per month, bundling Microsoft 365 E5, Microsoft 365 Copilot, the Entra Suite and Agent 365 ($15 standalone).",
+      "significance": "Bundled agent governance and Copilot seats into Microsoft's top suite, while agent consumption remained billed in Copilot Credits.",
+      "sourceIds": ["ms-e7-ga-2026", "register-e7-2026"]
+    },
+    {
+      "sortKey": "2026-07-30",
+      "date": "July 30, 2026",
+      "event": "Flow groups reach general availability, according to Microsoft's release plan, letting one Power Automate Process license cover up to 25 cloud flows.",
+      "significance": "Reduced the cost of licensing many low-volume flows. A community source gives April 21, 2026 as the GA date; Microsoft's release plan gives July 30, 2026.",
+      "sourceIds": ["ms-release-plan-flow-groups-2026", "schneider-flow-groups-2026"]
+    },
+    {
+      "sortKey": "2026-11-01",
+      "date": "November 1, 2026",
+      "event": "AI Builder capacity add-ons and seeded AI Builder credits reach end of life; new premium licenses no longer include seeded AI Builder credits.",
+      "significance": "Completed the scheduled move of AI Builder workloads onto Copilot Credits, with existing entitlements honored to contract end.",
+      "sourceIds": ["ms-learn-end-aib-credits"]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "Copilot Studio's pay-as-you-go meter, available from December 1, 2024, charged $0.01 per message; the alternative capacity pack provided 25,000 messages for $200 per month. When messages became Copilot Credits on September 1, 2025, Microsoft kept the pack quantity and the pay-as-you-go rate unchanged.",
+      "confidence": "high",
+      "sourceIds": ["ls-copilot-studio-payg-2024", "ms-learn-copilot-studio-billing"]
+    },
+    {
+      "claim": "The Copilot Credit Pre-Purchase Plan (October 2025) was a one-year upfront commitment with discounts rising by tier to 20%; Microsoft's example was 15,000 Copilot Credit Commit Units covering 1,500,000 credits for $14,100, a 6% saving on pay-as-you-go. The Agent Pre-Purchase Plan's Tier 1 was 20,000 Agent Commit Units for $19,000 (5% saving), spendable on Copilot Credits and Microsoft Foundry.",
+      "confidence": "high",
+      "sourceIds": ["ms-p3-copilot-credit-2025", "ms-agent-p3-2025"]
+    },
+    {
+      "claim": "As of November 2026, Microsoft 365 Copilot license holders were not charged for agent use in Copilot Chat, Teams or SharePoint (classic answers, generative answers, Microsoft Graph tenant grounding) when the agent ran under their own identity.",
+      "confidence": "high",
+      "sourceIds": ["ms-learn-copilot-studio-billing"]
+    },
+    {
+      "claim": "AI Builder capacity add-ons ended sale to new customers on November 1, 2025, and add-ons and seeded AI Builder credits reached end of life on November 1, 2026; Microsoft offered no automatic conversion of AI Builder credits into Copilot Credits.",
+      "confidence": "high",
+      "sourceIds": ["ms-learn-end-aib-credits"]
+    },
+    {
+      "claim": "Microsoft 365 E7 was priced at $99 per user per month and Agent 365 at $15 per user per month standalone, both generally available May 1, 2026. Gartner, quoted by The Register, put the E7 bundle discount against a-la-carte purchase at 13.2%.",
+      "confidence": "high",
+      "sourceIds": ["ms-e7-ga-2026", "register-e7-2026"]
+    },
+    {
+      "claim": "From December 2025 Microsoft raised default per-tenant Dataverse database capacity; Licensing School gave the increases as \"10 GB for Power Platform, and 20 GB for Dynamics 365\" without saying whether these were increments or new totals. Microsoft's own post deferred the figures to the December 2025 Dynamics 365 Licensing Guide.",
+      "confidence": "medium",
+      "sourceIds": ["ms-dataverse-capacity-2025", "ls-storage-2025"]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "ls-copilot-studio-payg-2024",
+      "title": "Copilot Studio Pay-As-You-Go",
+      "url": "https://www.licensingschool.co.uk/licensing-blog/2024/12/16/copilot-studio-pay-as-you-go/",
+      "publisher": "Licensing School",
+      "date": "2024-12-16",
+      "sourceType": "community",
+      "note": "Fetched; states pay-as-you-go available from December 1, 2024 at $0.01 per message and the Capacity Pack of 25,000 messages for $200 per month."
+    },
+    {
+      "id": "ms-copilot-chat-2025",
+      "title": "Copilot for all: Introducing Microsoft 365 Copilot Chat",
+      "url": "https://www.microsoft.com/microsoft-365/blog/2025/01/15/copilot-for-all-introducing-microsoft-365-copilot-chat/",
+      "publisher": "Microsoft 365 Blog",
+      "date": "2025-01-15",
+      "sourceType": "official",
+      "note": "Fetched; post by Jared Spataro dated January 15, 2025 introduces Copilot Chat with pay-as-you-go agents and says agents are priced on a metered basis. The page gives no per-message rate."
+    },
+    {
+      "id": "techcrunch-copilot-chat-2025",
+      "title": "Microsoft's newest Copilot plan for business is pay-as-you-go",
+      "url": "https://techcrunch.com/2025/01/15/microsofts-newest-copilot-plan-for-business-is-pay-as-you-go",
+      "publisher": "TechCrunch",
+      "date": "2025-01-15",
+      "sourceType": "press",
+      "note": "Fetched; Kyle Wiggers contrasts metered agents with the $30/user/month Microsoft 365 Copilot license, which he calls more rigid."
+    },
+    {
+      "id": "visuallabs-copilot-studio-guide-2025",
+      "title": "Copilot Studio is no longer licensed under Power Platform",
+      "url": "https://www.visuallabs.com/lab/articles/copilot-studio-is-no-longer-under-power-platform",
+      "publisher": "VisualLabs",
+      "date": "2025-07-02",
+      "sourceType": "community",
+      "note": "Fetched; Balázs Horváth reports Copilot Studio moved to its own licensing guide in June 2025 with no formal announcement, quoting the June 2025 change-log footnote; licensing model unchanged."
+    },
+    {
+      "id": "ms-learn-copilot-studio-billing",
+      "title": "Standard harness licensing - Microsoft Copilot Studio",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/billing-licensing",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-04",
+      "sourceType": "official",
+      "note": "Fetched (ms.date 2026-11-04); states the September 1, 2025 change from messages to Copilot Credits with no change to pack quantity or pay-as-you-go rate, describes the prepurchase plan, and the non-billed agent usage for Microsoft 365 Copilot license holders."
+    },
+    {
+      "id": "ms-p3-copilot-credit-2025",
+      "title": "Unlock Savings with Copilot Credit Pre-Purchase Plan",
+      "url": "https://techcommunity.microsoft.com/blog/finopsblog/unlock-savings-with-copilot-credit-pre-purchase-plan/4464511",
+      "publisher": "Microsoft Community Hub (FinOps Blog)",
+      "date": "2025-10-27",
+      "sourceType": "official",
+      "note": "Fetched; Microsoft post dated October 27, 2025 describes P3 (one year, CCCUs, covers Copilot Studio, Dynamics 365 first-party agents, Copilot Chat), discounts up to 20%, Tier 2 example of 15,000 CCCUs = 1.5M credits for $14,100 (6%)."
+    },
+    {
+      "id": "ls-p3-2025",
+      "title": "Copilot Pre-Purchase Plan",
+      "url": "https://www.licensingschool.co.uk/licensing-blog/2025/10/30/copilot-pre-purchase-plan/",
+      "publisher": "Licensing School",
+      "date": "2025-10-30",
+      "sourceType": "community",
+      "note": "Fetched; corroborates a one-year prepaid plan from 300,000 credits upward with nine discount tiers of 5% to 20% versus pay-as-you-go."
+    },
+    {
+      "id": "ms-agent-p3-2025",
+      "title": "Microsoft Agent Pre-Purchase Plan: One Unified Path to Scale AI Agents",
+      "url": "https://techcommunity.microsoft.com/t5/finops-blog/microsoft-agent-pre-purchase-plan-one-unified-path-to-scale-ai/ba-p/4476052",
+      "publisher": "Microsoft Community Hub (FinOps Blog)",
+      "date": "2025-12-08",
+      "sourceType": "official",
+      "note": "Fetched; Microsoft post dated December 8, 2025 describes a one-year pool of Agent Commit Units covering Microsoft Foundry and Copilot Credits; Tier 1 is 20,000 ACUs for $19,000 (5% saving)."
+    },
+    {
+      "id": "ls-agent-p3-2025",
+      "title": "Availability of the Agent Pre-Purchase Plan",
+      "url": "https://www.licensingschool.co.uk/licensing-blog/2025/11/27/availability-of-the-agent-pre-purchase-plan/",
+      "publisher": "Licensing School",
+      "date": "2025-11-27",
+      "sourceType": "community",
+      "note": "Fetched; post by Louise Ulrick dated November 27, 2025 reports Microsoft announced availability of an Azure Reservation of Agent Commit Units in three tiers for Copilot Credits and Foundry costs."
+    },
+    {
+      "id": "ms-learn-end-aib-credits",
+      "title": "End of AI Builder credits",
+      "url": "https://learn.microsoft.com/en-us/ai-builder/endofaibcredits",
+      "publisher": "Microsoft Learn",
+      "date": "2026-10-02",
+      "sourceType": "official",
+      "note": "Fetched (ms.date 2026-10-02); calendar table gives 11/01/2025 end of sales for add-ons and 11/01/2026 end of life for add-ons and seeded credits; FAQ states no automatic conversion and Copilot Credits fallback."
+    },
+    {
+      "id": "ls-aib-transition-2025",
+      "title": "AI Builder credits transition to Copilot Credits",
+      "url": "https://www.licensingschool.co.uk/licensing-blog/2025/11/05/ai-builder-credits-transition-to-copilot-credits/",
+      "publisher": "Licensing School",
+      "date": "2025-11-05",
+      "sourceType": "community",
+      "note": "Fetched; post by Louise Ulrick dated November 5, 2025 states AI Builder features consume Copilot Credits from 1 November 2025, existing credits remain usable until 1 November 2026, and AI Builder credits are consumed first."
+    },
+    {
+      "id": "ms-dataverse-capacity-2025",
+      "title": "Flexible Dataverse capacity for apps and agents",
+      "url": "https://www.microsoft.com/power-platform/blog/2025/12/04/dataverse-capacity/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-12-04",
+      "sourceType": "official",
+      "note": "Fetched; post by Ritesh Pandey dated December 4, 2025 says changes start in December, quotes customer feedback that base entitlement was insufficient, and refers to the December Dynamics 365 Licensing Guide for figures."
+    },
+    {
+      "id": "ls-storage-2025",
+      "title": "Changes to Business Apps storage capacity",
+      "url": "https://www.licensingschool.co.uk/licensing-blog/2025/12/17/changes-to-business-apps-storage-capacity/",
+      "publisher": "Licensing School",
+      "date": "2025-12-17",
+      "sourceType": "community",
+      "note": "Fetched twice; describes 'increases in the default Dataverse Database capacities ... 10 GB for Power Platform, and 20 GB for Dynamics 365' from December 2025 (ambiguous whether increments or totals) and describes pooled Dataverse and Operations entitlements. Prior defaults not stated."
+    },
+    {
+      "id": "register-e7-2026",
+      "title": "Microsoft 365 confirms new premium tier, stuffed with AI and few discounts",
+      "url": "https://www.theregister.com/2026/03/09/microsoft_adds_a_premium_tier/",
+      "publisher": "The Register",
+      "date": "2026-03-09",
+      "sourceType": "press",
+      "note": "Fetched; Richard Speed, March 9, 2026: E7 at $99/user/month available May 1, Agent 365 $15; Gartner's 13.2% discount calculation and 'work in progress' verdict on Agent 365."
+    },
+    {
+      "id": "ms-e7-ga-2026",
+      "title": "Microsoft 365 E7 and Agent 365 are now generally available",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295",
+      "publisher": "Microsoft 365 Blog (Microsoft Community Hub)",
+      "date": "2026-05-01",
+      "sourceType": "official",
+      "note": "Fetched; dated May 1, 2026; lists E7 contents (Microsoft 365 Copilot, E5, Entra Suite, Agent 365), $99/user/month, Agent 365 $15 standalone. Does not mention Copilot Credits."
+    },
+    {
+      "id": "ls-copilot-studio-guide-aug-2026",
+      "title": "Copilot Studio Licensing Guide",
+      "url": "https://www.licensingschool.co.uk/licensing-blog/2026/08/28/copilot-studio-licensing-guide-6/",
+      "publisher": "Licensing School",
+      "date": "2026-08-28",
+      "sourceType": "community",
+      "note": "Fetched; post dated August 28, 2026 reports three harness options and that 'Microsoft 365 Copilot' is renamed 'Microsoft Copilot' throughout the guide."
+    },
+    {
+      "id": "ls-e7-capacity-promo-2026",
+      "title": "Copilot Credits Capacity Packs promotion",
+      "url": "https://www.licensingschool.co.uk/licensing-blog/2026/11/02/microsoft-copilot-credits-capacity-packs-csp-promotion/",
+      "publisher": "Licensing School",
+      "date": "2026-11-02",
+      "sourceType": "community",
+      "note": "Fetched; post dated November 2, 2026: partners selling at least 300 new E7 licenses and 5 Capacity Packs on annual commitment receive 5 more packs, through December 31, 2026."
+    },
+    {
+      "id": "ms-release-plan-flow-groups-2026",
+      "title": "Share Process license capacity across workflows",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-automate/share-process-license-capacity-across-workflows",
+      "publisher": "Microsoft Learn (Power Platform release plan)",
+      "date": "2026-08-07",
+      "sourceType": "official",
+      "note": "Fetched (archived release-plan page, ms.date 2026-08-07); table shows general availability Jul 30, 2026 and flow groups sharing a Process license across up to 25 cloud flows."
+    },
+    {
+      "id": "schneider-flow-groups-2026",
+      "title": "Microsoft Power Automate: Share Process license capacity across workflows",
+      "url": "https://www.schneider.im/microsoft-power-automate-share-process-license-capacity-across-workflows/",
+      "publisher": "Schneider IT Management",
+      "date": "2026-04-22",
+      "sourceType": "community",
+      "note": "Fetched (updated April 22, 2026); describes flow groups (up to 25 flows, shared 250,000 daily actions) and states GA on April 21, 2026, which conflicts with Microsoft's release plan."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "keyFacts[4]",
+      "original": "(the per-user figure is now 40,000/24h)",
+      "corrected": "(as of November 2026 the documented per-user figure was 40,000/24h, and Microsoft stated that for cloud flows running under user licenses these per-user limits would replace the transition-period limits in a phased rollout starting April 2027)",
+      "reason": "Removed undated 'now' per the style rules and added the enforcement timeline from Microsoft Learn's request-limits page (ms.date 2026-11-10)."
+    },
+    {
+      "field": "section: The 2019 restructuring: per-app, per-user, request limits, and portal capacity",
+      "original": "and enforcement has repeatedly been deferred.",
+      "corrected": "and enforcement has repeatedly been deferred. As of November 2026 Microsoft's documentation stated that, for Power Automate cloud flows running under user licenses, the official per-user request limits would replace the transition-period limits in a phased rollout starting April 2027 [ms-apilimits].",
+      "reason": "The open-ended statement was stale; Microsoft Learn (fetched November 2026) gives a phased end to the transition period starting April 2027."
+    }
+  ]
+}

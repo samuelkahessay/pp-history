@@ -1,0 +1,129 @@
+{
+  "stream": 14,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "even as Microsoft's frequent rebrands complicate the historical record.",
+      "replace": "even as Microsoft's frequent rebrands complicate the historical record.\n\nThe community record after 2023 is dominated by the agent era. In July 2024 Microsoft moved its Power Platform forums from the Lithium-based powerusers.microsoft.com to a new community site at community.powerplatform.com, starting with Copilot Studio [wayback-powerusers-2024][wayback-community-cs-2024][wayback-community-pp-2024]. The Power Platform Community Conference grew from more than 6,000 attendees in 2024 to more than 9,000 in 2026 [ms-pp-ppcc-2024-cs][ms-pp-ppcc-2026-recap-cs]. Its 2025 keynote line that low code 'as we know it' was dead prompted MVP discussion [mvpblog-ppcc-2025-cs][vladtalkstech-lowcode-2025]. Community tooling shifted as well. Microsoft stopped maintaining its open-source CoE Starter Kit and archived its repository in July 2026 [learn-coe-transition][github-coe-starter-kit], while community developers launched Power Platform ToolBox, a cross-platform open-source alternative to XrmToolBox [github-pptb][learn-community-tools]. Partners and licensing specialists also publicly challenged the unannounced removal of the Power Apps per app plan from Microsoft's January 2026 licensing guide [mstc-per-app-2026][samexpert-per-app-2026]."
+    },
+    {
+      "target": "section:Power Fx and the open-source turn (GitHub as primary evidence)",
+      "find": "The repository has remained actively maintained since, and",
+      "replace": "As of November 2026 the repository was still public under the MIT license, with commits as late as November 3, 2026, and"
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "The community in the agent era (2024–2026)",
+      "after": "Power Fx and the open-source turn (GitHub as primary evidence)",
+      "body": "The platform's main community venue changed hosts in mid-2024. A Wayback Machine capture from July 3, 2024 shows powerusers.microsoft.com still serving the 'Power Platform Community' on Lithium forum software [wayback-powerusers-2024]. A capture of the new address, community.powerplatform.com, from July 11, 2024 shows only the 'Microsoft Copilot Studio Community'. By July 23, 2024 the same address served the 'Microsoft Power Platform Community', with forums for Copilot Studio, Power Apps, Power Automate and Power Pages. Its page markup carries Power Pages portal templates, which indicates that Microsoft built the new site on its own low-code product [wayback-community-cs-2024][wayback-community-pp-2024].\n\nThe Power Platform Community Conference (PPCC) became the community's main in-person gathering. Microsoft reported more than 6,000 attendees at the third edition in September 2024 [ms-pp-ppcc-2024-cs]. At the fourth, on October 28–30, 2025, more than 35 MVPs took the stage, according to the Microsoft MVP blog, and Charles Lamanna's keynote line, as an MVP quoted it, that 'low-code (as we know it) is dead' prompted community debate [mvpblog-ppcc-2025-cs][ms-pp-ppcc-2025-preview-cs]. MVPs quoted by Microsoft read it as a change in method rather than an end. MVP Dian Taylor wrote that 'this is not about replacing makers; it's about amplifying them' [mvpblog-ppcc-2025-cs]. A December 2025 discussion on MVP Vlad Catrinescu's blog noted 'a lot of chatter in the community' and concluded that low code was 'not necessarily dead, but things are changing for sure' [vladtalkstech-lowcode-2025]. The fifth conference, in October 2026, drew more than 9,000 people, and Microsoft announced it would be renamed Maker Con from 2027 [ms-pp-ppcc-2026-recap-cs][ms-365-ppcc-2026-cs].\n\nCommunity and Microsoft-run open-source tooling also changed hands. Microsoft's Center of Excellence (CoE) Starter Kit, distributed as open source through GitHub, was no longer actively maintained by 2026; Microsoft Learn said its core capabilities had become part of the Power Platform admin center and that 'issues are no longer reviewed or addressed', and the microsoft/coe-starter-kit repository was archived as read-only on July 2, 2026 [learn-coe-transition][github-coe-starter-kit]. Community developers meanwhile built Power Platform ToolBox, whose desktop-app repository was created in October 2025 under the GPL-3.0 license and ships for Windows, macOS and Linux. Microsoft Learn's community tools page listed it beside XrmToolBox and noted that, unlike XrmToolBox, it 'supports platforms other than Windows' [github-pptb][learn-community-tools].\n\nLicensing remained a recurring source of friction between Microsoft and its community. In January 2026 licensing specialist Rich Gibbons noticed that the Power Apps per app plan had been removed from the January 2026 licensing guide without an announcement. Partner Matt Burr raised the effect on nonprofits in a Microsoft Tech Community thread on January 6, 2026, and Microsoft replied that a blog post would follow [mstc-per-app-2026][samexpert-per-app-2026]. Microsoft published an explanation on January 14, which SAMexpert read as showing that the removal was not a blanket end of sale. On January 26 Microsoft extended the nonprofit grant for new customers for at least three months, and a March 6 update said the plan would return to CSP price lists [samexpert-per-app-2026][mstc-per-app-2026]. SAMexpert's account also quoted MVP Jukka Niiranen on earlier statements by Microsoft staff that the plan would end in 2024, which did not happen: 'just because customers and partners hear Microsoft employees say something, that doesn't mean it's true' [samexpert-per-app-2026]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2024-07-23",
+      "date": "July 2024",
+      "event": "The Power Platform community forums move from the Lithium-based powerusers.microsoft.com to community.powerplatform.com, a site whose markup shows Power Pages templates; Copilot Studio's community moves first, and by July 23, 2024 the new site hosts Copilot Studio, Power Apps, Power Automate and Power Pages forums.",
+      "significance": "Moved the community's main question-and-answer venue off third-party forum software and onto Microsoft's own platform.",
+      "sourceIds": ["wayback-powerusers-2024", "wayback-community-cs-2024", "wayback-community-pp-2024"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2024-09-18",
+      "date": "September 2024",
+      "event": "The third Power Platform Community Conference at the MGM Grand, Las Vegas, draws more than 6,000 attendees, with more than 100 breakout sessions and 20 full-day workshops.",
+      "significance": "Microsoft described it as the third annual edition of the conference.",
+      "sourceIds": ["ms-pp-ppcc-2024-cs"]
+    },
+    {
+      "sortKey": "2025-10-14",
+      "date": "October 14, 2025",
+      "event": "Community developers create the Power Platform ToolBox desktop-app repository on GitHub, an open-source (GPL-3.0) tool host for Windows, macOS and Linux.",
+      "significance": "A cross-platform alternative to the Windows-only XrmToolBox; Microsoft Learn later listed it among community tools for Dataverse.",
+      "sourceIds": ["github-pptb", "learn-community-tools"]
+    },
+    {
+      "sortKey": "2025-10-28",
+      "date": "October 28–30, 2025",
+      "event": "At the fourth Power Platform Community Conference, more than 35 MVPs present and Charles Lamanna's keynote, as MVPs reported it, declares that 'low-code (as we know it) is dead', prompting MVP commentary.",
+      "significance": "Started a community debate over whether AI generation would replace or amplify makers.",
+      "sourceIds": ["mvpblog-ppcc-2025-cs", "ms-pp-ppcc-2025-preview-cs", "vladtalkstech-lowcode-2025"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-01-06",
+      "date": "January 6, 2026",
+      "event": "Community members spot that the Power Apps per app plan has been removed from Microsoft's January 2026 licensing guide without an announcement; a partner raises the effect on nonprofits on Microsoft Tech Community.",
+      "significance": "Microsoft issued clarifications on January 14, January 26 and March 6, 2026, narrowing the change after partner pushback.",
+      "sourceIds": ["mstc-per-app-2026", "samexpert-per-app-2026"]
+    },
+    {
+      "sortKey": "2026-07-02",
+      "date": "July 2, 2026",
+      "event": "Microsoft archives the GitHub repository of the CoE Starter Kit, its open-source governance toolkit, after stating that the kit is no longer actively maintained and that its capabilities live in the Power Platform admin center.",
+      "significance": "Moved Microsoft's reference governance tooling from an open-source kit into the admin center product.",
+      "sourceIds": ["github-coe-starter-kit", "learn-coe-transition"]
+    },
+    {
+      "sortKey": "2026-10-27",
+      "date": "October 27–29, 2026",
+      "event": "The fifth Power Platform Community Conference draws more than 9,000 people; Microsoft announces the conference will be renamed Maker Con, with the 2027 edition in Chicago.",
+      "significance": "The rename removed 'Power Platform' from the name of the community's flagship event.",
+      "sourceIds": ["ms-pp-ppcc-2026-recap-cs", "ms-365-ppcc-2026-cs"],
+      "highlight": true
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "Wayback Machine captures show community.powerplatform.com serving only the Microsoft Copilot Studio Community on July 11, 2024, and the full Microsoft Power Platform Community (Copilot Studio, Power Apps, Power Automate, Power Pages forums) by July 23, 2024; powerusers.microsoft.com was still on Lithium software on July 3, 2024.",
+      "confidence": "high",
+      "sourceIds": ["wayback-powerusers-2024", "wayback-community-cs-2024", "wayback-community-pp-2024"]
+    },
+    {
+      "claim": "Power Platform Community Conference attendance rose from more than 6,000 (2024) to more than 9,000 (2026); more than 35 MVPs spoke at the 2025 edition.",
+      "confidence": "high",
+      "sourceIds": ["ms-pp-ppcc-2024-cs", "ms-pp-ppcc-2026-recap-cs", "mvpblog-ppcc-2025-cs"]
+    },
+    {
+      "claim": "The microsoft/coe-starter-kit repository was archived as read-only on July 2, 2026, with 948 GitHub stars; Microsoft Learn states the kit's issues are no longer reviewed or addressed.",
+      "confidence": "high",
+      "sourceIds": ["github-coe-starter-kit", "learn-coe-transition"]
+    },
+    {
+      "claim": "The Power Platform ToolBox desktop app (GitHub, created October 14, 2025, GPL-3.0) runs on Windows, macOS and Linux; Microsoft Learn lists it among community tools for Dataverse alongside XrmToolBox.",
+      "confidence": "high",
+      "sourceIds": ["github-pptb", "learn-community-tools"]
+    },
+    {
+      "claim": "As of November 2026 the microsoft/Power-Fx repository remained public under the MIT license, with its most recent commit on November 3, 2026.",
+      "confidence": "high",
+      "sourceIds": ["github-powerfx"]
+    }
+  ],
+  "addCitations": [
+    { "id": "wayback-powerusers-2024", "title": "Home - Power Platform Community", "url": "http://web.archive.org/web/20240703034626/https://powerusers.microsoft.com/", "publisher": "Internet Archive Wayback Machine", "date": "2024-07-03", "sourceType": "primary-archive", "note": "Loaded with curl; capture of July 3, 2024; page title 'Home - Power Platform Community'; markup contains Lithium references and /t5/ board paths." },
+    { "id": "wayback-community-cs-2024", "title": "Forums | Microsoft Copilot Studio Community", "url": "http://web.archive.org/web/20240711015237/https://community.powerplatform.com/", "publisher": "Internet Archive Wayback Machine", "date": "2024-07-11", "sourceType": "primary-archive", "note": "Loaded with curl; capture of July 11, 2024 of community.powerplatform.com titled 'Forums | Microsoft Copilot Studio Community'." },
+    { "id": "wayback-community-pp-2024", "title": "Forums | Microsoft Power Platform Community", "url": "http://web.archive.org/web/20240723043910/https://community.powerplatform.com/", "publisher": "Internet Archive Wayback Machine", "date": "2024-07-23", "sourceType": "primary-archive", "note": "Loaded with curl; capture of July 23, 2024 titled 'Forums | Microsoft Power Platform Community' with Copilot Studio, Power Apps, Power Automate and Power Pages forums; markup includes Power Pages portal markers (portalbasictheme, _layout/tokenhtml). Built-on-Power-Pages is inferred from this markup." },
+    { "id": "ms-pp-ppcc-2024-cs", "title": "AI-powered business innovation with the Power Platform Community", "url": "https://www.microsoft.com/en-us/power-platform/blog/2024/09/18/ai-powered-business-innovation-with-the-power-platform-community/", "publisher": "Microsoft Power Platform Blog", "date": "2024-09-18", "sourceType": "official", "note": "Fetched; third annual PPCC at the MGM Grand; 'over 6,000' attendees, 'more than 100' breakout sessions, 20 full-day workshops." },
+    { "id": "ms-pp-ppcc-2025-preview-cs", "title": "Copilot, agents, and apps at the Power Platform Community Conference 2025", "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/07/31/copilot-agents-and-apps-at-the-power-platform-community-conference-2025/", "publisher": "Microsoft Power Platform Blog", "date": "2025-07-31", "sourceType": "official", "note": "Fetched; main conference October 28-30, 2025, Las Vegas, fourth year." },
+    { "id": "mvpblog-ppcc-2025-cs", "title": "Power Platform Community Conference: MVPs, Community, Insights & Inspiration", "url": "https://techcommunity.microsoft.com/blog/mvp-blog/power-platform-community-conference-mvps-community-insights--inspiration/4469828", "publisher": "Microsoft Tech Community (MVP Blog)", "date": "2025-11-13", "sourceType": "community", "note": "Fetched; Nov 13, 2025; 'More than 35 MVPs' took the stage; Lamanna 'low-code (as we know it) is dead'; Dian Taylor quote on amplifying makers." },
+    { "id": "vladtalkstech-lowcode-2025", "title": "Low Code Is Dead? How AI Is Rebuilding the Power Platform", "url": "https://vladtalkstech.com/power-platform/low-code-is-dead-how-ai-is-rebuilding-the-power-platform/", "publisher": "Vlad Talks Tech (Vlad Catrinescu, MVP)", "date": "2025-12-02", "sourceType": "community", "note": "Fetched; published December 2, 2025; MVP discussion with Victor Dantas; quotes 'a lot of chatter in the community' and 'not necessarily dead, but things are changing for sure'." },
+    { "id": "ms-pp-ppcc-2026-recap-cs", "title": "Built by makers: Five years of Power Platform Community Conference", "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/29/built-by-makers-five-years-of-power-platform-community-conference/", "publisher": "Microsoft Power Platform Blog", "date": "2026-10-29", "sourceType": "official", "note": "Fetched; 'More than 9,000 people filled the MGM Grand'; next edition 'the newly renamed Maker Con', Chicago, November 2-4, 2027." },
+    { "id": "ms-365-ppcc-2026-cs", "title": "PPCC 2026: Bringing AI and your business processes together", "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/09/03/ppcc-2026-bringing-ai-and-your-business-processes-together/", "publisher": "Microsoft Copilot Blog", "date": "2026-09-03", "sourceType": "official", "note": "Fetched; dates October 27-29, 2026 at the MGM Grand; fifth annual PPCC." },
+    { "id": "learn-coe-transition", "title": "Microsoft Power Platform Center of Excellence (CoE) Starter Kit transition to Power Platform admin center", "url": "https://learn.microsoft.com/en-us/power-platform/guidance/coe/starter-kit", "publisher": "Microsoft Learn", "date": "2026-05-07", "sourceType": "official", "note": "Fetched; ms.date 2026-05-07; note reads 'The Power Platform CoE Starter Kit is no longer actively maintained' and 'Issues are no longer reviewed or addressed'." },
+    { "id": "github-coe-starter-kit", "title": "microsoft/coe-starter-kit", "url": "https://github.com/microsoft/coe-starter-kit", "publisher": "GitHub", "date": "2026-07-02", "sourceType": "primary-archive", "note": "Fetched; banner 'This repository was archived by the owner on Jul 2, 2026. It is now read-only'; 948 stars; GitHub API also reports archived: true." },
+    { "id": "github-pptb", "title": "PowerPlatformToolBox/desktop-app", "url": "https://github.com/PowerPlatformToolBox/desktop-app", "publisher": "GitHub", "date": "2025-10-14", "sourceType": "primary-archive", "note": "Fetched; description 'A universal desktop app that contains multiple tools to ease the customization and configuration of Power Platform'; GPL-3.0; Windows, macOS and Linux installers; created_at 2025-10-14 per GitHub API." },
+    { "id": "learn-community-tools", "title": "Community Tools for Microsoft Dataverse - Power Apps", "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/community-tools", "publisher": "Microsoft Learn", "date": "2026-03-26", "sourceType": "official", "note": "Fetched; ms.date 2026-03-26; lists Power Platform ToolBox and states it 'supports platforms other than Windows', unlike XrmToolBox." },
+    { "id": "mstc-per-app-2026", "title": "Power Apps per app End of Sale", "url": "https://techcommunity.microsoft.com/discussions/nonprofitpartners/power-apps-per-app-end-of-sale/4483426", "publisher": "Microsoft Tech Community", "date": "2026-01-06", "sourceType": "community", "note": "Fetched; thread opened Jan 06, 2026 by MattBurr; Microsoft (Leslie_Robbins) replies Jan 9 and Jan 26, 2026 confirming a 3-month nonprofit extension for new customers." },
+    { "id": "samexpert-per-app-2026", "title": "Power Apps Per App Plan: What Actually Happened", "url": "https://samexpert.com/power-apps-per-app-plan-retired/", "publisher": "SAMexpert", "date": "2026-03-16", "sourceType": "analyst", "note": "Fetched; updated 16 March 2026; Rich Gibbons spotted the removal on 6 January 2026; Microsoft clarifications 14 January, 26 January and 6 March 2026; quotes Jukka Niiranen." }
+  ],
+  "corrections": [
+    {
+      "field": "section:Power Fx and the open-source turn (GitHub as primary evidence)",
+      "original": "The repository has remained actively maintained since, and",
+      "corrected": "As of November 2026 the repository was still public under the MIT license, with commits as late as November 3, 2026, and",
+      "reason": "Undated 'remained actively maintained' claim pinned to a date. Verified via the GitHub API on 2026-11-28: microsoft/Power-Fx not archived, license MIT, pushed_at 2026-11-03."
+    }
+  ]
+}

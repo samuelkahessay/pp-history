@@ -1,0 +1,244 @@
+{
+  "stream": 11,
+  "researchedThrough": "2026-11-28",
+  "title": "How the technology press covered Microsoft Power Platform's evolution (2013–2026)",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "a framing the press and Microsoft used to position Power Platform as a low-code market leader.",
+      "replace": "a framing the press and Microsoft used to position Power Platform as a low-code market leader.\n\nFrom 2021 security research became a recurring subject of the coverage, and from 2024 AI agents joined it. Security researchers and the trade press repeatedly reported that low-code defaults could expose data: UpGuard's 2021 report on 38 million records exposed through Power Apps portals [upguard-power-apps-2021], Zenity's Black Hat talks on publicly reachable Copilot Studio bots in 2024 and hijackable agents in 2025 [register-zenity-copilot-2024][cybersecuritydive-agentflayer-2025], a critical Copilot Studio server-side request forgery flaw patched in August 2024 [thn-copilot-studio-ssrf-2024], AppOmni's November 2024 finding that misconfigured Power Pages sites leaked more than a million NHS employee records [register-power-pages-2024], and Datadog's October 2025 CoPhish technique for OAuth phishing through Copilot Studio agents [bleepingcomputer-cophish-2025]. Microsoft's pivot to agents drew a mix of attention and skepticism, from Marc Benioff's \"Clippy 2.0\" remark in October 2024 [bi-benioff-clippy-2024] to TechCrunch's reading of metered Copilot Chat agents as a way to win over holdouts [techcrunch-copilot-chat-2025] and The Register's 2026 coverage of the $99-per-user-per-month Microsoft 365 E7 bundle, in which Gartner called Agent 365 \"a work in progress\" [register-e7-2026]."
+    },
+    {
+      "target": "section:Portals to Power Pages, and the analyst beat",
+      "find": "left ZDNet in 2022 and became Editor-in-Chief at Directions on Microsoft,",
+      "replace": "left ZDNet in 2022 and became Editor-in-Chief at Directions on Microsoft (by November 2026 the firm listed her as a Contributing Analyst [mjf-directions-bio]),"
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Security research and the low-code attack surface (2021–2025)",
+      "after": "Portals to Power Pages, and the analyst beat",
+      "body": "Security coverage of the platform repeatedly turned on default settings rather than conventional software bugs. In August 2021 UpGuard reported that Power Apps portals had exposed about 38 million records belonging to 47 entities, including the State of Indiana, the Maryland Department of Health, New York City's MTA, American Airlines and Ford, because OData list feeds ignored table permissions unless makers enabled them. Microsoft first closed UpGuard's report as \"by design\", then changed new portals to enable table permissions by default and released a Portal Checker tool [upguard-power-apps-2021].\n\nThe pattern returned with Copilot Studio. At Black Hat USA in August 2024 Zenity CTO Michael Bargury told The Register that \"all of the defaults are insecure\" in Copilot Studio, that bots had been published to the web without authentication by default, and that his team had found tens of thousands of them online; Microsoft changed the default for new installations and said some techniques required prior compromise [register-zenity-copilot-2024]. Later that month The Hacker News reported CVE-2024-38206, a critical (CVSS 8.5) server-side request forgery flaw found by Tenable's Evan Grant that gave access to Copilot Studio's internal infrastructure, including the Instance Metadata Service and Cosmos DB; Microsoft's August 6, 2024 advisory said it was fixed with no customer action needed [thn-copilot-studio-ssrf-2024].\n\nIn November 2024 The Register's Jessica Lyons reported research by AppOmni's Aaron Costello showing that misconfigured Power Pages sites exposed personal data to anonymous users through overly permissive table permissions and Web API column exposure, including records on more than 1.1 million NHS employees held by a shared business service provider; Costello said several million records were exposed in authorized testing alone [register-power-pages-2024]. Coverage of agents followed in 2025. Cybersecurity Dive reported Zenity's Black Hat demonstration that a Copilot Studio customer-support agent could be manipulated into leaking entire CRM databases, with more than 3,000 agents in the wild at risk; Microsoft said the behavior was \"no longer effective against our systems\" [cybersecuritydive-agentflayer-2025]. In October 2025 BleepingComputer described Datadog Security Labs' CoPhish technique, which used Copilot Studio agents hosted on a Microsoft domain to deliver fraudulent OAuth consent requests and capture tokens; Microsoft said it would address it \"through future product updates\" [bleepingcomputer-cophish-2025]."
+    },
+    {
+      "heading": "Agents, metering and bundles in the press (2024–2026)",
+      "after": "Security research and the low-code attack surface (2021–2025)",
+      "body": "Some coverage of Microsoft's move from copilots to agents centered on its rivalry with Salesforce. When Microsoft announced on October 21, 2024 that autonomous agents built in Copilot Studio would enter public preview the following month [msblog-autonomous-agents-2024], Business Insider reported Salesforce CEO Marc Benioff's response that rebranding Copilot as agents was \"panic mode\" and that Copilot was \"Clippy 2.0\" [bi-benioff-clippy-2024].\n\nPricing also drew scrutiny. TechCrunch's Kyle Wiggers wrote on January 15, 2025 that Microsoft 365 Copilot Chat's metered agents seemed aimed at winning over holdouts to the $30-per-user Microsoft 365 Copilot license while extracting revenue from customers with simpler needs, and cited a Gartner survey in which 3.3% of IT leaders said Copilot had delivered significant value [techcrunch-copilot-chat-2025]. When Microsoft announced the $99-per-user Microsoft 365 E7 suite in March 2026, The Register's Richard Speed headlined it as \"stuffed with AI and few discounts\", quoting Gartner's calculation of a 13.2% bundle discount and its view of Agent 365 as \"a work in progress with limited net new functionality to justify its $15 pupm price point\" [register-e7-2026].\n\nIn November 2026 CX Today reported Gartner's inaugural Magic Quadrant for AI Agent Management Platforms, placing Microsoft among the Leaders for Agent 365 and reporting that the product \"garnered plaudits for its deep links to Entra, Defender, Purview, Intune, Copilot Studio, and Azure\" [cxtoday-agent-mq-2026]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2021-08-22",
+      "date": "August 22, 2021",
+      "event": "UpGuard reports that default settings in Power Apps portals exposed about 38 million records across 47 entities, including state agencies, American Airlines and Ford.",
+      "significance": "After the report Microsoft changed new portals to enable table permissions by default and released a Portal Checker tool.",
+      "sourceIds": ["upguard-power-apps-2021"]
+    },
+    {
+      "sortKey": "2024-08-08",
+      "date": "August 8, 2024",
+      "event": "The Register reports Zenity CTO Michael Bargury's Black Hat claim that Copilot Studio's defaults are insecure and that tens of thousands of bots were publicly reachable.",
+      "significance": "After Zenity's disclosure Microsoft changed the public-access default for new installations; Bargury said existing bots kept the old setting.",
+      "sourceIds": ["register-zenity-copilot-2024"]
+    },
+    {
+      "sortKey": "2024-08-21",
+      "date": "August 21, 2024",
+      "event": "The Hacker News reports CVE-2024-38206, a critical SSRF flaw in Copilot Studio found by Tenable that reached internal infrastructure; Microsoft's August 6 advisory says it is fixed.",
+      "significance": "A platform-side vulnerability rather than a customer misconfiguration.",
+      "sourceIds": ["thn-copilot-studio-ssrf-2024"]
+    },
+    {
+      "sortKey": "2024-10-21",
+      "date": "October 21, 2024",
+      "event": "Microsoft announces autonomous agents in Copilot Studio; Business Insider reports Marc Benioff calling the move \"panic mode\" and Copilot \"Clippy 2.0\".",
+      "significance": "Framed the agent pivot in the press as a Microsoft–Salesforce rivalry.",
+      "sourceIds": ["msblog-autonomous-agents-2024", "bi-benioff-clippy-2024"]
+    },
+    {
+      "sortKey": "2024-11-15",
+      "date": "November 15, 2024",
+      "event": "The Register reports AppOmni research showing misconfigured Power Pages sites exposed data including records on more than 1.1 million NHS employees.",
+      "significance": "Showed the 2021 portal-exposure pattern persisting in Power Pages through permissive table permissions and anonymous access.",
+      "sourceIds": ["register-power-pages-2024"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2025-01-15",
+      "date": "January 15, 2025",
+      "event": "TechCrunch covers Microsoft 365 Copilot Chat's metered pay-as-you-go agents as a bid to convert holdouts, citing Gartner survey skepticism about Copilot's value.",
+      "significance": "TechCrunch read metered agents as a route to selling Microsoft 365 Copilot to holdouts.",
+      "sourceIds": ["techcrunch-copilot-chat-2025"]
+    },
+    {
+      "sortKey": "2025-08-11",
+      "date": "August 11, 2025",
+      "event": "Cybersecurity Dive reports Zenity's Black Hat demonstration that a Copilot Studio customer-support agent could leak entire CRM databases, with more than 3,000 agents at risk.",
+      "significance": "Moved security coverage from exposed bots to prompt-injection attacks on agents.",
+      "sourceIds": ["cybersecuritydive-agentflayer-2025"]
+    },
+    {
+      "sortKey": "2025-10-25",
+      "date": "October 25, 2025",
+      "event": "BleepingComputer reports Datadog Security Labs' CoPhish technique, which abuses Copilot Studio agents on a Microsoft domain to phish OAuth tokens.",
+      "significance": "Showed agents being used as attack infrastructure; Microsoft said it would respond in future product updates.",
+      "sourceIds": ["bleepingcomputer-cophish-2025"]
+    },
+    {
+      "sortKey": "2026-03-09",
+      "date": "March 9, 2026",
+      "event": "The Register covers Microsoft 365 E7 ($99/user/month) and Agent 365 ($15), quoting Gartner that the bundle discount is 13.2% and Agent 365 is \"a work in progress\".",
+      "significance": "Extended the press's licensing coverage from Power Platform plans to Microsoft's AI bundles.",
+      "sourceIds": ["register-e7-2026"]
+    },
+    {
+      "sortKey": "2026-11-02",
+      "date": "November 2, 2026",
+      "event": "CX Today reports Gartner's inaugural Magic Quadrant for AI Agent Management Platforms, with Microsoft a Leader for Agent 365.",
+      "significance": "CX Today noted Agent 365's links to Copilot Studio among the reasons for Microsoft's placement.",
+      "sourceIds": ["cxtoday-agent-mq-2026"]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "UpGuard's August 2021 report found about 38 million records exposed across 47 entities through Power Apps portals whose OData list feeds ignored table permissions by default; Microsoft initially called the behavior \"by design\" before changing the default for new portals.",
+      "confidence": "high",
+      "sourceIds": ["upguard-power-apps-2021"]
+    },
+    {
+      "claim": "AppOmni's Aaron Costello found misconfigured Power Pages sites exposing data including records on more than 1.1 million NHS employees, and several million records in authorized testing overall (The Register, November 15, 2024).",
+      "confidence": "high",
+      "sourceIds": ["register-power-pages-2024"]
+    },
+    {
+      "claim": "CVE-2024-38206, an SSRF flaw in Copilot Studio rated CVSS 8.5 and found by Tenable's Evan Grant, gave access to internal infrastructure including the Instance Metadata Service and Cosmos DB; Microsoft's advisory of August 6, 2024 said no customer action was required.",
+      "confidence": "high",
+      "sourceIds": ["thn-copilot-studio-ssrf-2024"]
+    },
+    {
+      "claim": "Zenity researchers reported tens of thousands of publicly reachable Copilot Studio bots in 2024 and more than 3,000 agents at risk of leaking internal tools in 2025; Microsoft changed the public-access default for new installations after the 2024 report.",
+      "confidence": "high",
+      "sourceIds": ["register-zenity-copilot-2024", "cybersecuritydive-agentflayer-2025"]
+    },
+    {
+      "claim": "In The Register's March 2026 coverage, Gartner put the Microsoft 365 E7 bundle discount at 13.2% and called Agent 365 \"a work in progress with limited net new functionality to justify its $15 pupm price point.\"",
+      "confidence": "high",
+      "sourceIds": ["register-e7-2026"]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "upguard-power-apps-2021",
+      "title": "By Design: How Default Permissions on Microsoft Power Apps Exposed Millions",
+      "url": "https://www.upguard.com/breaches/power-apps",
+      "publisher": "UpGuard",
+      "date": "2021-08-22",
+      "sourceType": "analyst",
+      "note": "Fetched; UpGuard Research report dated August 22, 2021: 47 entities notified, ~38 million records, named organizations, Microsoft's June 29, 2021 'by design' response and later default change."
+    },
+    {
+      "id": "register-zenity-copilot-2024",
+      "title": "If you give Copilot the reins, don't be surprised when it spills your secrets",
+      "url": "https://www.theregister.com/2024/08/08/copilot_black_hat_vulns/",
+      "publisher": "The Register",
+      "date": "2024-08-08",
+      "sourceType": "press",
+      "note": "Fetched; Brandon Vigliarolo, August 8, 2024; quotes Bargury on insecure defaults, tens of thousands of public bots, CopilotHunter, and Microsoft's response and default change."
+    },
+    {
+      "id": "thn-copilot-studio-ssrf-2024",
+      "title": "Microsoft Patches Critical Copilot Studio Vulnerability Exposing Sensitive Data",
+      "url": "https://thehackernews.com/2024/08/microsoft-patches-critical-copilot.html",
+      "publisher": "The Hacker News",
+      "date": "2024-08-21",
+      "sourceType": "press",
+      "note": "Fetched; Ravie Lakshmanan, August 21, 2024; CVE-2024-38206, CVSS 8.5, Tenable's Evan Grant, IMDS and Cosmos DB access, Microsoft advisory August 6, 2024."
+    },
+    {
+      "id": "msblog-autonomous-agents-2024",
+      "title": "New autonomous agents scale your team like never before",
+      "url": "https://blogs.microsoft.com/blog/2024/10/21/new-autonomous-agents-scale-your-team-like-never-before/",
+      "publisher": "Official Microsoft Blog",
+      "date": "2024-10-21",
+      "sourceType": "official",
+      "note": "Fetched; Jared Spataro, October 21, 2024: autonomous agents in Copilot Studio in public preview next month; ten Dynamics 365 agents."
+    },
+    {
+      "id": "bi-benioff-clippy-2024",
+      "title": "Marc Benioff says Microsoft rebranding Copilot as AI 'agents' shows they're in 'panic mode'",
+      "url": "https://www.aol.com/news/marc-benioff-says-microsoft-rebranding-225627045.html",
+      "publisher": "Business Insider (via AOL)",
+      "date": "2024-10-21",
+      "sourceType": "press",
+      "note": "Fetched AOL syndication of Kelsey Vlamis's Business Insider article (updated October 21, 2024) with Benioff's 'panic mode' and 'Clippy 2.0' quotes; Microsoft did not comment."
+    },
+    {
+      "id": "register-power-pages-2024",
+      "title": "Microsoft Power Pages misconfigurations exposing sensitive data",
+      "url": "https://www.theregister.com/2024/11/15/microsoft_power_pages_misconfigurations/",
+      "publisher": "The Register",
+      "date": "2024-11-15",
+      "sourceType": "press",
+      "note": "Fetched; Jessica Lyons, 15 November 2024; AppOmni's Aaron Costello, 1.1 million NHS employee records, 'several million records' quote, causes listed; Microsoft had not responded."
+    },
+    {
+      "id": "techcrunch-copilot-chat-2025",
+      "title": "Microsoft's newest Copilot plan for business is pay-as-you-go",
+      "url": "https://techcrunch.com/2025/01/15/microsofts-newest-copilot-plan-for-business-is-pay-as-you-go",
+      "publisher": "TechCrunch",
+      "date": "2025-01-15",
+      "sourceType": "press",
+      "note": "Fetched; Kyle Wiggers, January 15, 2025; metered agents, $30 license called more rigid, 'dangling metered agentic features' framing, Gartner 3.3% survey figure."
+    },
+    {
+      "id": "cybersecuritydive-agentflayer-2025",
+      "title": "Research shows AI agents are highly vulnerable to hijacking attacks",
+      "url": "https://www.cybersecuritydive.com/news/research-shows-ai-agents-are-highly-vulnerable-to-hijacking-attacks/757319/",
+      "publisher": "Cybersecurity Dive",
+      "date": "2025-08-11",
+      "sourceType": "press",
+      "note": "Fetched; David Jones, August 11, 2025; Zenity Labs at Black Hat USA 2025, Copilot Studio support agent leaking CRM databases, 3,000+ agents at risk, Microsoft's 'no longer effective' response."
+    },
+    {
+      "id": "bleepingcomputer-cophish-2025",
+      "title": "New CoPhish attack steals OAuth tokens via Copilot Studio agents",
+      "url": "https://www.bleepingcomputer.com/news/security/new-cophish-attack-steals-oauth-tokens-via-copilot-studio-agents/",
+      "publisher": "BleepingComputer",
+      "date": "2025-10-25",
+      "sourceType": "press",
+      "note": "Fetched; Bill Toulas, October 25, 2025; Datadog Security Labs (Katie Knowles), OAuth consent phishing via agents on a Microsoft domain, Microsoft's 'future product updates' statement."
+    },
+    {
+      "id": "register-e7-2026",
+      "title": "Microsoft 365 confirms new premium tier, stuffed with AI and few discounts",
+      "url": "https://www.theregister.com/2026/03/09/microsoft_adds_a_premium_tier/",
+      "publisher": "The Register",
+      "date": "2026-03-09",
+      "sourceType": "press",
+      "note": "Fetched; Richard Speed, March 9, 2026; E7 $99, Agent 365 $15, GA May 1; Gartner 13.2% discount and 'work in progress' quote; Althoff quote."
+    },
+    {
+      "id": "cxtoday-agent-mq-2026",
+      "title": "Gartner Unveils Inaugural Magic Quadrant for AI Agent Management",
+      "url": "https://cxtoday.com/gartner-unveils-inaugural-magic-quadrant-for-ai-agent-management",
+      "publisher": "CX Today",
+      "date": "2026-11-02",
+      "sourceType": "press",
+      "note": "Fetched; Rhys Fisher, 2 November 2026; Leaders Microsoft, IBM, ServiceNow; reports that Agent 365 'garnered plaudits for its deep links' to Copilot Studio and other Microsoft products."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "section: Portals to Power Pages, and the analyst beat",
+      "original": "left ZDNet in 2022 and became Editor-in-Chief at Directions on Microsoft,",
+      "corrected": "left ZDNet in 2022 and became Editor-in-Chief at Directions on Microsoft (by November 2026 the firm listed her as a Contributing Analyst [mjf-directions-bio]),",
+      "reason": "Directions on Microsoft's analyst page (fetched November 2026) gives her title as Contributing Analyst; the original implied the Editor-in-Chief role was still current."
+    },
+    {
+      "field": "title",
+      "original": "How the technology press covered Microsoft Power Platform's evolution (2013–2024)",
+      "corrected": "How the technology press covered Microsoft Power Platform's evolution (2013–2026)",
+      "reason": "The page covers press coverage through November 2026."
+    }
+  ]
+}
