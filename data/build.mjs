@@ -38,6 +38,7 @@ function buildMerged() {
     }
   });
   out.sort((a, b) => String(a.sortKey).localeCompare(String(b.sortKey)));
+  out.forEach((e, i) => { e.id = `ev-${i + 1}`; });
   return out;
 }
 const MERGED = buildMerged();
@@ -205,12 +206,12 @@ function renderTimeline(events, ctx, { withNotes = true } = {}) {
   return `<ul class="timeline">\n${li}\n</ul>`;
 }
 
-function renderMergedTimeline(events) {
+function renderMergedTimeline(events, { ids = false } = {}) {
   const li = events.map(e => {
     const tag = e.file
       ? `<a href="${e.file}" class="tl-tag">${esc(e.label)}</a>`
       : (e.label ? `<span class="tl-tag">${esc(e.label)}</span>` : '');
-    return `  <li><span class="tl-date">${esc(e.date)}</span><span class="tl-event">${esc(e.event)}</span> ${tag}</li>`;
+    return `  <li${ids ? ` id="${e.id}"` : ''}><span class="tl-date">${esc(e.date)}</span><span class="tl-event">${esc(e.event)}</span> ${tag}</li>`;
   }).join('\n');
   return `<ul class="timeline">\n${li}\n</ul>`;
 }
@@ -257,6 +258,30 @@ function verifiedNote(conf) {
   return `<div class="mbox note"><span class="mbox-icon">&#10003;</span><div>The dates and factual claims in this article were cross-checked against multiple independent sources in a dedicated verification pass. Overall confidence for this topic: <strong>${esc(c)}</strong>.</div></div>`;
 }
 
+// ---------------------------------------------------------------- search index
+// Entries: {k: 'page'|'section'|'event', t: heading line, s: sub line, x: snippet, u: url}.
+const SEARCH = [];
+const unesc = (s) => s.replace(/&ldquo;|&rdquo;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const plain = (html) => unesc(html.replace(/<sup[\s\S]*?<\/sup>/g, '').replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
+const clip = (t, n = 120) => t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : t;
+
+function indexPage(file, title, html) {
+  SEARCH.push({ k: 'page', t: title, s: 'Article', x: '', u: file });
+  const parts = html.split(/(?=<h2 id=")/);
+  for (const part of parts) {
+    const m = /^<h2 id="([^"]+)">([\s\S]*?)<\/h2>([\s\S]*)$/.exec(part);
+    if (!m || ['references', 'further-sources'].includes(m[1])) continue;
+    const firstP = /<p>([\s\S]*?)<\/p>/.exec(m[3]);
+    SEARCH.push({ k: 'section', t: title, s: plain(m[2]), x: firstP ? clip(plain(firstP[1])) : '', u: `${file}#${m[1]}` });
+  }
+}
+
+function writeSearchIndex() {
+  const events = MERGED.map(e => ({ k: 'event', t: e.label || 'Timeline', s: e.date, x: clip(e.event, 160), n: e.significance || '', u: `timeline.html#${e.id}` }));
+  const all = SEARCH.concat(events);
+  fs.writeFileSync(path.join(ROOT, 'assets/search-index.js'), `window.PP_SEARCH_INDEX=${JSON.stringify(all)};\n`);
+}
+
 // ---------------------------------------------------------------- page shell
 function sidebar(currentFile) {
   const groups = NAV.map(g => {
@@ -270,6 +295,7 @@ function sidebar(currentFile) {
 }
 
 function page({ file, title, tagline, hatnotes = [], infobox = '', lead = '', toc = '', body = '', refs = '', biblio = '', cats = [], verified = null }) {
+  indexPage(file, title, lead + toc + body);
   const hat = hatnotes.map(h => `<div class="hatnote">${h}</div>`).join('\n');
   const html = `<!DOCTYPE html>
 <html lang="en">
@@ -288,7 +314,11 @@ function page({ file, title, tagline, hatnotes = [], infobox = '', lead = '', to
     <span class="wiki-logo">P</span>
     <span class="wiki-wordmark">PP&#8209;Pedia<small>History of the Power Platform</small></span>
   </a>
-  <div class="wiki-search" aria-hidden="true">Search PP-Pedia&hellip;</div>
+  <div class="wiki-search" role="search" hidden>
+    <label class="sr-only" for="pp-search">Search PP-Pedia</label>
+    <input id="pp-search" type="search" role="combobox" aria-expanded="false" aria-controls="pp-search-list" aria-autocomplete="list" aria-haspopup="listbox" placeholder="Search PP-Pedia&hellip;  ( / )" autocomplete="off" spellcheck="false">
+    <ul id="pp-search-list" class="search-results" role="listbox" aria-label="Search results" hidden></ul>
+  </div>
   <button class="theme-toggle" type="button" aria-label="Toggle light/dark theme" title="Toggle light/dark theme" onclick="(function(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('ppTheme',n);}catch(e){}})();">&#9681;</button>
 </header>
 <div class="wiki-layout">
@@ -316,6 +346,8 @@ ${cats.length ? catlinks(cats) : ''}
   </ul>
 ${LAST_UPDATED ? `  <p class="small">Last updated ${LAST_UPDATED}.</p>\n` : ''}  <p class="small">Compiled from official documentation, contemporaneous technology press, analyst reports, community accounts, and Wayback Machine archives. Every article was adversarially fact-checked. See <a href="about.html">About</a> for method and limitations.</p>
 </footer>
+<script src="assets/search-index.js"></script>
+<script src="assets/search.js"></script>
 </body>
 </html>`;
   fs.writeFileSync(path.join(ROOT, file), html);
@@ -485,7 +517,7 @@ function buildTimeline() {
   }
   const years = [...byYear.keys()].sort();
   const chronology = `<h2 id="chronology">Full chronology (${MERGED.length} events)</h2>\n` +
-    years.map(y => `<h3 id="year-${y}">${esc(y)}</h3>\n${renderMergedTimeline(byYear.get(y))}`).join('\n');
+    years.map(y => `<h3 id="year-${y}">${esc(y)}</h3>\n${renderMergedTimeline(byYear.get(y), { ids: true })}`).join('\n');
 
   // announcements narrative from the conferences stream
   const secHtml = (conf.narrativeSections || [])
@@ -593,6 +625,7 @@ written.push(buildTimeline());
 written.push(buildAbout());
 for (const t of TOPICS) written.push(buildTopic(t));
 
+writeSearchIndex();
 console.log(`Built ${written.length} pages:`);
 for (const f of written) {
   const kb = (fs.statSync(path.join(ROOT, f)).size / 1024).toFixed(1);

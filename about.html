@@ -15,7 +15,11 @@
     <span class="wiki-logo">P</span>
     <span class="wiki-wordmark">PP&#8209;Pedia<small>History of the Power Platform</small></span>
   </a>
-  <div class="wiki-search" aria-hidden="true">Search PP-Pedia&hellip;</div>
+  <div class="wiki-search" role="search" hidden>
+    <label class="sr-only" for="pp-search">Search PP-Pedia</label>
+    <input id="pp-search" type="search" role="combobox" aria-expanded="false" aria-controls="pp-search-list" aria-autocomplete="list" aria-haspopup="listbox" placeholder="Search PP-Pedia&hellip;  ( / )" autocomplete="off" spellcheck="false">
+    <ul id="pp-search-list" class="search-results" role="listbox" aria-label="Search results" hidden></ul>
+  </div>
   <button class="theme-toggle" type="button" aria-label="Toggle light/dark theme" title="Toggle light/dark theme" onclick="(function(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('ppTheme',n);}catch(e){}})();">&#9681;</button>
 </header>
 <div class="wiki-layout">
@@ -141,5 +145,7 @@
   </ul>
   <p class="small">Compiled from official documentation, contemporaneous technology press, analyst reports, community accounts, and Wayback Machine archives. Every article was adversarially fact-checked. See <a href="about.html">About</a> for method and limitations.</p>
 </footer>
+<script src="assets/search-index.js"></script>
+<script src="assets/search.js"></script>
 </body>
 </html>
