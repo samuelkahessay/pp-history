@@ -5,6 +5,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { STREAMS, fileFor as streamFile } from './streams.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/data.json'), 'utf8'));
@@ -16,49 +17,22 @@ const outlineByKey = {};
 for (const p of synth.siteOutline || []) outlineByKey[p.pageKey] = p;
 
 // ---------------------------------------------------------------- page config
-// stream indices follow the research launch order (pipeline preserves order).
-const TOPICS = [
-  { key: 'power-apps',       idx: 1,  short: 'Power Apps',        type: 'Low-code application development',        formerly: 'PowerApps (2015–2020)' },
-  { key: 'power-automate',   idx: 2,  short: 'Power Automate',    type: 'Workflow automation & RPA',              formerly: 'Microsoft Flow (2016–2019)' },
-  { key: 'power-pages',      idx: 0,  short: 'Power Pages',       type: 'Low-code website / portal builder',      formerly: 'Adxstudio Portals → Dynamics 365 Portals → Power Apps portals' },
-  { key: 'power-bi',         idx: 4,  short: 'Power BI',          type: 'Business intelligence & analytics',      formerly: 'Power BI for Office 365 (2013–2015)' },
-  { key: 'dataverse',        idx: 3,  short: 'Dataverse',         type: 'Cloud data platform',                    formerly: 'Common Data Service; briefly “Dataflex” (2020)' },
-  { key: 'power-fx',         idx: 5,  short: 'Power Fx',          type: 'Low-code formula language',              formerly: 'Canvas-app formulas' },
-  { key: 'conversational-ai',idx: 6,  short: 'Copilot Studio',    type: 'Conversational AI & chatbots',           formerly: 'Power Virtual Agents (2019–2023)' },
-  { key: 'brand-strategy',   idx: 7,  short: 'Brand & strategy',  type: 'Platform history' },
-  { key: 'ai-copilot',       idx: 8,  short: 'AI & Copilot era',  type: 'AI capabilities' },
-  { key: 'licensing',        idx: 12, short: 'Licensing & pricing', type: 'Commercial history' },
-  { key: 'governance-alm',   idx: 13, short: 'Governance & ALM',  type: 'Administration & lifecycle' },
-  { key: 'analyst-market',   idx: 10, short: 'Analyst & market',  type: 'Market reception' },
-  { key: 'press-coverage',   idx: 11, short: 'Press coverage',    type: 'Media reception' },
-  { key: 'community-sources',idx: 14, short: 'Community & sources',type: 'Historiography' },
-];
+// Stream metadata lives in data/streams.mjs. Stream 9 (Conferences) is the
+// timeline page; the others each get a topic page.
 const CONFERENCES_IDX = 9;
-
-// Clean, short, linkable labels per stream index — the raw `stream` field is
-// unreliable (some streams returned a full paragraph as their name).
-const STREAM_LABELS = {
-  0:  { label: 'Power Pages',       file: 'power-pages.html' },
-  1:  { label: 'Power Apps',        file: 'power-apps.html' },
-  2:  { label: 'Power Automate',    file: 'power-automate.html' },
-  3:  { label: 'Dataverse',         file: 'dataverse.html' },
-  4:  { label: 'Power BI',          file: 'power-bi.html' },
-  5:  { label: 'Power Fx',          file: 'power-fx.html' },
-  6:  { label: 'Copilot Studio',    file: 'conversational-ai.html' },
-  7:  { label: 'Brand & strategy',  file: 'brand-strategy.html' },
-  8:  { label: 'AI & Copilot',      file: 'ai-copilot.html' },
-  9:  { label: 'Conferences',       file: 'timeline.html' },
-  10: { label: 'Analyst & market',  file: 'analyst-market.html' },
-  11: { label: 'Press',             file: 'press-coverage.html' },
-  12: { label: 'Licensing',         file: 'licensing.html' },
-  13: { label: 'Governance & ALM',  file: 'governance-alm.html' },
-  14: { label: 'Community',         file: 'community-sources.html' },
-};
+// Rendered wording predates streams.mjs; keep it until the table is edited.
+const TYPE_OVERRIDE = { 'conversational-ai': 'Conversational AI & chatbots' };
+const TOPIC_ORDER = ['power-apps','power-automate','power-pages','power-bi','dataverse','power-fx','conversational-ai',
+  'brand-strategy','ai-copilot','licensing','governance-alm','analyst-market','press-coverage','community-sources'];
+const TOPICS = TOPIC_ORDER.map(key => {
+  const s = STREAMS.find(x => x.key === key);
+  return { ...s, type: TYPE_OVERRIDE[key] || s.type };
+});
 
 function buildMerged() {
   const out = [];
   streams.forEach((s, i) => {
-    const meta = STREAM_LABELS[i] || { label: '', file: null };
+    const meta = STREAMS[i] ? { label: STREAMS[i].label, file: streamFile(STREAMS[i].key) } : { label: '', file: null };
     for (const e of s.timeline || []) {
       out.push({ sortKey: e.sortKey || '', date: e.date, event: e.event, label: meta.label, file: meta.file });
     }
@@ -68,7 +42,7 @@ function buildMerged() {
 }
 const MERGED = buildMerged();
 
-const fileFor = (key) => key === 'main' ? 'index.html' : `${key}.html`;
+const fileFor = streamFile;
 const titleFor = (key, fallback) => (outlineByKey[key] && outlineByKey[key].title) || fallback;
 
 // ---------------------------------------------------------------- navigation
