@@ -9,6 +9,8 @@ It exists because the topic is genuinely under-documented: the platform is young
 has been renamed repeatedly, and its history is scattered across official blogs,
 defunct product sites, tech journalism, analyst reports, and community accounts.
 
+Live at **https://samuelkahessay.github.io/pp-history/**.
+
 ## What's here
 
 - **17 cross-linked pages**: a main overview article, a consolidated 384-event
