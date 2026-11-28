@@ -557,7 +557,7 @@ ${gaps}
 
   return page({
     file,
-    title: 'About PP-Pedia: method &amp; sources',
+    title: 'About PP-Pedia: method & sources',
     tagline: 'From PP-Pedia — how this history was compiled',
     hatnotes: [],
     infobox: '',
