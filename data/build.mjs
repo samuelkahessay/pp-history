@@ -34,7 +34,7 @@ function buildMerged() {
   streams.forEach((s, i) => {
     const meta = STREAMS[i] ? { label: STREAMS[i].label, file: streamFile(STREAMS[i].key) } : { label: '', file: null };
     for (const e of s.timeline || []) {
-      out.push({ sortKey: e.sortKey || '', date: e.date, event: e.event, significance: e.significance, label: meta.label, file: meta.file, key: STREAMS[i] ? STREAMS[i].key : '' });
+      out.push({ sortKey: e.sortKey || '', date: e.date, event: e.event, significance: e.significance, highlight: !!e.highlight, label: meta.label, file: meta.file, key: STREAMS[i] ? STREAMS[i].key : '' });
     }
   });
   out.sort((a, b) => String(a.sortKey).localeCompare(String(b.sortKey)));
@@ -431,7 +431,7 @@ function buildMain() {
   const file = 'index.html';
   const linker = makeLinker(file);
   const ctx = makeCiteCtx([]); // overview has no inline citations; subpages carry them
-  const used = new Set(['references', 'themes', 'products', 'milestones', 'see-also']);
+  const used = new Set(['references', 'themes', 'products', 'latest', 'milestones', 'see-also']);
   const toc = [];
 
   const lead = proseBlocks(synth.overview, ctx, linker);
@@ -466,13 +466,17 @@ ${prodRows}
   const themesHtml = `<h2 id="themes">Recurring themes</h2>\n` + (synth.themes || [])
     .map(th => `<h3>${esc(th.heading)}</h3>\n${proseBlocks(th.body, ctx, linker)}`).join('\n');
 
-  // timeline highlights — first event of each year
+  // timeline highlights — one per year: the flagged highlight, else the first event
   toc.push({ id: 'milestones', label: 'Selected milestones' });
-  const seenYears = new Set();
-  const highlights = MERGED.filter(e => {
+  const pick = new Map();
+  for (const e of MERGED) {
     const y = String(e.sortKey || '').slice(0, 4);
-    if (!y || seenYears.has(y)) return false; seenYears.add(y); return true;
-  });
+    if (!y) continue;
+    const cur = pick.get(y);
+    if (!cur || (e.highlight && !cur.highlight)) pick.set(y, e);
+  }
+  const highlights = [...pick.values()];
+
   const milestones = `<h2 id="milestones">Selected milestones</h2>
 <p>One landmark per year, drawn from the full <a href="timeline.html">timeline of ${MERGED.length} events</a>.</p>
 ${renderMergedTimeline(highlights)}
@@ -484,7 +488,14 @@ ${renderMergedTimeline(highlights)}
     TOPICS.map(t => `<li><a href="${fileFor(t.key)}">${esc(titleFor(t.key, t.short))}</a></li>`).join('\n') +
     `\n<li><a href="timeline.html">Timeline of the Microsoft Power Platform</a></li>\n<li><a href="about.html">About this project and its sources</a></li>\n</ul>`;
 
-  const body = [prodTable, themesHtml, milestones, seeAlsoHtml].join('\n\n');
+  // latest developments — the newest events of the merged timeline
+  toc.splice(1, 0, { id: 'latest', label: 'Latest developments' });
+  const latest = MERGED.slice(-8).reverse();
+  const latestHtml = `<h2 id="latest">Latest developments</h2>
+<p>The ${latest.length} most recent entries in the <a href="timeline.html">full timeline</a>.</p>
+${renderMergedTimeline(latest)}`;
+
+  const body = [prodTable, latestHtml, themesHtml, milestones, seeAlsoHtml].join('\n\n');
 
   return page({
     file,
