@@ -20,14 +20,9 @@ for (const p of synth.siteOutline || []) outlineByKey[p.pageKey] = p;
 // Stream metadata lives in data/streams.mjs. Stream 9 (Conferences) is the
 // timeline page; the others each get a topic page.
 const CONFERENCES_IDX = 9;
-// Rendered wording predates streams.mjs; keep it until the table is edited.
-const TYPE_OVERRIDE = { 'conversational-ai': 'Conversational AI & chatbots' };
 const TOPIC_ORDER = ['power-apps','power-automate','power-pages','power-bi','dataverse','power-fx','conversational-ai',
   'brand-strategy','ai-copilot','licensing','governance-alm','analyst-market','press-coverage','community-sources'];
-const TOPICS = TOPIC_ORDER.map(key => {
-  const s = STREAMS.find(x => x.key === key);
-  return { ...s, type: TYPE_OVERRIDE[key] || s.type };
-});
+const TOPICS = TOPIC_ORDER.map(key => STREAMS.find(x => x.key === key));
 
 function buildMerged() {
   const out = [];
