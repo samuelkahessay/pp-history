@@ -415,6 +415,7 @@ a.tl-tag:hover { background: var(--header-bg); color: var(--link); text-decorati
 .timeline.tl-wide li { padding-left: 11.25rem; }
 .timeline.tl-wide li::before { left: 8.9rem; }
 .timeline.tl-wide .tl-date { width: 8.5rem; overflow-wrap: break-word; }
+.timeline li[id] { scroll-margin-top: 4.5rem; }
 .timeline li[hidden], h3[hidden] { display: none; }
 
 .year-jump { display: flex; flex-wrap: wrap; gap: 0.25rem 0.6rem; margin: 0.4rem 0 0.8rem; font-family: var(--mono); font-size: 0.8rem; }
