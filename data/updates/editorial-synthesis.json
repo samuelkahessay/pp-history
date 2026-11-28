@@ -1,0 +1,73 @@
+{
+  "stream": "synthesis",
+  "asOf": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "overview",
+      "find": "comprising as of the mid-2020s five principal pillars",
+      "replace": "comprising, as of November 2026, five principal pillars"
+    },
+    {
+      "target": "overview",
+      "find": "The most recent inflection is the turn to artificial intelligence.",
+      "replace": "The largest shift since the brand formed is the turn to artificial intelligence."
+    },
+    {
+      "target": "overview",
+      "find": "and by late 2023–2025 had extended it to Power Pages, introduced generative pages that emit React/TypeScript, and reframed chatbots as autonomous \"agents\" in Copilot Studio. In parallel, Power Fx was announced (March 2021) and open-sourced (November 2021) as a common, portable low-code language for the whole platform.",
+      "replace": "and over the following two years extended it to Power Pages and reframed chatbots as autonomous \"agents\" in Copilot Studio, whose autonomous agents reached general availability in March 2025. In parallel, Power Fx was announced (March 2021) and open-sourced (November 2021) as a common, portable low-code language for the whole platform.\n\nFrom 2025 the platform was rebuilt around agents and around code written by AI. Copilot Studio gained Model Context Protocol (MCP) support and computer use, and in 2026 was rebuilt, initially in preview, around a shared agent \"harness\". Dataverse, Power Apps and Power Pages exposed MCP servers and plugins for external coding agents such as GitHub Copilot and Claude Code; generative pages (general availability November 2025) and code apps (February 2026) let makers ship AI-written React code inside governed apps. Billing moved to consumption: Copilot Studio's messages became Copilot Credits in September 2025, and AI Builder credits were retired in November 2026. Governance followed, with Microsoft Agent 365 reaching general availability in May 2026 and the community-built CoE Starter Kit archived that July. Microsoft's own framing shifted with it: Charles Lamanna told the 2025 Power Platform Community Conference that low code \"as we know it\" was dead, Microsoft stopped publishing twice-yearly release-wave plans in August 2026, and the community conference itself was to be renamed Maker Con from 2027."
+    },
+    {
+      "target": "overview",
+      "find": "Microsoft was named a Leader in Gartner's inaugural Enterprise Low-Code Application Platforms Magic Quadrant in 2019 and every year through 2025, and a Leader in Forrester's Low-Code Development Platforms Waves, while Microsoft's own adoption figures grew from a US$2 billion business with 7 million monthly active users in 2022 to claims of more than 56 million by 2025.",
+      "replace": "Microsoft was named a Leader in Gartner's inaugural Enterprise Low-Code Application Platforms Magic Quadrant in 2019 and in every edition through 2026, when Gartner retitled it the Magic Quadrant for AI-Augmented Low-Code Application Platforms, and a Leader in Forrester's low-code Waves through the renamed AppGen and Low-Code Platforms Wave of 2026. Microsoft's own adoption figures grew from a US$2 billion business with 7 million monthly active users in 2022 to 56 million monthly active users in April 2025 and, by Microsoft's account at Ignite 2026, 80 million people a month."
+    },
+    {
+      "target": "theme:Perpetual rebranding and the announcement–preview–GA gap",
+      "find": "and community and MVP writers repeatedly stress that some renames masked substantive product overhauls while others were largely cosmetic.",
+      "replace": "and community and MVP writers repeatedly stress that some renames masked substantive product overhauls while others were largely cosmetic. The pattern continued into the agent era: Copilot Studio's billing unit went from messages to Copilot Credits (2025), Azure AI Foundry became Microsoft Foundry (2025), Copilot Studio's new runtime was renamed from the GitHub Copilot harness to the Microsoft Copilot harness within three months of launch (2026), Gartner and Forrester both retitled their low-code evaluations around AI (2026), and the Power Platform Community Conference was to become Maker Con (2027). Microsoft's August 2026 decision to stop publishing twice-yearly release-wave plans removed the single document that had anchored many preview and GA dates."
+    },
+    {
+      "target": "theme:The generative-AI and agentic turn",
+      "find": "Each wave was accompanied by fresh renaming and re-scoping (most notably Power Virtual Agents to Copilot Studio).",
+      "replace": "Each wave was accompanied by fresh renaming and re-scoping (most notably Power Virtual Agents to Copilot Studio). In 2025–2026 the emphasis moved from Copilot inside Microsoft's own designers to agents and outside coding tools: Copilot Studio added MCP, multi-agent orchestration and computer use; Dataverse, Power Apps and Power Pages shipped MCP servers and plugins for tools such as GitHub Copilot and Claude Code; and app generation moved into Microsoft 365 Copilot, where Microsoft scheduled short-lived experiments such as vibe.powerapps.com for retirement within a year of launch."
+    },
+    {
+      "target": "theme:Licensing complexity and controversy",
+      "find": "a claim Microsoft disputed.",
+      "replace": "a claim Microsoft disputed. The agent era added a consumption layer on top of the seat-based SKUs: Copilot Studio metering by message, renamed Copilot Credits in September 2025 and sold through packs, pay-as-you-go and pre-purchase plans; the retirement of AI Builder credits (2025–2026); and, from May 2026, Microsoft Agent 365 at US$15 per user per month and the US$99 Microsoft 365 E7 bundle that includes it; Gartner, quoted by The Register, called Agent 365 a work in progress."
+    },
+    {
+      "target": "theme:From community governance kits to first-party productization",
+      "find": "culminating in Microsoft winding down the CoE Starter Kit around 2026 as its capabilities moved in-product.",
+      "replace": "culminating in the CoE Starter Kit's final release (February 2026), its retirement notice (May 2026) and the archiving of its repository (July 2026) as its capabilities moved in-product. Native Git integration (GA April 2025) and agent inventory in the admin center extended the same pattern to source control and AI agents, and Microsoft Agent 365 (GA May 2026) became Microsoft's control plane for governing agents."
+    },
+    {
+      "target": "theme:Analyst validation as marketing, amid definitional drift in metrics",
+      "find": "Leader in Gartner's LCAP Magic Quadrant every year 2019–2025 ('seven consecutive years') and in Forrester's low-code Waves",
+      "replace": "Leader in Gartner's LCAP Magic Quadrant every year 2019–2026 (an 'eighth consecutive' placement in 2026, when the report was retitled for AI-augmented platforms), in Forrester's low-code Waves, and in Gartner's first Magic Quadrant for AI Agent Management Platforms (October 2026)"
+    },
+    {
+      "target": "theme:Analyst validation as marketing, amid definitional drift in metrics",
+      "find": "(US$2B business and 7M+ MAU in 2022; 5.8M community MAU in 2024; 56M+ MAU in 2025), a shift in measurement that complicates year-over-year comparison.",
+      "replace": "(US$2B business and 7M+ MAU in 2022; 5.8M community MAU in 2024; 56M MAU in April 2025; 80 million monthly users at Ignite 2026), a shift in measurement that complicates year-over-year comparison. After 2022 Microsoft's earnings calls stopped giving Power Platform revenue and reported agent counts, organisations using Copilot Studio, and growth in Copilot Credit consumption instead."
+    }
+  ],
+  "setInfobox": [
+    { "label": "Analyst standing", "value": "Gartner LCAP (from 2026 AI-Augmented LCAP) Magic Quadrant Leader 2019–2026; Forrester low-code Wave Leader (2019, 2021, 2023, 2025, 2026); Gartner AI Agent Management Platforms Magic Quadrant Leader (2026)" },
+    { "label": "License model", "value": "Per-app, per-user (Premium), per-process/flow, and capacity-based (Dataverse, Power Pages, Power Automate) SKUs; seeded rights in Microsoft 365 / Dynamics 365; pay-as-you-go metering; Copilot Credits for agents (from September 2025)" },
+    { "label": "Monthly users", "value": "56 million monthly active users (April 2025); 80 million people a month (Microsoft, Ignite 2026)" }
+  ],
+  "setGaps": [
+    "Non-US/English rollout and international availability of most features (especially Copilot, generative pages and agent features, often US or North America first) is thin; global GA dates and regional data-residency history are largely absent.",
+    "Financial and deal terms of the acquisitions (Adxstudio, Datazen, Softomotive, Minit) are not documented — purchase prices, headcount, and integration outcomes are unstated.",
+    "User- and customer-side reception is underrepresented: real-world adoption case studies, criticism of reliability and performance, outages, the ISV ecosystem, and the AppSource marketplace are not covered.",
+    "Security research on the platform (portal data exposure, Copilot Studio agent abuse) is covered through press accounts, but compliance, sovereign and government clouds, certifications, and DLP history still need a dedicated treatment.",
+    "Microsoft Fabric is covered only as it affected Power BI; Fabric's own lineage (Synapse, Data Factory, OneLake) is out of scope here.",
+    "Competitive dynamics are stated at the analyst-ranking level only; direct feature and pricing comparisons with Salesforce (Agentforce), ServiceNow, OutSystems, Mendix, Appian, UiPath, and Automation Anywhere are missing.",
+    "The 2026 rebuild of Copilot Studio on agent harnesses, its billing, and several previews announced at Ignite 2026 (November 17–20, 2026) were still settling at the time of writing; those entries should be rechecked against later sources.",
+    "Exact, citable general-availability dates conflict or are approximate in several places (e.g., model-driven apps 'early May 2018', Power Automate Desktop 'December 2020', Power Pages server logic preview October 13 vs. 25, 2025) and should be pinned to primary sources. With release-wave plans retired in August 2026, later dates rest on blog posts and the Microsoft 365 roadmap.",
+    "The pre-2003 and mid-2000s lineage (Great Plains/Navision Dynamics branding, early xRM community usage) is only lightly sketched.",
+    "Quantitative platform economics beyond headline user counts are unclear: Microsoft has not given a Power Platform revenue figure since 2022, and its newer agent and Copilot Credit metrics are not comparable with earlier MAU figures."
+  ]
+}
