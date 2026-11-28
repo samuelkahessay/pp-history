@@ -1,0 +1,454 @@
+{
+  "stream": 4,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "Power BI thus became the analytics pillar of the Power Platform while retaining its own brand, pricing, and product cadence.",
+      "replace": "Power BI thus became the analytics pillar of the Power Platform while retaining its own brand and product cadence.\n\nPower BI also added enterprise licensing tiers. Capacity-based Power BI Premium, which included the on-premises Power BI Report Server, reached general availability on 12 June 2017, and Premium Per User (PPU) followed on 2 April 2021 at $20 per user per month [pbi-blog-premium-ga-2017][pbi-blog-ppu-ga-2021]. In May 2023 Microsoft unveiled Microsoft Fabric, a unified analytics platform built on the Power BI service, and made it generally available on 15 November 2023, after which Power BI was positioned as Fabric's business-intelligence workload [azure-blog-fabric-preview-2023][fabric-blog-fabric-ga-2023]. Microsoft then retired the Premium capacity SKUs in favor of Fabric capacity, ending sales to new customers on 1 July 2024, and raised Pro and PPU prices to $14 and $24 per user per month from 1 April 2025, its first per-user price change since launch [mslicensing-psku-retirement-2024][pbi-blog-pricing-2024]. Copilot in Power BI entered preview alongside Fabric's general availability, the code-based Power BI Project format reached general availability in September 2026, and Microsoft announced AI-assisted creation of data apps in Power BI Desktop at FabCon Europe in September 2026, listing it as a preview for Pro customers at Ignite in November 2026 [pbi-blog-fabric-copilot-2023][mc-pbip-ga-2026][azure-blog-fabcon-barcelona-2026][ms-bookofnews-ignite-2026]."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Premium capacity, Report Server, and Premium Per User (2017-2022)",
+      "after": "Post-GA growth: Desktop cadence, acquisitions, and analyst recognition",
+      "body": "On 3 May 2017 Kamal Hathi, general manager of Power BI, announced Power BI Premium, a capacity-based licensing model. An organization bought capacity in the Power BI service dedicated to it, and Pro users could then publish reports across the enterprise and beyond without each recipient holding a per-user license [pbi-blog-premium-announce-2017]. The same announcement introduced Power BI Report Server, an on-premises server for interactive Power BI reports and traditional paginated reports. Premium entitled a customer to deploy on-premises the same number of virtual cores it provisioned in the cloud [pbi-blog-premium-announce-2017][ms-sqlblog-pbirs-2017]. Microsoft said Power BI had reached more than 200,000 organizations, and it used the occasion to turn content packs into Power BI apps and to restrict sharing and collaboration in the free service to Pro users from 1 June 2017 [pbi-blog-premium-announce-2017].\n\nJames Phillips announced general availability of Premium and Report Server at the Microsoft Data Insights Summit on 12 June 2017. SQL Server Enterprise customers with Software Assurance also received Report Server rights, and Power BI Embedded converged with the service, with embedding through Premium priced from $625 per month [pbi-blog-premium-ga-2017].\n\nPremium's entry price stayed high, at about $5,000 per month for a P1 capacity [pbi-blog-ppu-ga-2021][techtarget-ppu-2021]. On 11 November 2020 Microsoft opened a public preview of Premium Per User, which licensed Premium features to individuals, together with a public preview of a re-architected \"Gen2\" Premium platform [pbi-blog-ppu-preview-2020]. On 2 March 2021 Arun Ulagaratchagan announced that PPU would become generally available on 2 April 2021 at $20 per user per month, or $10 extra for users who already held Pro. He presented it as a response to requests for a Premium price point suited to small and medium businesses and to workgroups in large organizations [pbi-blog-ppu-ga-2021][techtarget-ppu-2021]. The Gen2 platform reached general availability on 4 October 2021 after about a year in preview. It added Autoscale, an optional add-on that temporarily added cores under load, with charges beginning on 4 November 2021 [pbi-blog-gen2-ga-2021].\n\nPremium also carried features that pushed Power BI toward data engineering. On 24 May 2022 Arun Ulagaratchagan announced a public preview of datamarts, a no-code relational database for self-service analytics on workloads of up to 100 GB, included with Premium [pbi-blog-datamart-preview-2022]. After Fabric arrived, Microsoft redirected new datamart creation to Fabric Warehouse from 1 June 2025 and retired datamarts in late 2025. Microsoft's pages gave different end dates. A May 2025 Microsoft Learn page said datamarts would be unsupported and cleaned up from 1 October 2025, while a Power BI blog post said they would become inaccessible from the first week of November 2025 [mslearn-datamart-upgrade-2025][pbi-blog-datamart-unify-2025]."
+    },
+    {
+      "heading": "Microsoft Fabric and the retirement of Premium capacity (2023-2025)",
+      "after": "Folding into the Microsoft Power Platform",
+      "body": "On 23 May 2023, at Build, Microsoft unveiled Microsoft Fabric in preview. Fabric combined Azure Data Factory, Azure Synapse Analytics, and Power BI into one software-as-a-service product built on a shared data lake called OneLake [azure-blog-fabric-preview-2023]. It grew out of the Power BI service and its capacity model. Microsoft described Fabric as \"a superset of Power BI Premium\", and Premium customers could switch on Fabric workloads on their existing capacities [pbi-blog-psku-retirement-2024][fabric-blog-fabric-ga-2023]. Microsoft announced general availability at its Ignite conference in Seattle on 15 November 2023 [techtarget-fabric-ga-2023]. Microsoft said 25,000 organizations, including 67 percent of the Fortune 500, were already using Fabric [fabric-blog-fabric-ga-2023].\n\nThe Power BI changes released with Fabric's general availability included general availability of Direct Lake, a storage mode that reads Delta tables in OneLake without importing them, and a public preview of Copilot in Power BI. Copilot could draft a report page or a narrative summary from a prompt, and Microsoft planned to roll the preview out to P1 and F64 capacities and larger by the end of March 2024 [fabric-blog-fabric-ga-2023][pbi-blog-fabric-copilot-2023]. On 31 March 2025 Microsoft announced that it would drop the F64 minimum, extending Copilot and other AI features to all paid capacities from F2 upward from 30 April 2025 [fabric-blog-copilot-f2-2025].\n\nOn 14 March 2024 Kim Manis announced the retirement of the Power BI Premium per-capacity SKUs (P SKUs) in favor of Fabric F SKUs. New customers could no longer buy P SKUs from 1 July 2024. Customers without an Enterprise Agreement could renew until a cutoff date, and Enterprise Agreement customers until their agreements ended, after which both had to move to Fabric capacity [mslicensing-psku-retirement-2024][pbi-blog-psku-retirement-2024]. Microsoft's own pages disagree on the cutoff. Its licensing news post of 14 March 2024 gave 1 January 2025, while a later version of the Power BI blog post gave 1 February 2025 [mslicensing-psku-retirement-2024][pbi-blog-psku-retirement-2024]. Microsoft said migration meant reassigning workspaces to an F capacity, that Pro and PPU were unaffected, and that Report Server rights came with F64-and-larger reserved-instance purchases [pbi-blog-psku-retirement-2024]. In March 2025 it added 30 days of free Premium capacity after a P SKU subscription ended, on top of a 90-day window for accessing data [pbi-blog-grace-period-2025]. In May 2024 Andrew Snodgrass, an analyst at Directions on Microsoft, warned that Power BI features with Fabric equivalents, naming datamarts and Desktop developer mode among them, could be retired at short notice [theregister-fabric-migration-2024].\n\nPer-user prices also rose. On 12 November 2024 Microsoft announced that from 1 April 2025 Pro would cost $14 and PPU $24 per user per month. It called this the first pricing update since Power BI's launch and said Power BI served more than 350,000 organizations [pbi-blog-pricing-2024]. The Register calculated a 40 percent rise for Pro, from $10, and 20 percent for PPU, and noted that Microsoft 365 E5 and Office 365 E5 annual subscriptions were unaffected [theregister-pbi-price-2025]."
+    },
+    {
+      "heading": "Developer formats, write-back, and data apps (2023-2026)",
+      "after": "Microsoft Fabric and the retirement of Premium capacity (2023-2025)",
+      "body": "In the Fabric era Power BI's release rhythm became tied to Fabric's. In March 2024 Microsoft held a dedicated Microsoft Fabric Community Conference (FabCon) in Las Vegas [fabric-blog-fabcon-2024]. By 2026 it had spring and autumn editions, in Atlanta and Barcelona, which joined Build and Ignite as the main venues for Power BI announcements, while monthly feature summaries continued [pbi-blog-march-2026-summary][azure-blog-fabcon-barcelona-2026]. Product leadership was shared as well: Kim Manis signed Power BI announcements as \"CVP of Product, Microsoft Fabric & Power BI\" [pbi-blog-pricing-2024].\n\nOn 15 June 2023 Microsoft released a public preview of Power BI Desktop developer mode. Its first feature, the Power BI Project (PBIP) format, saved report and dataset definitions as plain-text files so that teams could use source control, continuous integration, and scripted edits [pbi-blog-devmode-preview-2023]. A Microsoft message-center notice in January 2026 made the enhanced report format (PBIR) the default for new reports in the Power BI service from 25 January 2026, and in Power BI Desktop from its March 2026 release, while PBIR was still in preview [mc-pbir-default-2026]. On 1 September 2026 Microsoft announced general availability of developer mode and PBIP, covering PBIR for reports and the Tabular Model Definition Language (TMDL) for semantic models, with rollout from mid- to late September 2026. PBIR became the default report format, and Microsoft said the PBIX file remained the primary format [mc-pbip-ga-2026].\n\nCopilot also displaced older features. In a January 2026 message-center notice Microsoft told administrators that Q&A, the natural-language query feature that dated back to Power BI for Office 365, would retire by the end of December 2026, and directed users to Copilot [mc-q-and-a-retirement-2026][thenextweb-pbi-o365-ga-2014]. A September 2026 update moved the retirement to February 2027 [mwpro-q-and-a-extension-2026]. Reports also gained the ability to write data. Translytical task flows, which let report users update records, add annotations, or trigger workflows through Fabric user data functions, were listed as generally available in the March 2026 feature summary published for FabCon Atlanta [pbi-blog-march-2026-summary].\n\nAt FabCon Europe in Barcelona on 28 September 2026 Microsoft announced agentic app creation in Power BI Desktop. A user would start from a semantic model, describe an application in natural language, and publish the result to Fabric. Microsoft said apps in Power BI would reach preview for Pro and PPU customers as well as Fabric capacity customers, with Fabric Apps and Fabric Database storage of up to 1 GB per app at no added cost, and it put Power BI's customer count at more than 425,000 [azure-blog-fabcon-barcelona-2026]. At Ignite in San Francisco on 17-20 November 2026 Microsoft listed custom data app creation in Power BI Desktop as a preview for Pro customers. It also announced general availability of access to Power BI semantic models in Microsoft Copilot and previewed Fabric IQ connectors that brought semantic-model answers into ChatGPT and Claude [ms-bookofnews-ignite-2026]. As of November 2026 the data-app features were in preview."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2017-06-12",
+      "date": "June 12, 2017 (announced May 3, 2017)",
+      "event": "Power BI Premium, a capacity-based license, and the on-premises Power BI Report Server reach general availability, announced by James Phillips at the Microsoft Data Insights Summit. Microsoft had first announced both on May 3, 2017.",
+      "significance": "Introduced dedicated capacity licensing that let organizations distribute content to unlicensed viewers, plus an on-premises reporting option. Premium was the licensing foundation that Microsoft Fabric later absorbed.",
+      "sourceIds": ["pbi-blog-premium-ga-2017", "pbi-blog-premium-announce-2017", "ms-sqlblog-pbirs-2017"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2020-11-11",
+      "date": "November 11, 2020",
+      "event": "Microsoft opens public previews of Power BI Premium Per User (PPU) and of the re-architected Premium Gen2 platform.",
+      "significance": "First per-user route to Premium features, previously sold only by capacity.",
+      "sourceIds": ["pbi-blog-ppu-preview-2020"]
+    },
+    {
+      "sortKey": "2021-04-02",
+      "date": "April 2, 2021 (announced March 2, 2021)",
+      "event": "Power BI Premium Per User becomes generally available at $20 per user per month, or $10 extra for existing Pro users.",
+      "significance": "Lowered the entry price for Premium features from a capacity of about $5,000 per month to a per-user license aimed at smaller organizations and workgroups.",
+      "sourceIds": ["pbi-blog-ppu-ga-2021", "techtarget-ppu-2021"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2021-10-04",
+      "date": "October 4, 2021",
+      "event": "The next-generation Power BI Premium platform (Gen2) reaches general availability after about a year in preview, with Autoscale charges beginning November 4, 2021.",
+      "significance": "Replaced the first-generation Premium capacity architecture and became the platform on which Microsoft said future Premium features would be built.",
+      "sourceIds": ["pbi-blog-gen2-ga-2021"]
+    },
+    {
+      "sortKey": "2022-05-24",
+      "date": "May 24, 2022",
+      "event": "Microsoft announces a public preview of datamarts in Power BI, a no-code relational database for self-service analytics of up to 100 GB included with Premium.",
+      "significance": "An early move of Power BI into data storage and engineering. Microsoft retired the feature in late 2025 in favor of Fabric Warehouse.",
+      "sourceIds": ["pbi-blog-datamart-preview-2022", "mslearn-datamart-upgrade-2025"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2023-05-23",
+      "date": "May 23, 2023",
+      "event": "At Build, Microsoft unveils Microsoft Fabric in preview, combining Azure Data Factory, Azure Synapse Analytics, and Power BI into one SaaS analytics platform on OneLake.",
+      "significance": "Recast Power BI as one workload of a larger Microsoft data platform.",
+      "sourceIds": ["azure-blog-fabric-preview-2023"]
+    },
+    {
+      "sortKey": "2023-06-15",
+      "date": "June 15, 2023",
+      "event": "Microsoft releases a public preview of Power BI Desktop developer mode, starting with the Power BI Project (PBIP) format that saves report and dataset definitions as text files.",
+      "significance": "Opened Power BI content to Git source control and CI/CD pipelines.",
+      "sourceIds": ["pbi-blog-devmode-preview-2023"]
+    },
+    {
+      "sortKey": "2023-11-15",
+      "date": "November 15, 2023",
+      "event": "Microsoft Fabric becomes generally available at Ignite. Power BI's Direct Lake mode reaches general availability and Copilot in Power BI enters public preview.",
+      "significance": "Power BI became part of a generally available unified analytics platform. Microsoft said 25,000 organizations were already using Fabric.",
+      "sourceIds": ["fabric-blog-fabric-ga-2023", "pbi-blog-fabric-copilot-2023", "techtarget-fabric-ga-2023"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2024-03-14",
+      "date": "March 14, 2024",
+      "event": "Microsoft announces the retirement of Power BI Premium per-capacity SKUs (P SKUs) in favor of Fabric F SKUs, with new purchases ending July 1, 2024.",
+      "significance": "Ended Power BI's separate capacity licensing and moved Premium customers onto Fabric capacity. Microsoft's pages give the renewal cutoff for non-EA customers as January 1 or February 1, 2025.",
+      "sourceIds": ["mslicensing-psku-retirement-2024", "pbi-blog-psku-retirement-2024"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2025-04-01",
+      "date": "April 1, 2025 (announced November 12, 2024)",
+      "event": "Power BI Pro rises from $10 to $14 and Premium Per User from $20 to $24 per user per month.",
+      "significance": "The first per-user price change since Power BI's 2015 launch, by Microsoft's account.",
+      "sourceIds": ["pbi-blog-pricing-2024", "theregister-pbi-price-2025"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2025-04-30",
+      "date": "April 30, 2025 (announced March 31, 2025)",
+      "event": "Copilot and other AI features in Power BI and Fabric become available on all paid Fabric capacities from F2 upward, removing the F64 minimum.",
+      "significance": "Opened Copilot in Power BI to small capacities.",
+      "sourceIds": ["fabric-blog-copilot-f2-2025"]
+    },
+    {
+      "sortKey": "2026-01-16",
+      "date": "January 16, 2026",
+      "event": "Microsoft notifies administrators that Power BI Q&A, its legacy natural-language query feature, will retire in December 2026 in favor of Copilot. A September 2026 update moves the date to February 2027.",
+      "significance": "Marked the replacement of a feature that dated back to Power BI for Office 365 with generative AI.",
+      "sourceIds": ["mc-q-and-a-retirement-2026", "mwpro-q-and-a-extension-2026"]
+    },
+    {
+      "sortKey": "2026-09-01",
+      "date": "September 1, 2026 (rollout mid- to late September 2026)",
+      "event": "Microsoft announces general availability of Power BI developer mode and the Power BI Project (PBIP) format, with PBIR for reports and TMDL for semantic models. PBIR becomes the default report format.",
+      "significance": "Completed the move to a code-based, source-controllable definition of Power BI content that began in 2023.",
+      "sourceIds": ["mc-pbip-ga-2026", "mc-pbir-default-2026"]
+    },
+    {
+      "sortKey": "2026-09-28",
+      "date": "September 28, 2026",
+      "event": "At FabCon Europe in Barcelona, Microsoft announces agentic app creation in Power BI Desktop, with apps in Power BI coming to preview for Pro, Premium Per User, and Fabric capacity customers.",
+      "significance": "Extended Power BI from reporting to building data applications that accept input and write back data.",
+      "sourceIds": ["azure-blog-fabcon-barcelona-2026"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-11-17",
+      "date": "November 17-20, 2026",
+      "event": "At Ignite, Microsoft lists custom data app creation in Power BI Desktop as a preview for Pro customers, makes Power BI semantic models generally available in Microsoft Copilot, and previews Fabric IQ connectors for ChatGPT and Claude.",
+      "significance": "Positioned Power BI semantic models as the business layer that AI assistants query.",
+      "sourceIds": ["ms-bookofnews-ignite-2026"]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "Premium Per User launched on April 2, 2021 at $20 per user per month ($10 extra for existing Pro users), when a P1 Premium capacity cost about $5,000 per month.",
+      "confidence": "high",
+      "sourceIds": ["pbi-blog-ppu-ga-2021", "techtarget-ppu-2021"]
+    },
+    {
+      "claim": "From April 1, 2025 Power BI Pro cost $14 (up 40 percent from $10) and Premium Per User $24 (up 20 percent from $20) per user per month. Microsoft called it the first pricing update since launch.",
+      "confidence": "high",
+      "sourceIds": ["pbi-blog-pricing-2024", "theregister-pbi-price-2025"]
+    },
+    {
+      "claim": "Microsoft's reported Power BI reach grew from more than 200,000 organizations (May 2017) to more than 350,000 organizations (November 2024) and more than 425,000 customers (September 2026).",
+      "confidence": "high",
+      "sourceIds": ["pbi-blog-premium-announce-2017", "pbi-blog-pricing-2024", "azure-blog-fabcon-barcelona-2026"]
+    },
+    {
+      "claim": "At general availability in November 2023 Microsoft said 25,000 organizations, including 67 percent of the Fortune 500, used Fabric. By September 2026 it reported more than 40,000 Fabric customers.",
+      "confidence": "high",
+      "sourceIds": ["fabric-blog-fabric-ga-2023", "azure-blog-fabcon-barcelona-2026"]
+    },
+    {
+      "claim": "Microsoft's pages disagree on the P SKU renewal cutoff for customers without an Enterprise Agreement. The March 14, 2024 licensing news post says January 1, 2025, and a later version of the Power BI blog post says February 1, 2025.",
+      "confidence": "medium",
+      "sourceIds": ["mslicensing-psku-retirement-2024", "pbi-blog-psku-retirement-2024"]
+    },
+    {
+      "claim": "Microsoft's datamart retirement dates conflict. A May 2025 Microsoft Learn page gives October 1, 2025 for end of support, and a Power BI blog post gives the first week of November 2025 for loss of access.",
+      "confidence": "medium",
+      "sourceIds": ["mslearn-datamart-upgrade-2025", "pbi-blog-datamart-unify-2025"]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "pbi-blog-premium-announce-2017",
+      "title": "Microsoft accelerates modern BI adoption with Power BI Premium",
+      "url": "https://web.archive.org/web/20251216213028/https://powerbi.microsoft.com/en-us/blog/microsoft-accelerates-modern-bi-adoption-with-power-bi-premium/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2017-05-03",
+      "sourceType": "official",
+      "note": "Fetched archived copy (live blog returns 403). Byline Kamal Hathi, May 3, 2017. States the Premium introduction, Report Server core entitlement, more than 200,000 organizations, Power BI apps, and the June 1 free-tier change."
+    },
+    {
+      "id": "ms-sqlblog-pbirs-2017",
+      "title": "Announcing Power BI Report Server",
+      "url": "https://www.microsoft.com/en-us/sql-server/blog/2017/05/03/announcing-power-bi-report-server/",
+      "publisher": "Microsoft SQL Server Blog",
+      "date": "2017-05-03",
+      "sourceType": "official",
+      "note": "Fetched. Dated May 3, 2017. Describes Premium as capacity-based licensing that includes Report Server, with GA due late Q2 2017."
+    },
+    {
+      "id": "pbi-blog-premium-ga-2017",
+      "title": "Power BI Premium generally available",
+      "url": "https://web.archive.org/web/20251216224349/https://powerbi.microsoft.com/en-us/blog/power-bi-premium-generally-available/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2017-06-12",
+      "sourceType": "official",
+      "note": "Fetched archived copy. Dated June 12, 2017. First paragraph states James Phillips announced Premium GA at the Data Insights Summit. Later paragraphs cover Report Server GA, SA rights, and embedding from $625/month."
+    },
+    {
+      "id": "pbi-blog-ppu-preview-2020",
+      "title": "Power BI Premium per user public preview now available",
+      "url": "https://web.archive.org/web/20260113063925/https://powerbi.microsoft.com/en-us/blog/power-bi-premium-per-user-public-preview-now-available/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2020-11-11",
+      "sourceType": "official",
+      "note": "Fetched archived copy. Byline Christopher Finlan, November 11, 2020. States the PPU public preview and refers to the same-day Premium Gen2 public preview post."
+    },
+    {
+      "id": "pbi-blog-ppu-ga-2021",
+      "title": "Announcing Power BI Premium Per User general availability and autoscale preview for Gen2",
+      "url": "https://web.archive.org/web/20260210041401/https://powerbi.microsoft.com/en-us/blog/announcing-power-bi-premium-per-user-general-availability-and-autoscale-preview-for-gen2/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2021-03-02",
+      "sourceType": "official",
+      "note": "Fetched archived copy. Byline Arun Ulagaratchagan, March 2, 2021. States GA on April 2, 2021 at $20/user/month, $10 add-on for Pro, and $5,000 per P1 node."
+    },
+    {
+      "id": "techtarget-ppu-2021",
+      "title": "Microsoft unveils per-user pricing for Power BI Premium",
+      "url": "https://searchbusinessanalytics.techtarget.com/news/252497291/Microsoft-unveils-per-user-pricing-for-Power-BI-Premium",
+      "publisher": "TechTarget",
+      "date": "2021-03-04",
+      "sourceType": "press",
+      "note": "Fetched. Dated March 4, 2021. Confirms the April 2 start at $20/user/month, the $10 Pro add-on, and $4,995 per capacity per month."
+    },
+    {
+      "id": "pbi-blog-gen2-ga-2021",
+      "title": "General Availability of next-gen Premium Platform",
+      "url": "https://web.archive.org/web/20260120144128/https://powerbi.microsoft.com/en-us/blog/general-availability-of-next-gen-premium-platform/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2021-10-04",
+      "sourceType": "official",
+      "note": "Fetched archived copy. Byline David Magar, October 4, 2021. States GA after a year in preview and Autoscale charges from November 4, 2021. Microsoft's release plan lists September 30, 2021, so this post's date was used."
+    },
+    {
+      "id": "pbi-blog-datamart-preview-2022",
+      "title": "Announcing public preview of datamart in Power BI",
+      "url": "https://web.archive.org/web/20251213192012/https://powerbi.microsoft.com/en-us/blog/announcing-public-preview-of-datamart-in-power-bi/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2022-05-24",
+      "sourceType": "official",
+      "note": "Fetched archived copy. Byline Priya Sathy, May 24, 2022. First paragraph states the preview announcement, Premium inclusion, and the 100GB limit."
+    },
+    {
+      "id": "mslearn-datamart-upgrade-2025",
+      "title": "How to upgrade a Power BI Datamart to a Warehouse",
+      "url": "https://web.archive.org/web/20250712172905/https://learn.microsoft.com/en-us/fabric/data-warehouse/datamart-upgrade-to-warehouse",
+      "publisher": "Microsoft Learn",
+      "date": "2025-05-19",
+      "sourceType": "official",
+      "note": "Fetched archived copy (the live URL redirects to a general warehouse page). ms.date 2025-05-19. States creation redirects from June 1, 2025 and end of support from October 1, 2025."
+    },
+    {
+      "id": "pbi-blog-datamart-unify-2025",
+      "title": "Unify Datamart with Fabric Data Warehouse!",
+      "url": "https://web.archive.org/web/20251213193802/https://powerbi.microsoft.com/en-us/blog/unify-datamart-with-fabric-data-warehouse/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2025-05-07",
+      "sourceType": "official",
+      "note": "Fetched archived copy. Dated May 7, 2025. States datamarts would not be accessible from the first week of November 2025, which conflicts with the Learn page's October 1 date."
+    },
+    {
+      "id": "azure-blog-fabric-preview-2023",
+      "title": "Introducing Microsoft Fabric: The data platform for the era of AI",
+      "url": "https://azure.microsoft.com/en-us/blog/introducing-microsoft-fabric-data-analytics-for-the-era-of-ai/",
+      "publisher": "Microsoft Azure Blog",
+      "date": "2023-05-23",
+      "sourceType": "official",
+      "note": "Fetched. Byline Arun Ulag, May 23, 2023. Opening paragraph unveils Fabric as integrating Data Factory, Synapse and Power BI. Workloads are listed as preview, and OneLake is described."
+    },
+    {
+      "id": "pbi-blog-devmode-preview-2023",
+      "title": "Deep dive into Power BI Desktop Developer Mode (Preview)",
+      "url": "https://web.archive.org/web/20260215051525/https://powerbi.microsoft.com/en-us/blog/deep-dive-into-power-bi-desktop-developer-mode-preview/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2023-06-15",
+      "sourceType": "official",
+      "note": "Fetched archived copy. Byline Rui Romano, June 15, 2023. States the public preview and PBIP as the first feature, with source control and CI/CD uses."
+    },
+    {
+      "id": "fabric-blog-fabric-ga-2023",
+      "title": "Prepare your data for AI innovation with Microsoft Fabric—now generally available",
+      "url": "https://www.microsoft.com/en-us/microsoft-fabric/blog/2023/11/15/prepare-your-data-for-ai-innovation-with-microsoft-fabric-now-generally-available/",
+      "publisher": "Microsoft Fabric Blog",
+      "date": "2023-11-15",
+      "sourceType": "official",
+      "note": "Fetched. Dated November 15, 2023. States Fabric GA, 25,000 organizations and 67% of the Fortune 500, Direct Lake GA, and Copilot in Fabric preview for P1/F64 and larger."
+    },
+    {
+      "id": "pbi-blog-fabric-copilot-2023",
+      "title": "Empower Power BI users with Microsoft Fabric and Copilot",
+      "url": "https://web.archive.org/web/20260215085239/https://powerbi.microsoft.com/en-us/blog/empower-power-bi-users-with-microsoft-fabric-and-copilot/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2023-11-15",
+      "sourceType": "official",
+      "note": "Fetched archived copy. Dated November 15, 2023. Announces the public preview of Copilot for Power BI (report page creation, Narrative with Copilot visual) and the P1/F64 rollout by end of March 2024."
+    },
+    {
+      "id": "techtarget-fabric-ga-2023",
+      "title": "Microsoft launches Fabric, adds Copilot for the new platform",
+      "url": "https://www.techtarget.com/searchbusinessanalytics/news/366559533/Microsoft-launches-Fabric-adds-Copilot-for-the-new-platform",
+      "publisher": "TechTarget",
+      "date": "2023-11-15",
+      "sourceType": "press",
+      "note": "Fetched. Dated November 15, 2023. States that Fabric was generally available, revealed at Ignite in Seattle, and combined Power BI, Data Factory and Synapse."
+    },
+    {
+      "id": "mslicensing-psku-retirement-2024",
+      "title": "Important update to Power BI Premium licensing",
+      "url": "https://www.microsoft.com/en-us/licensing/news/power-bi-premium-sku-retirement",
+      "publisher": "Microsoft Licensing Resources",
+      "date": "2024-03-14",
+      "sourceType": "official",
+      "note": "Fetched. Dated March 14, 2024. States P SKUs leave the purchase flow on July 1, 2024 and gives January 1, 2025 as the non-EA renewal cutoff."
+    },
+    {
+      "id": "pbi-blog-psku-retirement-2024",
+      "title": "Important update coming to Power BI Premium licensing",
+      "url": "https://web.archive.org/web/20250118013426/https://powerbi.microsoft.com/en-us/blog/important-update-coming-to-power-bi-premium-licensing/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2024-03-14",
+      "sourceType": "official",
+      "note": "Fetched January 2025 archived copy (earliest capture March 14, 2024). Byline Kim Manis. This revised text gives February 1, 2025 as the renewal cutoff and calls Fabric a superset of Premium. It also says Pro/PPU are unaffected and Report Server comes with F64+ reserved instances."
+    },
+    {
+      "id": "pbi-blog-grace-period-2025",
+      "title": "Grace period for transitioning from Power BI Premium to Microsoft Fabric",
+      "url": "https://web.archive.org/web/20260124051624/https://powerbi.microsoft.com/en-us/blog/grace-period-for-transitioning-from-power-bi-premium-to-microsoft-fabric/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2025-03-27",
+      "sourceType": "official",
+      "note": "Fetched archived copy. Byline Kim Manis, March 27, 2025 (updated May 20, 2025). States the 90-day data access window and 30 days of free Premium capacity after a P SKU ends."
+    },
+    {
+      "id": "theregister-fabric-migration-2024",
+      "title": "Microsoft Power BI users warned over Fabric migration pace",
+      "url": "https://www.theregister.com/2024/05/21/microsoft_power_bi_users_warned/",
+      "publisher": "The Register",
+      "date": "2024-05-21",
+      "sourceType": "press",
+      "note": "Fetched. Dated May 21, 2024. Quotes Directions on Microsoft analyst Andrew Snodgrass naming datamarts and Desktop developer mode among features at risk."
+    },
+    {
+      "id": "pbi-blog-pricing-2024",
+      "title": "Important update to Microsoft Power BI pricing",
+      "url": "https://web.archive.org/web/20260110000747/https://powerbi.microsoft.com/en-us/blog/important-update-to-microsoft-power-bi-pricing/",
+      "publisher": "Microsoft Power BI Blog",
+      "date": "2024-11-12",
+      "sourceType": "official",
+      "note": "Fetched archived copy. Byline Kim Manis, CVP of Product, Microsoft Fabric & Power BI, November 12, 2024. States $14 Pro and $24 PPU from April 1, 2025, the first pricing update since launch, and 350,000+ organizations."
+    },
+    {
+      "id": "theregister-pbi-price-2025",
+      "title": "Microsoft ups the price for Power BI Pro by 40 percent",
+      "url": "https://www.theregister.com/2025/04/02/microsoft_power_bi_hikes/",
+      "publisher": "The Register",
+      "date": "2025-04-02",
+      "sourceType": "press",
+      "note": "Fetched. Dated April 2, 2025. States announcement on November 12, 2024, effective April 1, 2025, Pro $10 to $14 (40%), PPU $20 to $24 (20%), and that E5 annual subscriptions were unaffected."
+    },
+    {
+      "id": "fabric-blog-copilot-f2-2025",
+      "title": "Copilot and AI Capabilities will be accessible to all paid SKUs in Microsoft Fabric",
+      "url": "https://web.archive.org/web/20260117101507/https://blog.fabric.microsoft.com/en-US/blog/copilot-and-ai-capabilities-now-accessible-to-all-paid-skus-in-microsoft-fabric/",
+      "publisher": "Microsoft Fabric Updates Blog",
+      "date": "2025-03-31",
+      "sourceType": "official",
+      "note": "Fetched archived copy (live blog returns 403). datePublished 2025-03-31. States removal of the F64 requirement, with F2 and above getting Copilot on April 30."
+    },
+    {
+      "id": "fabric-blog-fabcon-2024",
+      "title": "Announcements from the Microsoft Fabric Community Conference",
+      "url": "https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/03/26/announcements-from-the-microsoft-fabric-community-conference/",
+      "publisher": "Microsoft Fabric Blog",
+      "date": "2024-03-26",
+      "sourceType": "official",
+      "note": "Fetched. Dated March 26, 2024. Opening paragraph places the conference in Las Vegas that week with more than 130 sessions, and later paragraphs list Power BI announcements."
+    },
+    {
+      "id": "mc-pbir-default-2026",
+      "title": "MC1215073 - Power BI Report metadata defaults to Power BI Enhanced Report format (PBIR)",
+      "url": "https://mc.merill.net/message/MC1215073",
+      "publisher": "Microsoft 365 Message Center Archive",
+      "date": "2026-01-08",
+      "sourceType": "primary-archive",
+      "note": "Fetched archive of Microsoft's message-center notice, published January 8, 2026. States the January 25, 2026 service default, the March 2026 Desktop default, and that PBIR was still in preview."
+    },
+    {
+      "id": "mc-pbip-ga-2026",
+      "title": "MC1465770 - General Availability of Power BI developer mode",
+      "url": "https://mc.merill.net/message/MC1465770",
+      "publisher": "Microsoft 365 Message Center Archive",
+      "date": "2026-09-01",
+      "sourceType": "primary-archive",
+      "note": "Fetched archive of Microsoft's notice, published September 1, 2026. States GA of developer mode and PBIP (PBIR and TMDL), PBIR as default, PBIX remaining primary, and a mid- to late-September 2026 rollout."
+    },
+    {
+      "id": "mc-q-and-a-retirement-2026",
+      "title": "MC1218421 - Retirement of Power BI Q&A",
+      "url": "https://mc.merill.net/message/MC1218421",
+      "publisher": "Microsoft 365 Message Center Archive",
+      "date": "2026-01-16",
+      "sourceType": "primary-archive",
+      "note": "Fetched archive of Microsoft's notice, published January 16, 2026. States Q&A retires by end of December 2026 and users should move to Power BI Copilot."
+    },
+    {
+      "id": "mwpro-q-and-a-extension-2026",
+      "title": "Power BI Q&A retirement reminder: February 2027 timeline update",
+      "url": "https://mwpro.co.uk/blog/2026/09/10/power-bi-qa-retirement-reminder-february-2027-timeline-update/",
+      "publisher": "Modern Workspace Pro",
+      "date": "2026-09-10",
+      "sourceType": "community",
+      "note": "Fetched. Dated September 10, 2026, and syndicates the Power BI Updates Blog text. States the retirement moved from December 2026 to February 2027. The original Microsoft post was not reachable, so this is used for the extension only."
+    },
+    {
+      "id": "pbi-blog-march-2026-summary",
+      "title": "Power BI March 2026 Feature Summary",
+      "url": "https://web.archive.org/web/20260612215933/https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-March-2026-Feature-Summary/ba-p/5173928",
+      "publisher": "Microsoft Power BI Updates Blog",
+      "date": "2026-03-18",
+      "sourceType": "official",
+      "note": "Fetched archived copy (live site returns 403). Post date 03-18-2026. Opens by welcoming readers to FabCon Atlanta and lists translytical task flows as generally available."
+    },
+    {
+      "id": "azure-blog-fabcon-barcelona-2026",
+      "title": "FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and agents",
+      "url": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
+      "publisher": "Microsoft Azure Blog",
+      "date": "2026-09-28",
+      "sourceType": "official",
+      "note": "Fetched. Page dated September 28 (metadata 2026-09-29 06:30 UTC). States agentic app creation in Power BI Desktop, preview for Pro/PPU/Fabric customers with 1 GB Fabric Database per app, 425,000+ Power BI customers, and 40,000+ Fabric customers."
+    },
+    {
+      "id": "ms-bookofnews-ignite-2026",
+      "title": "Microsoft Ignite 2026 | Book of News",
+      "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+      "publisher": "Microsoft",
+      "date": "2026-11-17",
+      "sourceType": "official",
+      "note": "Fetched. Header gives November 17-20, 2026, San Francisco. Sections state custom data app creation in preview for Power BI Pro, semantic models in Copilot generally available, and Fabric IQ connectors for ChatGPT and Claude in preview."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "summary",
+      "original": "Power BI thus became the analytics pillar of the Power Platform while retaining its own brand, pricing, and product cadence.",
+      "corrected": "Power BI thus became the analytics pillar of the Power Platform while retaining its own brand and product cadence. (A new paragraph follows on Premium, PPU, Fabric, the P SKU retirement, the 2025 price rise, and 2026 developments.)",
+      "reason": "Stale as of November 2026. Power BI capacity pricing was folded into Microsoft Fabric F SKUs after the March 14, 2024 P SKU retirement (Microsoft Licensing news; Power BI blog), so Power BI no longer had wholly separate pricing. The lead also stopped in 2019."
+    }
+  ]
+}

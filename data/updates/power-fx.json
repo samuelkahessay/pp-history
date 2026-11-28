@@ -1,0 +1,420 @@
+{
+  "stream": 5,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "Power Fx thus represents both a rebranding of long-standing canvas-app technology and a genuine strategic pivot toward a single, open language for the whole Power Platform. [techcrunch-2021][ms-blog-opensource][mslearn-overview]",
+      "replace": "Power Fx thus represents both a rebranding of long-standing canvas-app technology and a genuine strategic pivot toward a single, open language for the whole Power Platform. [techcrunch-2021][ms-blog-opensource][mslearn-overview]\n\nBetween 2022 and 2026 the language spread across more of the platform and gained features such as named formulas, user-defined functions and user-defined types. Power Fx became generally available in model-driven app commanding in June 2022 and in Power Virtual Agents (later Copilot Studio) in May 2023, entered Dataverse server-side logic through low-code plug-ins (public preview October 2023, later renamed functions), and reached general availability in Power Automate for desktop in November 2024 [ms-modern-commanding-ga-2022][mslearn-pva-power-fx-2023][ms-lowcode-plugins-preview-2023][mslearn-pad-power-fx-2024]. Microsoft declared the open-source language definition stable as Power Fx 1.0 in September 2023 [ms-power-fx-1-0-2023]. In Power Apps, named formulas (2022) were followed by user-defined functions, generally available on September 2, 2025, and user-defined types, generally available on May 13, 2026 [ms-named-formulas-2022][ms-udf-ga-2025][ms-udt-ga-2026]. AI assistance came in parallel: GPT-3-generated formulas were announced at Build 2021 and Copilot formula features in 2024, but Microsoft announced in October 2026 that the Copilot features for creating and editing formulas in canvas apps would be retired on December 11, 2026 [ms-gpt3-power-fx-2021][ms-copilot-power-fx-2024][mc-merill-formula-assist-retire-2026]."
+    },
+    {
+      "target": "timeline:2024-04-01:Copilot-related capabilities for Power F",
+      "find": "Copilot-related capabilities for Power Fx (formula explanation and natural-language-to-Power Fx generation) are introduced/associated with the language.",
+      "replace": "Microsoft makes Copilot formula explanation for Power Fx generally available in English and releases generation of formulas from natural-language comments as a preview."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Language evolution in Power Apps (2022–2026)",
+      "body": "After the 2021 naming, many new language features appeared first in Power Apps canvas apps, usually behind experimental switches that moved to preview and then general availability [ms-preview-features-ga-2024]. Formula-level error handling, with IfError, IsError, Error and App.OnError, moved from experimental to preview in Power Apps Studio version 3.22082 in August 2022 [ms-error-handling-preview-2022]. In September 2022 Microsoft released ParseJSON experimentally, converting JSON text into an \"untyped object\" that had to be cast explicitly to a Power Fx type, and introduced named formulas, modelled on Excel's Name Manager, as an experimental feature in version 3.22091 [ms-parsejson-2022][ms-named-formulas-2022]. A June 24, 2024 post by Greg Lindhorst listed formula-level error management among long-running preview features that had reached general availability [ms-preview-features-ga-2024].\n\nOn September 6, 2023 Greg Lindhorst announced Power Fx 1.0, describing it as the general availability release of open-source Power Fx: \"the language definition is now stable and breaking changes will be managed and communicated.\" Version 1.0 bundled many small semantic changes, such as Sin of an uninitialized variable returning 0 instead of Blank, consistent with Excel, and made Decimal the default numeric type; Microsoft said new Power Apps would be created on 1.0 while existing apps kept the older semantics, so that \"No apps will break\" [ms-power-fx-1-0-2023]. The Microsoft.PowerFx.Core package 1.0.0 had been published on NuGet on August 30, 2023 [nuget-powerfx-core].\n\nUser-defined functions (UDFs) took about twenty months to reach general availability. They appeared as an experimental feature in Power Apps version 3.24013 (preview January 16, 2024), defined alongside named formulas in App.Formulas [mslearn-powerapps-3-24013]. A January 16, 2025 update let UDFs include side-effecting behavior functions and introduced user-defined types (UDTs) on the same experimental track [ms-udf-udt-ecp-forward-2025]. On June 18, 2025 Microsoft moved UDFs to preview, declared enhanced component properties generally available, and renamed UntypedObject to Dynamic, which it said was \"a name change only\" [ms-ecp-udf-dynamic-2025]. UDFs reached general availability with version 2508.3 on September 2, 2025, and UDTs, which let UDFs accept and return records and tables, followed on May 13, 2026, enabled by default for new apps from Power Apps Studio version 3.26044 [ms-udf-ga-2025][ms-udt-ga-2026][ms-feature-update-may-2026]. In October 2026 a Dataverse.Unmask function for revealing masked Dataverse values entered preview [ms-feature-update-nov-2026]."
+    },
+    {
+      "heading": "Spreading across the platform (2022–2026)",
+      "body": "The March 2021 announcement had said that over the next 24 months Microsoft would \"extend Power Fx as a singular consistent language across the breadth of Power Platform\" [ms-blog-intro]. In model-driven apps, modern commanding, in which command-bar visibility and actions are written in Power Fx, reached general availability on June 2, 2022 [ms-modern-commanding-ga-2022]. Dataverse formula columns, calculated columns defined in Power Fx, entered preview on July 18, 2022 [ms-formula-columns-preview-2022].\n\nIn conversational AI, Power Fx expressions in the Power Virtual Agents authoring canvas entered public preview on November 15, 2022 and reached general availability on May 31, 2023, according to Microsoft's release plan [mslearn-pva-power-fx-2023]. After Power Virtual Agents became Copilot Studio, Power Fx remained the expression language for setting variables, writing conditions and manipulating data in agent topics; Microsoft Learn documentation updated in 2026 describes formulas that reference topic, global, system and environment variables [mslearn-copilot-studio-power-fx].\n\nServer-side logic followed. Microsoft launched Dataverse low-code plug-ins, written in Power Fx and stored in Dataverse, as an experimental preview at Build 2023 and moved them to public preview on October 10, 2023, claiming that \"a single line of Power Fx can do the same as 50 lines of C#\" [ms-lowcode-plugins-preview-2023]. Instant low-code plug-ins were later renamed \"functions\"; Microsoft Learn documentation dated February 2025 still labelled Dataverse functions a preview feature [mslearn-dataverse-functions]. In Power Automate, Power Fx debuted in desktop flows in the December 2023 release of Power Automate for desktop; the release plan records public preview on December 18, 2023 and general availability on November 12, 2024 [ms-pad-power-fx-2024][mslearn-pad-power-fx-2024]. Power Pages added Power Fx for authoring dynamic content in its design studio as a preview in June 2024 [ms-power-pages-power-fx-2024]."
+    },
+    {
+      "heading": "Power Fx and generative AI (2021–2026)",
+      "body": "Power Fx was the target of Microsoft's first product features built on OpenAI's GPT-3. At Build on May 25, 2021 Microsoft announced that Power Apps users would be able to describe a goal in plain language and receive a suggested Power Fx formula, such as a Filter expression for products whose names start with \"Kids\"; the features were to be available in preview, in English, in North America by the end of June 2021 [ms-gpt3-power-fx-2021].\n\nThe Copilot era brought further formula assistance. On April 29, 2024 Microsoft made Copilot's explanation of formulas generally available in English, released generation of Power Fx from natural-language comments (typed after //) as a preview, and folded Power Apps Ideas into an inline Copilot experience that remained in preview [ms-copilot-power-fx-2024].\n\nMicrosoft later withdrew part of that assistance. A Message Center notice published on October 31, 2026 stated that the Copilot feature to create and edit Power Fx formulas and the Power Apps Ideas formula assistance in canvas apps would be retired on December 11, 2026; existing formulas in published apps would not be affected, and the notice named no replacement [mc-merill-formula-assist-retire-2026]. Earlier in 2026, Microsoft's May feature update had described a Canvas Authoring MCP Server through which external AI coding agents, such as GitHub Copilot and Claude Code, could create controls and set formulas in canvas apps [ms-feature-update-may-2026]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2021-05-25",
+      "date": "May 25, 2021",
+      "event": "At Build 2021 Microsoft announces GPT-3-powered features in Power Apps that turn plain-language requests into suggested Power Fx formulas, with an English preview in North America due by the end of June 2021.",
+      "significance": "Microsoft described these as its first product features powered by GPT-3.",
+      "sourceIds": ["ms-gpt3-power-fx-2021"]
+    },
+    {
+      "sortKey": "2022-06-02",
+      "date": "June 2, 2022",
+      "event": "Modern commanding with Power Fx reaches general availability in model-driven apps, letting makers define command-bar visibility and actions in Power Fx.",
+      "significance": "Brought generally available Power Fx authoring to model-driven apps, a step toward the 2021 pledge to extend the language across the platform.",
+      "sourceIds": ["ms-modern-commanding-ga-2022"]
+    },
+    {
+      "sortKey": "2022-09-16",
+      "date": "September 16, 2022",
+      "event": "Microsoft introduces named formulas in Power Apps as an experimental feature (version 3.22091), days after the experimental release of ParseJSON.",
+      "significance": "Named formulas became the base on which user-defined functions were later built.",
+      "sourceIds": ["ms-named-formulas-2022", "ms-parsejson-2022"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2023-05-31",
+      "date": "May 31, 2023",
+      "event": "Power Fx expressions in the Power Virtual Agents authoring canvas reach general availability, after a public preview that began November 15, 2022.",
+      "significance": "Carried Power Fx into conversational AI; it remained the expression language of Copilot Studio topics.",
+      "sourceIds": ["mslearn-pva-power-fx-2023"]
+    },
+    {
+      "sortKey": "2023-09-06",
+      "date": "September 6, 2023",
+      "event": "Microsoft announces Power Fx 1.0, the general availability release of open-source Power Fx, with a stable language definition and Decimal as the default numeric type.",
+      "significance": "Committed Microsoft to managed, communicated breaking changes; new Power Apps would use 1.0 semantics while existing apps kept the old ones.",
+      "sourceIds": ["ms-power-fx-1-0-2023", "nuget-powerfx-core"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2023-10-10",
+      "date": "October 10, 2023",
+      "event": "Dataverse low-code plug-ins, server-side logic written in Power Fx, move to public preview after an experimental preview at Build 2023.",
+      "significance": "Took Power Fx from the client to the server; instant low-code plug-ins were later renamed Dataverse functions.",
+      "sourceIds": ["ms-lowcode-plugins-preview-2023", "mslearn-dataverse-functions"]
+    },
+    {
+      "sortKey": "2024-01-16",
+      "date": "January 16, 2024",
+      "event": "Experimental user-defined functions appear in Power Apps version 3.24013, defined alongside named formulas in App.Formulas.",
+      "significance": "Let makers write reusable, parameterized functions directly in formulas, instead of through canvas components.",
+      "sourceIds": ["mslearn-powerapps-3-24013"]
+    },
+    {
+      "sortKey": "2024-06-24",
+      "date": "June 24, 2024",
+      "event": "Microsoft lists formula-level error management, the new analysis engine and other long-running canvas preview features as generally available.",
+      "significance": "Closed out error handling (IfError, Error, App.OnError), which had been in preview since August 2022.",
+      "sourceIds": ["ms-preview-features-ga-2024", "ms-error-handling-preview-2022"]
+    },
+    {
+      "sortKey": "2024-11-12",
+      "date": "November 12, 2024",
+      "event": "Power Fx in Power Automate for desktop flows reaches general availability, after a public preview from December 18, 2023.",
+      "significance": "Brought Power Fx to robotic process automation in Power Automate.",
+      "sourceIds": ["mslearn-pad-power-fx-2024", "ms-pad-power-fx-2024"]
+    },
+    {
+      "sortKey": "2025-06-18",
+      "date": "June 18, 2025",
+      "event": "Microsoft moves user-defined functions to preview, makes enhanced component properties generally available, and renames UntypedObject to Dynamic.",
+      "significance": "Microsoft said UDFs had entered the last stage before general availability; it described the rename as a name change only, with no change in semantics.",
+      "sourceIds": ["ms-ecp-udf-dynamic-2025"]
+    },
+    {
+      "sortKey": "2025-09-02",
+      "date": "September 2, 2025",
+      "event": "User-defined functions in Power Apps canvas apps reach general availability with Studio version 2508.3.",
+      "significance": "Gave Power Fx reusable, parameterized functions for production apps, about twenty months after the experimental release.",
+      "sourceIds": ["ms-udf-ga-2025"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-05-13",
+      "date": "May 13, 2026",
+      "event": "User-defined types reach general availability and are enabled by default for new apps from Power Apps Studio version 3.26044.",
+      "significance": "Let user-defined functions accept and return records and tables, completing the trio of enhanced component properties, UDFs and UDTs.",
+      "sourceIds": ["ms-udt-ga-2026", "ms-feature-update-may-2026"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-10-31",
+      "date": "October 31, 2026",
+      "event": "Message Center notice MC1532421 announces that the Copilot feature to create and edit Power Fx formulas and Power Apps Ideas formula assistance in canvas apps will be retired on December 11, 2026.",
+      "significance": "Withdraws Copilot formula creation and editing and Power Apps Ideas formula assistance from canvas app authoring; the notice said existing formulas in published apps would not be affected.",
+      "sourceIds": ["mc-merill-formula-assist-retire-2026"]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "Power Fx 1.0 was announced on September 6, 2023 as the general availability release of open-source Power Fx; the Microsoft.PowerFx.Core 1.0.0 package had appeared on NuGet on August 30, 2023.",
+      "confidence": "high",
+      "sourceIds": ["ms-power-fx-1-0-2023", "nuget-powerfx-core"]
+    },
+    {
+      "claim": "As of November 2026 the latest stable Microsoft.PowerFx.Core package on NuGet was version 1.8.1, published February 9, 2026, with about 2.3 million total downloads under the MIT license.",
+      "confidence": "high",
+      "sourceIds": ["nuget-powerfx-core"]
+    },
+    {
+      "claim": "User-defined functions went from experimental (Power Apps version 3.24013, preview January 16, 2024) to general availability (version 2508.3, September 2, 2025); user-defined types reached general availability on May 13, 2026, enabled by default for new apps from version 3.26044.",
+      "confidence": "high",
+      "sourceIds": ["mslearn-powerapps-3-24013", "ms-udf-ga-2025", "ms-udt-ga-2026"]
+    },
+    {
+      "claim": "In June 2025 Microsoft renamed the UntypedObject type to Dynamic, describing it as \"a name change only\" with no change in semantics.",
+      "confidence": "high",
+      "sourceIds": ["ms-ecp-udf-dynamic-2025"]
+    },
+    {
+      "claim": "Power Fx reached general availability in Power Virtual Agents topics on May 31, 2023 and in Power Automate for desktop flows on November 12, 2024, per Microsoft's release plans.",
+      "confidence": "high",
+      "sourceIds": ["mslearn-pva-power-fx-2023", "mslearn-pad-power-fx-2024"]
+    },
+    {
+      "claim": "Microsoft said when moving Dataverse low-code plug-ins to public preview in October 2023 that \"a single line of Power Fx can do the same as 50 lines of C#.\"",
+      "confidence": "high",
+      "sourceIds": ["ms-lowcode-plugins-preview-2023"]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "ms-gpt3-power-fx-2021",
+      "title": "From conversation to code: Microsoft introduces its first product features powered by GPT-3",
+      "url": "https://news.microsoft.com/source/features/ai/from-conversation-to-code-microsoft-introduces-its-first-product-features-powered-by-gpt-3/",
+      "author": "Jennifer Langston",
+      "publisher": "Microsoft Source",
+      "date": "2021-05-25",
+      "sourceType": "official",
+      "note": "Fetched; dated May 25, 2021; states GPT-3 will be integrated in Power Apps to produce Power Fx formulas, gives the 'Kids' Filter example, and English preview in North America by the end of June."
+    },
+    {
+      "id": "ms-modern-commanding-ga-2022",
+      "title": "Announcing the general availability of Power Apps modern commanding",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/announcing-the-general-availability-of-power-apps-modern-commanding/",
+      "author": "Casey Burke",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2022-06-02",
+      "sourceType": "official",
+      "note": "Fetched; dated June 2, 2022; states \"modern commanding with Power Fx is now generally available (GA).\""
+    },
+    {
+      "id": "ms-formula-columns-preview-2022",
+      "title": "Boost maker productivity inside Dataverse using formula columns!",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/boost-maker-productivity-inside-dataverse-using-formula-columns/",
+      "author": "Divya Kamath",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2022-07-18",
+      "sourceType": "official",
+      "note": "Fetched; dated July 18, 2022; announces the preview of formula columns in Dataverse."
+    },
+    {
+      "id": "ms-error-handling-preview-2022",
+      "title": "Power Fx: Error handling graduates to preview",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/power-fx-error-handling-graduates-to-preview/",
+      "author": "Greg Lindhorst",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2022-08-15",
+      "sourceType": "official",
+      "note": "Fetched; dated August 15, 2022; formula-level error handling moved from experimental to preview in version 3.22082; lists IfError, IsError, Error, App.OnError."
+    },
+    {
+      "id": "ms-parsejson-2022",
+      "title": "Power Fx: Introducing ParseJSON",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/power-fx-introducing-parsejson/",
+      "author": "Joris de Gruyter",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2022-09-12",
+      "sourceType": "official",
+      "note": "Fetched; dated September 12, 2022; experimental ParseJSON returning untyped objects that must be cast explicitly."
+    },
+    {
+      "id": "ms-named-formulas-2022",
+      "title": "Power Fx: Introducing Named Formulas",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/power-fx-introducing-named-formulas/",
+      "author": "Greg Lindhorst",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2022-09-16",
+      "sourceType": "official",
+      "note": "Fetched; dated September 16, 2022; \"Named formulas are an experimental feature in version 3.22091.\""
+    },
+    {
+      "id": "mslearn-pva-power-fx-2023",
+      "title": "Use Power Fx expressions in authoring canvas",
+      "url": "https://learn.microsoft.com/en-us/previous-versions/power-platform/release-plan/2023wave1/power-virtual-agents/use-power-fx-expressions-authoring-canvas",
+      "publisher": "Microsoft Learn (Power Platform 2023 release wave 1 plan, archived)",
+      "date": "2023-06-19",
+      "sourceType": "official",
+      "note": "Fetched; archived release-plan page shows public preview Nov 15, 2022 and general availability May 31, 2023."
+    },
+    {
+      "id": "mslearn-copilot-studio-power-fx",
+      "title": "Create expressions using Power Fx - Microsoft Copilot Studio",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-power-fx",
+      "publisher": "Microsoft Learn",
+      "date": "2026-01-29",
+      "sourceType": "official",
+      "note": "Fetched; ms.date 2026-01-29, updated August 2026; documents Power Fx for setting variables and conditions with System., Global., Topic. and Environment. prefixes."
+    },
+    {
+      "id": "ms-power-fx-1-0-2023",
+      "title": "Leverage Power Fx 1.0",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/leverage-power-fx-1-0/",
+      "author": "Greg Lindhorst",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2023-09-06",
+      "sourceType": "official",
+      "note": "Fetched; dated September 6, 2023 (also confirmed through the blog's WordPress API); quotes on stable definition, Decimal default, and \"No apps will break.\""
+    },
+    {
+      "id": "nuget-powerfx-core",
+      "title": "Microsoft.PowerFx.Core",
+      "url": "https://www.nuget.org/packages/Microsoft.PowerFx.Core",
+      "publisher": "NuGet Gallery",
+      "date": "2026-02-09",
+      "sourceType": "primary-archive",
+      "note": "Fetched November 28, 2026; latest stable 1.8.1 updated 2/9/2026, about 2.3M total downloads, MIT license, 1.0.0 released 8/30/2023; cross-checked against the NuGet registration API."
+    },
+    {
+      "id": "ms-lowcode-plugins-preview-2023",
+      "title": "Dataverse Low Code Plug-ins now in public preview",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/dataverse-low-code-plug-ins-now-in-public-preview/",
+      "author": "Divya Kamath",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2023-10-10",
+      "sourceType": "official",
+      "note": "Fetched; dated October 10, 2023; experimental preview at Build earlier in 2023, public preview announced, \"50 lines of C#\" quote, connectors from November 2023."
+    },
+    {
+      "id": "mslearn-dataverse-functions",
+      "title": "Functions in Microsoft Dataverse - Power Apps",
+      "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/functions-overview",
+      "publisher": "Microsoft Learn",
+      "date": "2025-02-03",
+      "sourceType": "official",
+      "note": "Fetched; ms.date 2025-02-03; describes functions \"(formerly known as instant low-code plug-ins)\" written in Power Fx and marks them \"a preview feature.\""
+    },
+    {
+      "id": "mslearn-powerapps-3-24013",
+      "title": "Power Apps version 24013 - Release Notes",
+      "url": "https://learn.microsoft.com/en-us/power-platform/released-versions/powerapps-studio-players/3.24013",
+      "publisher": "Microsoft Learn",
+      "date": "2024-01-18",
+      "sourceType": "official",
+      "note": "Fetched; preview date Jan 16, 2024, worldwide rollout Feb 06, 2024; lists experimental User Defined Functions defined alongside named formulas in App.Formulas."
+    },
+    {
+      "id": "ms-copilot-power-fx-2024",
+      "title": "Introducing new Copilot features for Power Fx",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/introducing-the-new-copilot-features-for-power-fx/",
+      "author": "Warren Bryant",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-04-29",
+      "sourceType": "official",
+      "note": "Fetched; dated April 29, 2024; formula explanation released to GA in English only, comment-to-formula generation in preview, inline Copilot formerly Power Apps Ideas still in preview."
+    },
+    {
+      "id": "ms-preview-features-ga-2024",
+      "title": "GA of many long time Preview features",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/ga-of-many-long-time-preview-features/",
+      "author": "Greg Lindhorst",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-06-24",
+      "sourceType": "official",
+      "note": "Fetched; dated June 24, 2024; lists formula-level error management and the new analysis engine among features at GA; re-fetched November 28, 2026: article:published_time 2024-06-24, and it defines the Experimental, Preview, New and Retired feature stages."
+    },
+    {
+      "id": "ms-pad-power-fx-2024",
+      "title": "Introducing Power Fx in desktop flows: Empowering Makers with low-code capabilities",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-automate/introducing-power-fx-in-desktop-flows-empowering-makers-with-low-code-capabilities/",
+      "author": "James Papadimitriou",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-03-14",
+      "sourceType": "official",
+      "note": "Fetched; dated March 14, 2024; says Power Fx debuted for desktop flows in Power Automate for desktop's December release (year inferred as 2023, matching the release plan)."
+    },
+    {
+      "id": "mslearn-pad-power-fx-2024",
+      "title": "Integrate Power Fx with Power Automate for desktop",
+      "url": "https://learn.microsoft.com/en-us/previous-versions/power-platform/release-plan/2024wave2/power-automate/power-fx-integration-power-automate-desktop",
+      "publisher": "Microsoft Learn (Power Platform 2024 release wave 2 plan, archived)",
+      "date": "2025-08-07",
+      "sourceType": "official",
+      "note": "Fetched; archived release-plan page shows public preview Dec 18, 2023 and general availability Nov 12, 2024. A Message Center notice (MC937001, seen in search only) gave November 30, 2024; the release plan date is used."
+    },
+    {
+      "id": "ms-power-pages-power-fx-2024",
+      "title": "Use Power Fx in Power Pages for authoring dynamic content",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/use-power-fx-in-power-pages-for-authoring-dynamic-content/",
+      "author": "Sandeep Dhanrajani",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-06-13",
+      "sourceType": "official",
+      "note": "Fetched; dated June 13, 2024; Power Fx built into the Power Pages design studio, documented as preview."
+    },
+    {
+      "id": "ms-udf-udt-ecp-forward-2025",
+      "title": "User defined functions, user defined types, and enhanced component properties move forward",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/user-defined-functions-user-defined-types-and-enhanced-component-properties-move-forward/",
+      "author": "Greg Lindhorst",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-01-16",
+      "sourceType": "official",
+      "note": "Fetched; dated January 16, 2025; UDFs and UDTs still experimental, behavior functions in UDFs, enhanced component properties moved to preview."
+    },
+    {
+      "id": "ms-ecp-udf-dynamic-2025",
+      "title": "Enhanced Component Properties, User Defined Functions, and UntypedObjects on the move",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/enhanced-component-properties-user-defined-functions-and-untypedobjects-on-the-move/",
+      "author": "Greg Lindhorst",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-06-18",
+      "sourceType": "official",
+      "note": "Fetched; dated June 18, 2025; ECP GA, \"User defined functions (UDF) have entered preview!\", \"We have renamed UntypedObject to Dynamic,\" \"a name change only.\""
+    },
+    {
+      "id": "ms-udf-ga-2025",
+      "title": "Power Apps' User defined functions GA",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/power-apps-user-defined-functions-ga/",
+      "author": "Greg Lindhorst",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-09-02",
+      "sourceType": "official",
+      "note": "Fetched; dated September 2, 2025; UDFs reached GA; version 2508.3 removed the preview switch; UDTs \"still a work in progress.\""
+    },
+    {
+      "id": "ms-udt-ga-2026",
+      "title": "Power Fx: User Defined Types Generally Available",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/power-fx-user-defined-types-generally-available/",
+      "author": "Greg Lindhorst",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-05-13",
+      "sourceType": "official",
+      "note": "Fetched; page shows May 13, year 2026 confirmed by the blog's WordPress listing and a /2026/05/13/ URL alias; UDTs GA, enabled by default for new apps as of Studio version 3.26044."
+    },
+    {
+      "id": "ms-feature-update-may-2026",
+      "title": "What's new in Power Platform: May 2026 feature update",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/05/14/whats-new-in-power-platform-may-2026-feature-update/",
+      "author": "Tiffany Treacy",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-05-14",
+      "sourceType": "official",
+      "note": "Fetched; dated May 14, 2026; lists Power Fx user defined types as generally available as of version 3.26044; re-fetched November 28, 2026: article:published_time 2026-05-14, and the InfoPath migration item says the Canvas Authoring MCP Server lets coding agents such as GitHub Copilot and Claude Code create controls and set properties and formulas."
+    },
+    {
+      "id": "ms-feature-update-nov-2026",
+      "title": "What's new in Power Platform: October/November 2026 feature update",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-october-2026-feature-update/",
+      "author": "Tiffany Treacy",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-11-10",
+      "sourceType": "official",
+      "note": "Fetched; dated November 10, 2026 per the blog listing; describes the Dataverse.Unmask Power Fx function with preview beginning in October."
+    },
+    {
+      "id": "mc-merill-formula-assist-retire-2026",
+      "title": "MC1532421 - Power Apps - Formula assistance features in canvas apps are being retired",
+      "url": "https://mc.merill.net/message/MC1532421",
+      "publisher": "Microsoft 365 Message Center (mirror at mc.merill.net)",
+      "date": "2026-10-31",
+      "sourceType": "primary-archive",
+      "note": "Fetched; mirror of the Message Center notice, published Oct 31, 2026; retirement December 11, 2026 of the Copilot feature to create and edit Power Fx formulas and Power Apps Ideas formula assistance; existing formulas unaffected; no replacement named."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "timeline 2024-04-01 (Copilot capabilities for Power Fx)",
+      "original": "Copilot-related capabilities for Power Fx (formula explanation and natural-language-to-Power Fx generation) are introduced/associated with the language.",
+      "corrected": "April 29, 2024: Microsoft makes Copilot formula explanation for Power Fx generally available in English and releases generation of formulas from natural-language comments as a preview.",
+      "reason": "The event rested only on Wikipedia and was vague, dated only \"2024 (April, per Wikipedia)\". Microsoft's post \"Introducing new Copilot features for Power Fx\" (Warren Bryant, published April 29, 2024 per its article:published_time metadata) gives the exact features and statuses; it is cited in the new section \"Power Fx and generative AI (2021–2026)\" (ms-copilot-power-fx-2024). The event is retimed from 2024-04-01 to April 29, 2024 through retimeTimeline."
+    }
+  ],
+  "retimeTimeline": [
+    {
+      "sortKey": "2024-04-01",
+      "eventStartsWith": "Microsoft makes Copilot formula explanation for Power Fx",
+      "newSortKey": "2024-04-29",
+      "newDate": "April 29, 2024"
+    }
+  ]
+}

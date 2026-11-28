@@ -1,0 +1,32 @@
+{
+  "stream": 1,
+  "textEdits": [
+    {
+      "target": "significance:2021-07-27:Microsoft announces public preview of Cu",
+      "find": "The custom page runtime later reached GA in December 2022.",
+      "replace": "The custom page runtime reached GA on November 9, 2021, while authoring in the designer stayed in preview."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "timeline:2021-07-27.significance",
+      "original": "The custom page runtime later reached GA in December 2022.",
+      "corrected": "The custom page runtime reached GA on November 9, 2021, while authoring in the designer stayed in preview.",
+      "reason": "Microsoft's 'Custom Page runtime has reached General Availability' post (ms-custom-page-runtime-ga-2021, added in the November 2026 update) dates runtime GA to November 9, 2021; the 2021 wave 1 release plan lists no December 2022 date."
+    }
+  ],
+  "hideFromConsolidated": [
+    {
+      "sortKey": "2025-11-05",
+      "eventStartsWith": "Generative pages, which create"
+    },
+    {
+      "sortKey": "2025-11-18",
+      "eventStartsWith": "At Ignite 2025 Microsoft presents"
+    },
+    {
+      "sortKey": "2026-10-12",
+      "eventStartsWith": "Message Center notice MC1505609"
+    }
+  ]
+}

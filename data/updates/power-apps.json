@@ -1,0 +1,482 @@
+{
+  "stream": 1,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "the custom page runtime reached general availability in December 2022.",
+      "replace": "the custom page runtime reached general availability on November 9, 2021, while authoring in the designers stayed in preview [ms-custom-page-runtime-ga-2021].\n\nFrom 2023 Microsoft rebuilt the maker experience around generative AI. It announced Copilot in Power Apps on March 16, 2023, letting makers build an app and its data by describing it in conversation, and declared the maker Copilot generally available on October 18, 2023 [ms-copilot-powerapps-announce-2023][ms-copilot-powerapps-ga-2023]. Built-in Dataverse offline for canvas apps reached general availability in March 2024 [ms-canvas-offline-ga-2024]. Fluent-based modern controls, previewed for canvas apps from March 2023, were listed with themes as generally available by June 2024, and six more modern controls were declared generally available in January 2025 [ms-modern-controls-preview-2023][ms-preview-features-ga-2024][ms-modern-controls-six-ga-2025]. Microsoft then added AI-first starting points: the plan designer (public preview January 2025, generally available May 2025), generative pages that produce React pages inside model-driven apps (generally available in the United States on November 5, 2025), and a vibe-coding experience at vibe.powerapps.com shown at Ignite 2025 [ms-plan-designer-preview-2025][ms-build-2025-power-apps][ms-generative-pages-ga-2025][ms-ignite-2025-new-power-apps].\n\nIn 2026 the product moved further toward professional code and agents. Code apps, which host React or Vue applications built in an external development environment on the Power Platform, reached general availability on February 5, 2026 [ms-code-apps-ga-2026]. Microsoft 365 Copilot became generally available inside model-driven apps in April 2026, and Microsoft said at Ignite 2026 that it would reach general availability in canvas apps in November 2026 [ms-copilot-agents-apps-2026][ms-ignite-2026-power-platform]. A canvas authoring plugin that lets coding agents edit canvas apps reached general availability on September 1, 2026 [ms-canvas-authoring-plugin-ga-2026]. Microsoft also announced on October 12, 2026 that it would retire vibe.powerapps.com on November 30, 2026, moving natural-language app creation to Copilot Cowork and Copilot Studio [mc-merill-vibe-retirement-2026]."
+    },
+    {
+      "target": "section:The 2019 rename and the convergence of app models",
+      "find": "The custom page runtime reached general availability in December 2022, continuing",
+      "replace": "The custom page runtime reached general availability on November 9, 2021, \"in all regions for most of the functionality,\" while authoring in the modern app designer and canvas designer remained in public preview [ms-custom-page-runtime-ga-2021]. That step continued"
+    },
+    {
+      "target": "keyFact:8",
+      "find": "the custom page runtime reached general availability in December 2022.",
+      "replace": "the custom page runtime reached general availability on November 9, 2021, with designer authoring still in preview at that point."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Consolidation, modern controls and offline (2021–2024)",
+      "after": "The 2019 rename and the convergence of app models",
+      "body": "After the custom page runtime reached general availability in November 2021, Microsoft completed several parts of the model-driven authoring and playback experience in 2022. The modern app designer, which builds model-driven apps from Dataverse grids, forms and custom pages, reached general availability on May 19, 2022 and became the default designer for model-driven apps [ms-modern-app-designer-ga-2022]. On June 21, 2022, following a public preview announced in April 2022, Microsoft made a new Power Apps application for Windows generally available; it ran canvas and model-driven apps, including Dynamics 365 apps, online or offline, and exposed device features such as the camera, barcode scanning and geolocation [ms-powerapps-windows-ga-2022].\n\nThe canvas control set was then rebuilt. On March 29, 2023 Microsoft announced an opt-in preview of \"modern controls\" for canvas apps, the same controls already used in model-driven apps, \"based on Microsoft's own Fluent design system\" and described as WCAG 2.1 compliant; the initial release had 13 controls, with theming and per-control styling to follow [ms-modern-controls-preview-2023]. In a June 24, 2024 post that reorganized canvas feature switches into New, Preview, Experimental and Retired stages, Greg Lindhorst listed \"Modern controls and themes\" among the generally available features, noting that the feature set \"was already GA under General settings\"; Microsoft declared six more modern controls (Text, Text input, Number input, Combobox, Date picker and Form) generally available on January 17, 2025 [ms-preview-features-ga-2024][ms-modern-controls-six-ga-2025]. The work was still under way in late 2026: Microsoft's November 2026 feature update previewed a modern attachments control and said navigation, breadcrumb, facet, accordion and carousel controls were \"targeted by the end of 2026\" [ms-feature-update-nov-2026].\n\nOffline support followed a similar arc. Built-in Dataverse offline for canvas apps reached general availability on March 19, 2024 on iOS, Android and Windows, letting an app read and write a local store \"offline first\" and synchronize when a network was available, with apps written in ordinary Power Fx formulas [ms-canvas-offline-ga-2024]."
+    },
+    {
+      "heading": "Copilot, plans and generative pages (2023–2025)",
+      "after": "Consolidation, modern controls and offline (2021–2024)",
+      "body": "On March 16, 2023 Ryan Cunningham announced \"a next-generation AI Copilot\" in Power Apps. Microsoft wrote that makers could \"build an app, including the data behind it, just by describing what you need through multiple steps of conversation\"; the features were in preview, in English, in the United States, by sign-up [ms-copilot-powerapps-announce-2023]. Microsoft declared Copilot for app makers generally available on October 18, 2023, said it was \"available for all makers regardless of license,\" and reported that more than 126,000 organizations had used Copilot in Power Platform since its release earlier that year [ms-copilot-powerapps-ga-2023]. RCP Magazine noted that the generally available release worked in English only and was directly available to licensees in the United States and Switzerland, with users elsewhere required to consent to cross-border data movement [rcpmag-copilot-powerapps-ga-2023].\n\nMicrosoft next moved the starting point of app building from a blank screen to a requirements document. The plan designer, which turns a business requirement into user roles, user stories, Dataverse tables and user experiences saved in a solution, entered public preview worldwide on January 22, 2025; Microsoft said it had debuted at the Power Platform Community Conference in September 2024, followed by an early adopter program [ms-plan-designer-preview-2025]. At Build on May 19, 2025 Microsoft said plans, which that post described as introduced at Ignite 2024, were generally available and opened early-access programs for generated pages and for \"code-first\" apps brought from Cursor or Visual Studio Code into the Power Platform; the same post put \"see agent actions\" in the agent feed into public preview [ms-build-2025-power-apps].\n\nGenerative pages, in which an agent writes a React page connected to Dataverse data from a natural-language description and adds it to a model-driven app, expanded their preview to all users in North America on July 21, 2025 and reached general availability in the United States on November 5, 2025 [ms-generative-pages-preview-2025][ms-generative-pages-ga-2025]. At Ignite on November 18, 2025 Microsoft presented \"the new Power Apps,\" including \"a completely new developer experience at vibe.powerapps.com\" in which agents gathered requirements, built a data model and wrote a full-stack application, as well as a Power Apps MCP server through which agents could use app skills such as form filling [ms-ignite-2025-new-power-apps]. Generative pages as a cross-product capability is covered in the AI and Copilot article."
+    },
+    {
+      "heading": "Code apps and agentic development (2026)",
+      "after": "Copilot, plans and generative pages (2023–2025)",
+      "body": "Microsoft declared code apps generally available on February 5, 2026. Code apps let developers build an application with frameworks such as React or Vue in their own development environment, call more than 1,400 Power Platform connectors from JavaScript, and deploy it to a Microsoft-managed host that applies data policies and Conditional Access [ms-code-apps-ga-2026]. At Ignite 2025 Microsoft had described code apps hosted in Power Apps as giving developers \"the flexibility of custom code\" within the platform's governance [ms-ignite-2025-new-power-apps].\n\nThe end-user side of the product was reorganized around Copilot and agents. On April 15, 2026 Microsoft announced that Microsoft 365 Copilot was generally available in model-driven apps and in public preview in canvas apps, that app skills could be exposed to agents through the Power Apps MCP server in public preview, and that the agent feed, where users review and approve agent actions inside model-driven apps, would be generally available on May 4, 2026 [ms-copilot-agents-apps-2026]. A May 12, 2026 post described \"closed-loop learning\" for agents using the MCP server's data entry tool, in which user corrections were stored and fed back into the agent's instructions [ms-mcp-closed-loop-2026].\n\nAuthoring also opened to external coding agents. The canvas authoring plugin, which gives coding agents an MCP toolset for editing canvas apps stored as readable source files, entered public preview by April 2026 and reached general availability on September 1, 2026; on October 27, 2026 Microsoft previewed an authoring agent inside canvas studio that required a GitHub account sign-in [ms-feature-update-apr-2026][ms-canvas-authoring-plugin-ga-2026][ms-agentic-coauthors-2026]. Microsoft also reversed course on one 2025 experiment: a Message Center notice published on October 12, 2026 stated that the App Builder agent in Microsoft 365 Copilot and vibe.powerapps.com would be retired on November 30, 2026, with new app creation ending in mid-October and app building consolidated into Copilot Cowork and Copilot Studio [mc-merill-vibe-retirement-2026][windowsforum-vibe-retirement-2026].\n\nIn its Ignite 2026 post on November 18, 2026, Microsoft said that 80 million people used Power Platform each month, that daily active users of Power Apps had grown 20 percent over the previous year and AI usage in Power Apps had doubled, and that more than 130 new capabilities had shipped in 2026 while 24 features were retired. The same post said Copilot in canvas apps would reach general availability that November and listed a detachable formula bar, a grid container for responsive layouts and a 10,000-item delegation limit among the year's canvas maker changes [ms-ignite-2026-power-platform]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2021-11-09",
+      "date": "November 9, 2021",
+      "event": "The custom page runtime reaches general availability in all regions for most functionality; authoring in the modern app designer and canvas designer stays in public preview.",
+      "significance": "Made canvas-authored pages inside model-driven apps supportable in production about three and a half months after the July 2021 preview. Earlier versions of this article dated the runtime GA to December 2022.",
+      "sourceIds": [
+        "ms-custom-page-runtime-ga-2021"
+      ]
+    },
+    {
+      "sortKey": "2022-06-21",
+      "date": "June 21, 2022",
+      "event": "Microsoft makes a new Power Apps application for Windows generally available, running canvas and model-driven apps (including Dynamics 365 apps) online or offline with device features such as camera and barcode scanning.",
+      "significance": "Followed a public preview announced in April 2022 and gave Power Apps a native Windows player alongside the iOS and Android apps, with offline profiles for model-driven apps.",
+      "sourceIds": [
+        "ms-powerapps-windows-ga-2022"
+      ]
+    },
+    {
+      "sortKey": "2023-03-16",
+      "date": "March 16, 2023",
+      "event": "Microsoft announces Copilot in Power Apps in preview (English, United States, by sign-up), letting makers build an app and its data by describing it in conversation.",
+      "significance": "Marked the start of the generative-AI era for the product and shifted app creation from drag-and-drop toward natural language.",
+      "sourceIds": [
+        "ms-copilot-powerapps-announce-2023"
+      ],
+      "highlight": true
+    },
+    {
+      "sortKey": "2023-10-18",
+      "date": "October 18, 2023",
+      "event": "Copilot for app makers in Power Apps reaches general availability, available to all makers regardless of license.",
+      "significance": "Microsoft reported that more than 126,000 organizations had used Copilot in Power Platform since its spring release; at GA it was English-only with direct availability in the United States and Switzerland.",
+      "sourceIds": [
+        "ms-copilot-powerapps-ga-2023",
+        "rcpmag-copilot-powerapps-ga-2023"
+      ]
+    },
+    {
+      "sortKey": "2024-03-19",
+      "date": "March 19, 2024",
+      "event": "Built-in Dataverse offline support for canvas apps reaches general availability on iOS, Android and Windows.",
+      "significance": "Let canvas apps work offline first against a local store using ordinary Power Fx formulas, without hand-written LoadData/SaveData logic.",
+      "sourceIds": [
+        "ms-canvas-offline-ga-2024"
+      ]
+    },
+    {
+      "sortKey": "2024-06-24",
+      "date": "June 24, 2024",
+      "event": "Microsoft reorganizes canvas app feature switches into New, Preview, Experimental and Retired stages and lists modern controls and themes (which it said were already generally available), the new analysis engine and other long-running features as generally available.",
+      "significance": "Confirmed the generally available status of the Fluent-based modern controls, previewed since March 2023, and their theming system, and signalled shorter preview periods for canvas features.",
+      "sourceIds": [
+        "ms-preview-features-ga-2024",
+        "ms-modern-controls-preview-2023"
+      ]
+    },
+    {
+      "sortKey": "2025-01-22",
+      "date": "January 22, 2025",
+      "event": "The plan designer enters public preview worldwide, generating user roles, user stories, Dataverse tables and user experiences from a business requirement.",
+      "significance": "Followed a debut at the Power Platform Community Conference in September 2024 and an early adopter program (Microsoft's Build 2025 post instead described plans as introduced at Ignite 2024), and made a requirements plan, not a blank canvas, the AI-first starting point for building a solution.",
+      "sourceIds": [
+        "ms-plan-designer-preview-2025"
+      ]
+    },
+    {
+      "sortKey": "2025-05-19",
+      "date": "May 19, 2025",
+      "event": "At Build 2025 Microsoft makes plans in Power Apps generally available and opens early-access programs for generated pages and code-first apps; agent actions in the agent feed enter public preview.",
+      "significance": "Set out the agent-first and code-first directions that the product followed through 2026.",
+      "sourceIds": [
+        "ms-build-2025-power-apps"
+      ]
+    },
+    {
+      "sortKey": "2025-11-05",
+      "date": "November 5, 2025",
+      "event": "Generative pages, which create React pages connected to Dataverse inside model-driven apps from a natural-language description, reach general availability in the United States.",
+      "significance": "Followed a preview expanded to all North American users in July 2025; at GA Microsoft offered production support in U.S. environments and said page generation was powered by GPT-5.",
+      "sourceIds": [
+        "ms-generative-pages-ga-2025",
+        "ms-generative-pages-preview-2025"
+      ]
+    },
+    {
+      "sortKey": "2025-11-18",
+      "date": "November 18, 2025",
+      "event": "At Ignite 2025 Microsoft presents \"the new Power Apps,\" including a vibe-coding experience at vibe.powerapps.com, a Power Apps MCP server for agents, and a planned preview of the unified Microsoft 365 Copilot chat in model-driven apps starting December 10, 2025.",
+      "significance": "Recast Power Apps as a place where agents build and use apps; the vibe.powerapps.com experience was later scheduled for retirement in November 2026.",
+      "sourceIds": [
+        "ms-ignite-2025-new-power-apps"
+      ],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-02-05",
+      "date": "February 5, 2026",
+      "event": "Code apps reach general availability, letting developers build React or Vue apps in their own tools, call more than 1,400 connectors from JavaScript, and deploy to a Microsoft-managed host.",
+      "significance": "Made code-first web apps governed Power Platform assets, with Microsoft Entra ID authentication, runtime data-policy enforcement and Conditional Access supplied by the managed host.",
+      "sourceIds": [
+        "ms-code-apps-ga-2026"
+      ],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-04-15",
+      "date": "April 15, 2026",
+      "event": "Microsoft 365 Copilot becomes generally available in model-driven apps and enters public preview in canvas apps; app skills are exposed to agents through the Power Apps MCP server in preview, and the agent feed is set for GA on May 4, 2026.",
+      "significance": "Put Copilot chat over business data inside the apps themselves and made app forms and grids reusable as agent tools.",
+      "sourceIds": [
+        "ms-copilot-agents-apps-2026"
+      ]
+    },
+    {
+      "sortKey": "2026-09-01",
+      "date": "September 1, 2026",
+      "event": "The canvas authoring agent plugin reaches general availability, giving external coding agents an MCP toolset to co-author canvas apps alongside makers.",
+      "significance": "Microsoft said general availability meant agentic collaboration could become part of production development practices for canvas apps.",
+      "sourceIds": [
+        "ms-canvas-authoring-plugin-ga-2026",
+        "ms-feature-update-apr-2026"
+      ]
+    },
+    {
+      "sortKey": "2026-10-12",
+      "date": "October 12, 2026",
+      "event": "Message Center notice MC1505609 announces the retirement of the App Builder agent and vibe.powerapps.com on November 30, 2026, with new app creation ending in mid-October.",
+      "significance": "Ended the standalone vibe-coding experience about a year after its Ignite 2025 debut and moved natural-language app building to Copilot Cowork and Copilot Studio.",
+      "sourceIds": [
+        "mc-merill-vibe-retirement-2026",
+        "windowsforum-vibe-retirement-2026"
+      ]
+    },
+    {
+      "sortKey": "2026-11-18",
+      "date": "November 18, 2026",
+      "event": "In its Ignite 2026 post, Microsoft says Copilot in canvas apps reaches general availability in November 2026 and reports 80 million monthly Power Platform users and 20 percent growth in Power Apps daily active users.",
+      "significance": "By Microsoft's account, brought Microsoft 365 Copilot to general availability in both canvas and model-driven apps, seven months after the model-driven release.",
+      "sourceIds": [
+        "ms-ignite-2026-power-platform"
+      ]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "When Microsoft declared Copilot in Power Apps generally available on October 18, 2023, it said more than 126,000 organizations had used Copilot in Power Platform since its release earlier that year and that Copilot helped makers build apps over Excel data \"80% faster than before\"; at GA the feature was English-only and directly available to licensees in the United States and Switzerland.",
+      "confidence": "high",
+      "sourceIds": [
+        "ms-copilot-powerapps-ga-2023",
+        "rcpmag-copilot-powerapps-ga-2023"
+      ]
+    },
+    {
+      "claim": "Modern controls for canvas apps launched in preview on March 29, 2023 with 13 Fluent-based controls; a June 24, 2024 post listed modern controls and themes as generally available, noting the feature set was already GA, and six more (Text, Text input, Number input, Combobox, Date picker, Form) were declared generally available on January 17, 2025.",
+      "confidence": "high",
+      "sourceIds": [
+        "ms-modern-controls-preview-2023",
+        "ms-preview-features-ga-2024",
+        "ms-modern-controls-six-ga-2025"
+      ]
+    },
+    {
+      "claim": "Code apps reached general availability on February 5, 2026; Microsoft said they could use more than 1,400 connectors directly from JavaScript and deploy to a managed host with data policies and Conditional Access.",
+      "confidence": "high",
+      "sourceIds": [
+        "ms-code-apps-ga-2026"
+      ]
+    },
+    {
+      "claim": "In its Ignite 2026 post (November 18, 2026), Microsoft reported 80 million monthly Power Platform users, 20 percent year-over-year growth in Power Apps daily active users, a doubling of AI usage in Power Apps, more than 130 new capabilities shipped in 2026 and 24 features retired.",
+      "confidence": "high",
+      "sourceIds": [
+        "ms-ignite-2026-power-platform"
+      ]
+    },
+    {
+      "claim": "The vibe.powerapps.com experience lasted about a year: Microsoft introduced it at Ignite on November 18, 2025, and Message Center notice MC1505609 (published October 12, 2026) set its retirement for November 30, 2026. The notice is cited here from a third-party Message Center mirror.",
+      "confidence": "medium",
+      "sourceIds": [
+        "ms-ignite-2025-new-power-apps",
+        "mc-merill-vibe-retirement-2026"
+      ]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "ms-custom-page-runtime-ga-2021",
+      "title": "Custom Page runtime has reached General Availability",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/custom-page-runtime-has-reached-general-availability/",
+      "author": "Adrian Orth",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2021-11-09",
+      "sourceType": "official",
+      "note": "Fetched; dated November 9, 2021; states the runtime reached GA \"in all regions for most of the functionality\" while authoring in the modern app designer and canvas designer remained in public preview. No mention of a December 2022 GA."
+    },
+    {
+      "id": "ms-modern-app-designer-ga-2022",
+      "title": "Announcing the general availability of the Power Apps modern app designer",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/announcing-the-general-availability-of-the-modern-app-designer/",
+      "author": "Jessica Lo",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2022-05-19",
+      "sourceType": "official",
+      "note": "Fetched; dated May 19, 2022; announces GA of the modern app designer for model-driven apps (grids, forms, custom pages) and that it is the default designer."
+    },
+    {
+      "id": "ms-powerapps-windows-ga-2022",
+      "title": "Announcing general availability of Power Apps for Windows",
+      "url": "https://web.archive.org/web/20220621143825/https://powerapps.microsoft.com/en-us/blog/announcing-general-availability-of-power-apps-for-windows/",
+      "author": "Tristan Dehove",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2022-06-21",
+      "sourceType": "primary-archive",
+      "note": "Fetched the original powerapps.microsoft.com post via the Wayback Machine (first capture June 21, 2022); byline reads \"Tristan Dehove, Senior Program Manager, Tuesday, June 21, 2022\"; GA statement, canvas and model-driven apps online or offline, device capabilities. The migrated copy at microsoft.com/en-us/power-platform/blog/power-apps/announcing-general-availability-of-power-apps-for-windows/ shows April 5, 2022, which is a migration error: the post itself says the preview was announced in April 2022, and the archived preview post is dated April 6, 2022."
+    },
+    {
+      "id": "ms-copilot-powerapps-announce-2023",
+      "title": "Announcing a next-generation AI Copilot in Microsoft Power Apps that will transform low-code development",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2023/03/16/announcing-a-next-generation-ai-copilot-in-microsoft-power-apps-that-will-transform-low-code-development/",
+      "author": "Ryan Cunningham",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2023-03-16",
+      "sourceType": "official",
+      "note": "Fetched; dated March 16, 2023; quoted sentence on building an app and its data by conversation; states the features are in preview, US and English, by sign-up."
+    },
+    {
+      "id": "ms-copilot-powerapps-ga-2023",
+      "title": "Build better apps, faster: Copilot in Power Apps is now generally available",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/build-better-apps-faster-copilot-in-power-apps-is-now-generally-available/",
+      "author": "Ryan Cunningham",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2023-10-18",
+      "sourceType": "official",
+      "note": "Fetched (via post id 26427; canonical URL and date 2023-10-18 confirmed through the blog's WordPress API); GA statement, 126,000 organizations, \"80% faster\" and \"regardless of license\" all appear in the post."
+    },
+    {
+      "id": "rcpmag-copilot-powerapps-ga-2023",
+      "title": "Copilot in Power Apps Now Generally Available",
+      "url": "https://rcpmag.com/articles/2023/10/19/copilot-in-power-apps.aspx",
+      "author": "Kurt Mackie",
+      "publisher": "RCP Magazine",
+      "date": "2023-10-19",
+      "sourceType": "press",
+      "note": "Fetched; dated October 19, 2023; reports English-only availability, direct availability in the United States and Switzerland, and cross-border consent elsewhere."
+    },
+    {
+      "id": "ms-modern-controls-preview-2023",
+      "title": "Modern controls coming to canvas apps",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/modern-controls-coming-to-canvas-apps/",
+      "author": "Yogesh Gupta",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2023-03-29",
+      "sourceType": "official",
+      "note": "Fetched; dated March 29, 2023; opt-in preview, \"based on Microsoft's own Fluent design system,\" WCAG 2.1, 13 controls in the initial release, theming to follow."
+    },
+    {
+      "id": "ms-preview-features-ga-2024",
+      "title": "GA of many long time Preview features",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/ga-of-many-long-time-preview-features/",
+      "author": "Greg Lindhorst",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-06-24",
+      "sourceType": "official",
+      "note": "Fetched (publish date 2024-06-24 in page metadata; first Wayback capture the same day); introduces New/Preview/Experimental/Retired stages and lists \"Modern controls and themes (this feature set was already GA under General settings but the switch is more appropriate here)\" and the new analysis engine among GA features; says features will not sit in preview as long."
+    },
+    {
+      "id": "ms-modern-controls-six-ga-2025",
+      "title": "GA announcement: 6 additional modern controls in Canvas!",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/ga-announcement-6-additional-modern-controls-in-canvas/",
+      "author": "Claudio Romano",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-01-17",
+      "sourceType": "official",
+      "note": "Fetched; dated January 17, 2025; names Text, Text input, Number input, Combobox, Date picker and Form as GA."
+    },
+    {
+      "id": "ms-canvas-offline-ga-2024",
+      "title": "Announcing General Availability of built-in Dataverse offline for canvas apps",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/announcing-general-availability-of-built-in-dataverse-offline-for-canvas-apps/",
+      "author": "Tristan Dehove",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-03-19",
+      "sourceType": "official",
+      "note": "Fetched; dated March 19, 2024; GA of mobile offline for canvas apps on iOS, Android and Windows; describes offline-first local store and sync."
+    },
+    {
+      "id": "ms-plan-designer-preview-2025",
+      "title": "Introducing the plan designer in Power Apps (preview)",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/introducing-the-plan-designer-in-power-apps-preview/",
+      "author": "Jessica Lo",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-01-22",
+      "sourceType": "official",
+      "note": "Fetched; dated January 22, 2025; states the plan designer \"is now in public preview and available for makers worldwide\" and that it \"debuted at the Power Platform Community Conference (PPCC) in September 2024\" before an Early Adopter Program. (Microsoft's Build 2025 post says plans were introduced at Ignite 2024; the patch records both.)"
+    },
+    {
+      "id": "ms-build-2025-power-apps",
+      "title": "Reimagining human-agent collaboration for a new era of app development with Microsoft Power Apps",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/reimagining-human-agent-collaboration-for-a-new-era-of-app-development-with-microsoft-power-apps/",
+      "author": "Ryan Cunningham",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-05-19",
+      "sourceType": "official",
+      "note": "Fetched; date 2025-05-19 confirmed through the blog's WordPress API; states plans \"are now generally available\" (introduced at Ignite 2024), generated pages and code-first apps in early access, agent actions in public preview."
+    },
+    {
+      "id": "ms-generative-pages-preview-2025",
+      "title": "Introducing the new Power Apps: Generative power meets enterprise-grade trust",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/introducing-the-new-power-apps-generative-power-meets-enterprise-grade-trust/",
+      "author": "Ryan Cunningham",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-07-21",
+      "sourceType": "official",
+      "note": "Fetched; dated July 21, 2025; states preview access to generative pages was expanded to all users across North America."
+    },
+    {
+      "id": "ms-generative-pages-ga-2025",
+      "title": "Generative pages in Power Apps is now generally available",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/11/05/generative-pages-in-power-apps-is-now-generally-available/",
+      "author": "Jason Green",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-11-05",
+      "sourceType": "official",
+      "note": "Fetched; dated November 5, 2025; states generative pages are \"generally available in the U.S.\" and describes React pages built by an agent for model-driven apps."
+    },
+    {
+      "id": "ms-ignite-2025-new-power-apps",
+      "title": "Inside the new Power Apps: The future of app development",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/11/18/inside-the-new-power-apps-the-future-of-app-development/",
+      "author": "Ryan Cunningham",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-11-18",
+      "sourceType": "official",
+      "note": "Fetched; dated November 18, 2025 (Ignite 2025); quotes \"a completely new developer experience at vibe.powerapps.com,\" the Power Apps MCP server, and the December 10, 2025 Copilot chat preview in model-driven apps."
+    },
+    {
+      "id": "ms-code-apps-ga-2026",
+      "title": "Generally available: host and run code apps in Power Apps",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/generally-available-host-and-run-code-apps-in-power-apps/",
+      "author": "Jordan Chodak",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-02-05",
+      "sourceType": "official",
+      "note": "Fetched; page shows February 5 and image path 2026/02, confirmed as 2026-02-05 in the blog's WordPress API listing; GA statement, React/Vue, 1,400+ connectors from JavaScript, Managed Host with data policies and Conditional Access."
+    },
+    {
+      "id": "ms-copilot-agents-apps-2026",
+      "title": "Making business apps smarter with AI, Copilot, and agents in Power Apps",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/04/15/making-business-apps-smarter-with-ai-copilot-and-agents-in-power-apps/",
+      "author": "Ryan Cunningham",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-04-15",
+      "sourceType": "official",
+      "note": "Fetched; dated April 15, 2026; states Microsoft 365 Copilot GA in model-driven apps and public preview in canvas apps, MCP server app skills in public preview, agent feed GA on May 4, 2026."
+    },
+    {
+      "id": "ms-mcp-closed-loop-2026",
+      "title": "Power Apps MCP server introduces closed-loop learning for enterprise agents",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/power-apps-mcp-server-introduces-closed-loop-learning-for-enterprise-agents/",
+      "author": "Srihari Srinivasa",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-05-12",
+      "sourceType": "official",
+      "note": "Fetched; page shows May 12, year from image path and the blog's WordPress listing (2026); describes memory-based and prompt-optimization layers for the data entry tool."
+    },
+    {
+      "id": "ms-feature-update-apr-2026",
+      "title": "What's new in Power Platform: April 2026 feature update",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/04/09/whats-new-in-power-platform-april-2026-feature-update/",
+      "author": "Tiffany Treacy",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-04-09",
+      "sourceType": "official",
+      "note": "Fetched; dated April 9, 2026; lists the Canvas Apps MCP Authoring Plugin for AI coding agents in public preview."
+    },
+    {
+      "id": "ms-canvas-authoring-plugin-ga-2026",
+      "title": "Turbocharge your canvas development with the canvas authoring agent plugin – now generally available!",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/turbocharge-your-canvas-development-with-the-canvas-authoring-agent-plugin-now-generally-available/",
+      "author": "Tasha Scott",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-09-01",
+      "sourceType": "official",
+      "note": "Fetched; page shows September 1, year confirmed as 2026 in the blog's WordPress listing; states canvas apps coauthoring with agents is generally available and that the plugin gives agents a toolset through an MCP server."
+    },
+    {
+      "id": "ms-agentic-coauthors-2026",
+      "title": "Invite agentic coauthors to collaborate with you directly in canvas studio!",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/invite-agentic-coauthors-to-collaborate-with-you-directly-in-canvas-studio/",
+      "author": "Tasha Scott",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-10-27",
+      "sourceType": "official",
+      "note": "Fetched; page shows October 27, year confirmed as 2026 in the blog's WordPress listing; states agentic authoring in canvas studio with a GitHub account is in preview."
+    },
+    {
+      "id": "ms-feature-update-nov-2026",
+      "title": "What's new in Power Platform: October/November 2026 feature update",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-october-2026-feature-update/",
+      "author": "Tiffany Treacy",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-11-10",
+      "sourceType": "official",
+      "note": "Fetched; dated November 10, 2026 per the blog listing; modern attachments control in public preview; navigation, breadcrumb, facet, accordion and carousel controls \"targeted by the end of 2026.\""
+    },
+    {
+      "id": "ms-ignite-2026-power-platform",
+      "title": "Turn AI ambition into real business value with Power Platform",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/18/turn-ai-ambition-into-real-business-value-with-power-platform/",
+      "author": "Leon Welicki",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-11-18",
+      "sourceType": "official",
+      "note": "Fetched; dated November 18, 2026; says \"At Microsoft Ignite 2026\"; Copilot in model-driven apps GA in April, canvas apps GA \"this November\"; 80 million monthly users, 20% Power Apps DAU growth, AI usage doubled, 130+ capabilities, 24 retired."
+    },
+    {
+      "id": "mc-merill-vibe-retirement-2026",
+      "title": "MC1505609 - Microsoft 365 Copilot and Power Apps: Retirement of App Builder agent and vibe.powerapps.com",
+      "url": "https://mc.merill.net/message/MC1505609",
+      "publisher": "Microsoft 365 Message Center (mirror at mc.merill.net)",
+      "date": "2026-10-12",
+      "sourceType": "primary-archive",
+      "note": "Fetched; mirror of the Message Center notice, published October 12, 2026; retirement November 30, 2026, new app creation ends mid-October 2026, replacements Copilot Cowork and Copilot Studio. Microsoft's own Message Center requires sign-in, so the mirror was used."
+    },
+    {
+      "id": "windowsforum-vibe-retirement-2026",
+      "title": "Microsoft Retires Copilot App Builder and Vibe Power Apps: November 2026 Migration Deadline",
+      "url": "https://windowsforum.com/news/microsoft-retires-copilot-app-builder-and-vibe-power-apps-november-2026-migration-deadline.448137/",
+      "publisher": "WindowsForum",
+      "date": "2026-10-13",
+      "sourceType": "community",
+      "note": "Fetched; dated October 13, 2026; quotes MC1505609's retirement date and mid-October end of new app creation, and notes that the notice does not name canvas or model-driven apps."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "summary; section \"The 2019 rename and the convergence of app models\"; keyFacts[8] (custom page runtime GA date)",
+      "original": "the custom page runtime reached general availability in December 2022",
+      "corrected": "the custom page runtime reached general availability on November 9, 2021 (designer authoring still in preview)",
+      "reason": "Microsoft's post \"Custom Page runtime has reached General Availability\" (Adrian Orth, November 9, 2021) states the runtime reached GA \"in all regions for most of the functionality\"; it does not mention December 2022. This reverses the earlier correction to keyFacts[8], which had no dated primary source for December 2022. The archived 2021 wave 1 release plan \"Converging canvas into model-driven apps with the custom page\" (learn.microsoft.com) lists public preview July 8, 2021 and GA \"To be announced\", and gives no December 2022 date either."
+    }
+  ]
+}

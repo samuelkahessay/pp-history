@@ -1,0 +1,479 @@
+{
+  "stream": 2,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "Across these releases, Power Automate evolved",
+      "replace": "From 2023 Microsoft rebuilt the product around generative AI. Copilot in the cloud flows designer entered public preview on May 23, 2023 and reached general availability on October 14, 2023, announced together with a redesigned designer [msft-rp-copilot-cloud-flows-2023][msft-ignite2023-copilot-pa]. AI flows and an AI recorder for desktop flows entered early access at Build in May 2024, and generative actions, AI-authored steps inside cloud flows, reached public preview in December 2024 [msft-build2024-copilots][msft-pa-portal-2412-2]. From 2025 much of the new automation work shipped in Microsoft Copilot Studio. Agent flows became generally available in April 2025, and Microsoft documented a one-way conversion of Power Automate cloud flows into them. Computer use, which Microsoft presented as going beyond the limits of scripted RPA and which could run on machines already used for desktop flows, moved from public preview in September 2025 to general availability on May 13, 2026 [msft-agent-flows-ga-2025][msft-learn-agent-flows-overview][msft-computer-use-preview-2025][techcommunity-computer-use-ga-2026]. Within Power Automate itself, 2026 brought AI self-healing for desktop flows in preview and the general availability of object-centric process mining on June 5, 2026 [msft-learn-self-healing][msft-rp-ocpm-2026].\n\nAcross these releases, Power Automate evolved"
+    },
+    {
+      "target": "summary",
+      "find": "positioning Microsoft against dedicated RPA vendors such as UiPath and Automation Anywhere.",
+      "replace": "positioning Microsoft against dedicated RPA vendors such as UiPath and Automation Anywhere. Microsoft's plan for 2026 described Power Automate as deeply integrated with Copilot Studio and set out calling desktop flows directly from Copilot Studio [msft-rp-2026w1-pa-overview]."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Copilot and generative AI in cloud and desktop flows (2023–2025)",
+      "after": "Process Advisor, process mining, and the Minit acquisition (2020–2023)",
+      "body": "Microsoft began adding generative AI to Power Automate in 2023. Copilot in the cloud flows designer, which let makers describe a flow in natural language and then refine it through conversation, entered public preview on May 23, 2023 and reached general availability on October 14, 2023, according to Microsoft's release plan [msft-rp-copilot-cloud-flows-2023]. Microsoft said the general availability, together with a redesigned cloud flows designer, had been announced at that year's Microsoft Power Platform Conference [msft-ignite2023-copilot-pa]. At Ignite on November 15, 2023, Sangya Singh, vice president for Power Automate, described Copilot in Power Automate for desktop, which answered product questions and generated scripts for the PowerShell, VBScript, JavaScript, DOS command and Python actions, and a preview in which Copilot analysed automation activity. The same post said more than 126,000 organizations had used AI-powered capabilities in Power Platform [msft-ignite2023-copilot-pa].\n\nAt Build on May 21, 2024, Microsoft opened two early access programs. AI flows were a new type of workflow in which generative AI interpreted a goal, planned the automation and chose actions within guardrails set by the developer, and the AI recorder built desktop flows from screen capture and the user's spoken narration [msft-build2024-copilots]. TechCrunch reported that recorder-built automations were less likely to break after small interface changes and that, according to Sangya Singh, the recorder used several foundation models [techcrunch-ai-flows-2024]. The recorder was later renamed Record with Copilot. By 2026 Microsoft's documentation listed it as deprecated and pointed makers to natural-language authoring or to computer use in Copilot Studio instead [msft-learn-ai-recorder-deprecated].\n\nAt Ignite on November 19, 2024, Microsoft made the automation center, a hub for monitoring work queues and desktop flow activity, generally available, put GPT-4-based document processing into public preview, and said generative actions were in an early access program and coming to public preview [msft-ignite2024-pa]. Generative actions, in which a maker states an action's intent and an AI runtime selects the connectors and steps, rolled out to public preview in Power Automate portal version 2412.2 in December 2024 [msft-pa-portal-2412-2]. As of November 2026 Microsoft still documented them as a preview feature limited to text inputs and nine Microsoft connectors [msft-learn-generative-actions]."
+    },
+    {
+      "heading": "Agent flows, computer use and Copilot Studio (2025–2026)",
+      "after": "Copilot and generative AI in cloud and desktop flows (2023–2025)",
+      "body": "From 2025 much of Microsoft's new automation work for Power Automate makers shipped in Microsoft Copilot Studio. On April 2, 2025 Sangya Singh, by then vice president of Power Platform intelligent automations, announced the general availability of agent flows, deterministic automations enhanced with AI actions to which an agent could hand structured tasks [msft-agent-flows-ga-2025]. An agent flow consists of a trigger and at least one action. As of November 2026 Microsoft's documentation said a Power Automate cloud flow in a solution could be converted into one, after which it used Copilot Studio capacity instead of Power Automate billing, and that the conversion was one-way because the flow's billing changed [msft-learn-agent-flows-overview]. On October 28, 2025 Microsoft added a Workflows agent to Microsoft 365 Copilot for customers in its Frontier program. Microsoft said it was optimized for end users but built on the same infrastructure that powers agent flows [msft-m365-workflows-agent-2025].\n\nMicrosoft announced computer use in Copilot Studio on April 15, 2025 as an early access research preview and described computer-using agents as transforming robotic process automation by coping with fragile UI elements and dynamic interfaces [msft-computer-use-announce-2025]. THE Journal reported Microsoft's claim that hosting on Microsoft infrastructure removed the need for organizations to provision dedicated RPA environments [thejournal-computer-use-2025]. Computer use entered public preview on September 15, 2025 for US-based environments, and Microsoft said machines already used to run desktop flows could also run computer use [msft-computer-use-preview-2025]. A January 2026 preview added Cloud PC pooling and audit logging with session replay [msft-learn-cs-whats-new], and computer use reached general availability on May 13, 2026, with availability expanded to all commercial Power Platform geographies [techcommunity-computer-use-ga-2026].\n\nCopilot Studio's own automation surface kept changing. On May 26, 2026 Microsoft introduced a new workflows experience, a canvas combining agent nodes, actions and AI steps, in early release environments [msft-copilot-studio-may-2026]. Microsoft's documentation stated that a Power Automate flow could be converted to an agent flow but not to the new workflow format [msft-learn-agent-flows-overview]. A community guide published on November 7, 2026 said Microsoft continued to support agent flows, recommended them for converted Power Automate logic, and noted that both formats drew on Copilot Studio capacity [gethynellis-agent-flows-workflows-2026]. Microsoft's Power Automate plan for April to September 2026 described the link from the other side, listing new Copilot Studio-powered actions for cloud flows and the ability to call desktop flows directly from Copilot Studio for tasks that need precise, step-by-step execution [msft-rp-2026w1-pa-overview].\n\nIn an October 29, 2026 post recapping that year's Power Platform Community Conference, Bryan Goode, Microsoft's corporate vice president for AI business process, wrote that flow runs were growing 20%, without stating the comparison period [msft-ppcc2026-goode]. The Ignite 2026 Book of News, covering the conference held November 17–20, 2026, contained no Power Automate-specific announcement. Its related items concerned building Copilot Studio agents and workflows locally for Copilot Managed Runtime and offering Windows 365 for Agents as a computer-use tool in Copilot Studio [msft-ignite2026-bon]."
+    },
+    {
+      "heading": "Desktop flows and process intelligence (2023–2026)",
+      "after": "Agent flows, computer use and Copilot Studio (2025–2026)",
+      "body": "Microsoft also expanded the infrastructure behind desktop flows. On May 23, 2023 it announced the general availability of hosted machines, which let developers build, test and run desktop flows without supplying physical machines [msft-hosted-machines-ga-2023]. Hosted machines are provisioned through Windows 365 and require the Power Automate Hosted Process license, previously the hosted RPA add-on, which licenses machines rather than users [msft-learn-hosted-machines]. Later releases added AI to the RPA runtime. Self-healing for UI and web automation entered public preview on March 31, 2026. When a supported action cannot find its element at run time, it captures a screenshot of the missing element and an image of its parent window, tries to identify the most likely intended element, and continues the run if the repair succeeds; otherwise normal error handling resumes [msft-rp-2025w2-pa][msft-learn-self-healing]. Version control and version comparison for desktop flows reached general availability on May 13, 2026 [msft-rp-2026w1-pa]. Microsoft's October/November 2026 feature update described reusable desktop flow templates and public previews of scheduled triggers, which run desktop flows on a schedule set in automation center without a separate cloud flow, and of a flowchart mode that shows actions as nodes and paths as edges [msft-pp-feature-update-nov-2026].\n\nProcess mining gained a new analysis model. Object-centric process mining lets one event belong to several objects and object types, such as orders, items, deliveries and invoices, instead of a single case. It entered public preview on November 14, 2025 and reached general availability on June 5, 2026, enabled automatically for all Power Automate Process Mining customers [msft-rp-ocpm-2026]. A redesigned process intelligence experience with customizable, card-based dashboards, which Microsoft called the next-generation interface for process analysis, reached general availability the same day [msft-pp-feature-update-mar-2026][msft-rp-2026w1-pa]. The same plan recorded custom KPIs reaching general availability on July 26, 2026 and listed a Process Intelligence Studio for object-centric process mining as planned for preview in September 2026 and general availability in October 2026. The plan, last updated September 1, 2026, did not record either stage as released [msft-rp-2026w1-pa]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2023-05-23",
+      "date": "May 23, 2023",
+      "event": "Microsoft announces general availability of hosted machines for desktop flows, letting makers build, test and run RPA on Microsoft-provisioned Windows machines; Copilot in the cloud flows designer enters public preview the same day.",
+      "significance": "Removed the need for customers to supply their own machines for desktop flows. Hosted machines are provisioned through Windows 365 and licensed through the Power Automate Hosted Process license, the renamed hosted RPA add-on.",
+      "sourceIds": [
+        "msft-hosted-machines-ga-2023",
+        "msft-learn-hosted-machines",
+        "msft-rp-copilot-cloud-flows-2023"
+      ]
+    },
+    {
+      "sortKey": "2023-10-14",
+      "date": "October 14, 2023 (announced at the Microsoft Power Platform Conference)",
+      "event": "Copilot in Power Automate for cloud flows reaches general availability together with a redesigned cloud flows designer, letting makers create and edit flows in natural language.",
+      "significance": "The product's first generally available generative-AI authoring experience. Microsoft's release plan records the GA date as October 14, 2023; Microsoft's Ignite post says the GA was announced at that year's Power Platform Conference.",
+      "sourceIds": [
+        "msft-rp-copilot-cloud-flows-2023",
+        "msft-ignite2023-copilot-pa"
+      ],
+      "highlight": true
+    },
+    {
+      "sortKey": "2023-11-15",
+      "date": "November 15, 2023",
+      "event": "At Microsoft Ignite, Microsoft describes Copilot in Power Automate for desktop, which answers product questions and generates PowerShell, VBScript, JavaScript, DOS and Python scripts, and previews Copilot analysis of automation activity.",
+      "significance": "Brought generative AI into the RPA authoring app. Microsoft said more than 126,000 organizations had used AI-powered capabilities in Power Platform.",
+      "sourceIds": [
+        "msft-ignite2023-copilot-pa"
+      ]
+    },
+    {
+      "sortKey": "2024-05-21",
+      "date": "May 21, 2024",
+      "event": "At Microsoft Build, Microsoft introduces AI flows, in which generative AI plans an automation from a stated goal, and an AI recorder that builds desktop flows from screen capture and spoken narration; both enter an early access program.",
+      "significance": "Signalled a move from rule-based toward goal-based automation. The recorder, later renamed Record with Copilot, was listed as deprecated in Microsoft's 2026 documentation.",
+      "sourceIds": [
+        "msft-build2024-copilots",
+        "techcrunch-ai-flows-2024",
+        "msft-learn-ai-recorder-deprecated"
+      ]
+    },
+    {
+      "sortKey": "2024-11-19",
+      "date": "November 19, 2024",
+      "event": "At Microsoft Ignite, Microsoft makes the Power Automate automation center generally available, puts GPT-4-based document processing into public preview, and says generative actions in cloud flows are in early access and coming to public preview.",
+      "significance": "Gave automation teams a central monitoring hub for work queues and desktop flows and set out the path for AI-authored steps inside cloud flows.",
+      "sourceIds": [
+        "msft-ignite2024-pa"
+      ]
+    },
+    {
+      "sortKey": "2024-12-26",
+      "date": "December 2024 (release notes dated December 26, 2024)",
+      "event": "Power Automate portal version 2412.2 rolls generative actions out to public preview in cloud flows.",
+      "significance": "Generative actions let a maker state an action's intent and have an AI runtime choose connectors and steps. As of November 2026 Microsoft still documented the feature as preview.",
+      "sourceIds": [
+        "msft-pa-portal-2412-2",
+        "msft-learn-generative-actions"
+      ]
+    },
+    {
+      "sortKey": "2025-04-02",
+      "date": "April 2, 2025",
+      "event": "Microsoft announces general availability of agent flows in Microsoft Copilot Studio, deterministic automations with AI actions to which agents can hand structured tasks.",
+      "significance": "Created a second home for Power Automate-style flows, billed against Copilot Studio capacity rather than Power Automate licences. Microsoft's documentation describes converting a Power Automate cloud flow in a solution into an agent flow as a one-way change.",
+      "sourceIds": [
+        "msft-agent-flows-ga-2025",
+        "msft-learn-agent-flows-overview"
+      ],
+      "highlight": true
+    },
+    {
+      "sortKey": "2025-09-15",
+      "date": "September 15, 2025",
+      "event": "Computer use, which lets Copilot Studio agents operate websites and desktop apps through their user interface, enters public preview for US-based environments; machines already used for Power Automate desktop flows can also run it.",
+      "significance": "Microsoft presented computer use as going beyond the limits of scripted RPA. It had been announced as an early access research preview on April 15, 2025.",
+      "sourceIds": [
+        "msft-computer-use-preview-2025",
+        "msft-computer-use-announce-2025",
+        "thejournal-computer-use-2025"
+      ]
+    },
+    {
+      "sortKey": "2026-03-31",
+      "date": "March 31, 2026",
+      "event": "Self-healing for UI and web automation in desktop flows enters public preview; at run time it uses AI to try to locate a changed or missing UI element and, if the repair succeeds, continue the flow.",
+      "significance": "Targeted the brittleness of selector-based RPA. Microsoft's documentation requires Power Automate for desktop 2.66 or later and an organization premium account.",
+      "sourceIds": [
+        "msft-rp-2025w2-pa",
+        "msft-learn-self-healing"
+      ]
+    },
+    {
+      "sortKey": "2026-05-13",
+      "date": "May 13, 2026",
+      "event": "Computer use in Copilot Studio reaches general availability, expanded to all commercial Power Platform geographies; version control for desktop flows reaches general availability the same day.",
+      "significance": "Gave makers a generally available AI alternative to scripted UI automation, which Microsoft's documentation lists as an alternative to the deprecated AI recorder.",
+      "sourceIds": [
+        "techcommunity-computer-use-ga-2026",
+        "msft-learn-cs-whats-new",
+        "msft-rp-2026w1-pa",
+        "msft-learn-ai-recorder-deprecated"
+      ]
+    },
+    {
+      "sortKey": "2026-06-05",
+      "date": "June 5, 2026",
+      "event": "Object-centric process mining and the redesigned process intelligence experience reach general availability in Power Automate Process Mining.",
+      "significance": "Object-centric mining models events that touch several object types, such as orders, deliveries and invoices, instead of a single case ID. Public preview had begun November 14, 2025, and the feature was enabled for all Process Mining customers.",
+      "sourceIds": [
+        "msft-rp-ocpm-2026",
+        "msft-rp-2026w1-pa",
+        "msft-pp-feature-update-mar-2026"
+      ],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-11-10",
+      "date": "November 10, 2026",
+      "event": "Microsoft's October/November 2026 feature update describes reusable desktop flow templates and public previews of scheduled triggers for desktop flows and a flowchart mode for building and debugging them.",
+      "significance": "Scheduled triggers let a desktop flow run on a schedule set in automation center without a separate cloud flow.",
+      "sourceIds": [
+        "msft-pp-feature-update-nov-2026"
+      ]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "Microsoft's 2023 release wave 2 plan records public preview of Copilot in the Power Automate cloud flows designer on May 23, 2023 and general availability on October 14, 2023.",
+      "confidence": "high",
+      "sourceIds": [
+        "msft-rp-copilot-cloud-flows-2023",
+        "msft-ignite2023-copilot-pa"
+      ]
+    },
+    {
+      "claim": "In November 2023 Microsoft said more than 126,000 organizations had used AI-powered capabilities in Microsoft Power Platform.",
+      "confidence": "high",
+      "sourceIds": [
+        "msft-ignite2023-copilot-pa"
+      ]
+    },
+    {
+      "claim": "Hosted machines, generally available from May 23, 2023, are provisioned through Windows 365 and require the Power Automate Hosted Process license (previously the hosted RPA add-on), which licenses machines rather than users.",
+      "confidence": "high",
+      "sourceIds": [
+        "msft-hosted-machines-ga-2023",
+        "msft-learn-hosted-machines"
+      ]
+    },
+    {
+      "claim": "Converting a Power Automate cloud flow into a Copilot Studio agent flow requires the flow to be in a solution and the environment to have Copilot Studio capacity; the conversion is one-way because billing moves to Copilot Studio, and Power Automate flows cannot be converted to Copilot Studio's newer workflow format.",
+      "confidence": "high",
+      "sourceIds": [
+        "msft-learn-agent-flows-overview",
+        "gethynellis-agent-flows-workflows-2026"
+      ]
+    },
+    {
+      "claim": "As of November 2026, generative actions in cloud flows were still documented as a preview feature, limited to text inputs and nine Microsoft connectors including SharePoint, Office 365 Outlook, Teams, Planner and Approvals.",
+      "confidence": "high",
+      "sourceIds": [
+        "msft-learn-generative-actions"
+      ]
+    },
+    {
+      "claim": "In an October 29, 2026 post recapping the Power Platform Community Conference, Microsoft's Bryan Goode wrote that flow runs were growing 20%; the post did not state the comparison period.",
+      "confidence": "medium",
+      "sourceIds": [
+        "msft-ppcc2026-goode"
+      ]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "msft-hosted-machines-ga-2023",
+      "title": "New Microsoft Power Automate features to develop and orchestrate automation",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-automate/new-microsoft-power-automate-features-to-develop-and-orchestrate-automation/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2023-05-23",
+      "sourceType": "official",
+      "note": "Fetched twice; dated May 23, 2023 (Stephen Siciliano) and states 'hosted machines is now generally available'."
+    },
+    {
+      "id": "msft-learn-hosted-machines",
+      "title": "Hosted machines - Power Automate",
+      "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/hosted-machines",
+      "publisher": "Microsoft Learn",
+      "date": "2025-10-21",
+      "sourceType": "official",
+      "note": "Fetched; licensing section names the Power Automate Hosted Process license (previously hosted RPA add-on), says it licenses machines not users, and says hosted machines use Windows 365."
+    },
+    {
+      "id": "msft-rp-copilot-cloud-flows-2023",
+      "title": "Use Copilot in Power Automate cloud flows designer",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2023wave2/power-automate/use-copilot-power-automate-cloud-flows-designer",
+      "publisher": "Microsoft Learn (Power Platform release plan, 2023 wave 2)",
+      "date": "2024-03-26",
+      "sourceType": "official",
+      "note": "Fetched; archived release-plan table shows public preview May 23, 2023 and general availability Oct 14, 2023."
+    },
+    {
+      "id": "msft-ignite2023-copilot-pa",
+      "title": "Copilot in Power Automate: New time-saving experiences announced at Microsoft Ignite 2023",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-automate/copilot-in-power-automate-new-time-saving-experiences-announced-at-microsoft-ignite-2023/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2023-11-15",
+      "sourceType": "official",
+      "note": "Fetched; dated November 15, 2023 (Sangya Singh). States GA of Copilot for cloud flows with a new designer was announced at the Power Platform Conference, lists desktop script-generation actions, labels activity analysis preview, cites 126,000 organizations."
+    },
+    {
+      "id": "msft-build2024-copilots",
+      "title": "New ways of development with copilots and Microsoft Power Platform",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2024/05/21/new-ways-of-development-with-copilots-and-microsoft-power-platform/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-05-21",
+      "sourceType": "official",
+      "note": "Fetched; dated May 21, 2024 (Charles Lamanna). Describes AI flows and AI recorder, each 'available in an early access program'."
+    },
+    {
+      "id": "techcrunch-ai-flows-2024",
+      "title": "Microsoft's Power Automate no-code platform adds AI flows",
+      "url": "https://techcrunch.com/2024/05/21/microsofts-power-automate-no-code-platform-adds-ai-flows",
+      "publisher": "TechCrunch",
+      "date": "2024-05-21",
+      "sourceType": "press",
+      "note": "Fetched 2026-11-28; Frederic Lardinois, May 21, 2024. Reports AI flows in early access, that recorder automations 'are less likely to break when there are small changes to the user interface', and Sangya Singh's statement that the recorder uses multiple foundation models."
+    },
+    {
+      "id": "msft-learn-ai-recorder-deprecated",
+      "title": "Record with Copilot for desktop flows (deprecated) - Power Automate",
+      "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-flow-using-ai-recorder",
+      "publisher": "Microsoft Learn",
+      "date": "2026-08-03",
+      "sourceType": "official",
+      "note": "Fetched; page states Record with Copilot (AI recorder) is deprecated and lists natural-language authoring and Copilot Studio computer use as alternatives."
+    },
+    {
+      "id": "msft-ignite2024-pa",
+      "title": "The next frontier in enterprise intelligent automations with Microsoft Power Automate",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-automate/the-next-frontier-in-enterprise-intelligent-automations-with-microsoft-power-automate/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-11-19",
+      "sourceType": "official",
+      "note": "Fetched twice; dated November 19, 2024 (Sangya Singh). Automation center 'now generally available'; generative actions 'in the Early Access Program, coming soon to public preview'; GPT-4 document processing in public preview."
+    },
+    {
+      "id": "msft-pa-portal-2412-2",
+      "title": "Power Automate Portal Version 2412.2 - Release Notes",
+      "url": "https://learn.microsoft.com/en-us/power-platform/released-versions/flow-portal/2412.2",
+      "publisher": "Microsoft Learn (Power Platform release notes)",
+      "date": "2024-12-26",
+      "sourceType": "official",
+      "note": "Fetched; dated December 26, 2024; New Features list includes 'Generative Actions rolled out to Public Preview'."
+    },
+    {
+      "id": "msft-learn-generative-actions",
+      "title": "Use generative actions in cloud flows (preview) - Power Automate",
+      "url": "https://learn.microsoft.com/en-us/power-automate/generative-actions-overview",
+      "publisher": "Microsoft Learn",
+      "date": "2026-01-16",
+      "sourceType": "official",
+      "note": "Fetched 2026-11-28; page (ms.date and 'Last updated' January 16, 2026) still says 'This is a preview feature'; known limitations list text-only inputs and nine connectors (SharePoint, Office 365 Outlook, OneDrive for work or school, Planner, Teams, Notifications, Office 365 Users, Approvals, Excel Online for Business)."
+    },
+    {
+      "id": "msft-agent-flows-ga-2025",
+      "title": "Introducing agent flows: Transforming automation with AI-first workflows",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/introducing-agent-flows-transforming-automation-with-ai-first-workflows/",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2025-04-02",
+      "sourceType": "official",
+      "note": "Fetched; dated April 2, 2025 (Sangya Singh, VP of Power Platform Intelligent Automations); announces 'the general availability of agent flows in Microsoft Copilot Studio'."
+    },
+    {
+      "id": "msft-learn-agent-flows-overview",
+      "title": "Agent flows overview - Microsoft Copilot Studio",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-03",
+      "sourceType": "official",
+      "note": "Fetched; conversion section says a cloud flow in a solution can be converted, conversion is one-way because billing changes, and flows cannot be converted to the new workflow format."
+    },
+    {
+      "id": "msft-m365-workflows-agent-2025",
+      "title": "Microsoft 365 Copilot now enables you to build apps and workflows",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/10/28/microsoft-365-copilot-now-enables-you-to-build-apps-and-workflows/",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2025-10-28",
+      "sourceType": "official",
+      "note": "Fetched 2026-11-28; page titled '| Microsoft Copilot Blog', dated October 28, 2025 (Charles Lamanna). Says Workflows is available to Frontier program customers and is 'optimized for end users but built on the same infrastructure that powers Agent Flows'."
+    },
+    {
+      "id": "msft-computer-use-announce-2025",
+      "title": "Announcing new computer use in Microsoft Copilot Studio for UI automation",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/announcing-computer-use-microsoft-copilot-studio-ui-automation/",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2025-04-15",
+      "sourceType": "official",
+      "note": "Fetched; dated April 15, 2025 (Charles Lamanna). Says computer use comes 'through an early access research preview' and that computer use agents are transforming RPA."
+    },
+    {
+      "id": "thejournal-computer-use-2025",
+      "title": "Microsoft Unveils 'Computer Use' Automation in Copilot Studio",
+      "url": "https://thejournal.com/Articles/2025/04/18/Microsoft-Unveils-Computer-Use-Automation-in-Copilot-Studio.aspx",
+      "publisher": "THE Journal",
+      "date": "2025-04-18",
+      "sourceType": "press",
+      "note": "Fetched; Chris Paoli, April 18, 2025. Reports Microsoft's claim that hosting removes the need to provision dedicated RPA environments."
+    },
+    {
+      "id": "msft-computer-use-preview-2025",
+      "title": "Computer use is now in public preview in Microsoft Copilot Studio",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/computer-use-is-now-in-public-preview-in-microsoft-copilot-studio/",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2025-09-15",
+      "sourceType": "official",
+      "note": "Fetched; dated September 15, 2025. States public preview for U.S.-based environments and that machines used for desktop flows can also be used for computer use."
+    },
+    {
+      "id": "msft-learn-cs-whats-new",
+      "title": "What's new in Copilot Studio - Microsoft Copilot Studio",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-04",
+      "sourceType": "official",
+      "note": "Fetched; January 2026 entry lists computer use preview with Cloud PC pooling and session-replay audit logging; May 2026 entry lists computer use as generally available."
+    },
+    {
+      "id": "techcommunity-computer-use-ga-2026",
+      "title": "Computer-using agents in Microsoft Copilot Studio are now generally available",
+      "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/computer-using-agents-in-microsoft-copilot-studio-are-now-generally-available/4519427",
+      "publisher": "Microsoft Tech Community (Copilot Studio Blog)",
+      "date": "2026-05-13",
+      "sourceType": "official",
+      "note": "Fetched; dated May 13, 2026. States computer use is generally available and expands to all commercial Power Platform geographies."
+    },
+    {
+      "id": "msft-copilot-studio-may-2026",
+      "title": "New and improved: Computer-using agents, a new workflows experience, and real-time voice experiences",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/new-and-improved-computer-using-agents-a-new-workflows-experience-and-real-time-voice-experiences/",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2026-05-26",
+      "sourceType": "official",
+      "note": "Fetched; dated May 26 in a May 2026 roundup (Nitasha Chopra). Says the new workflows experience is 'available in early release environments'."
+    },
+    {
+      "id": "gethynellis-agent-flows-workflows-2026",
+      "title": "Copilot Studio Agent Flows vs Workflows: Choose Before You Build",
+      "url": "https://www.gethynellis.com/2026/11/copilot-studio-agent-flows-vs-workflows/",
+      "publisher": "Gethyn Ellis (community blog)",
+      "date": "2026-11-07",
+      "sourceType": "community",
+      "note": "Fetched 2026-11-28; article:published_time 2026-11-07. States 'Microsoft continues to support agent flows, and for converted Power Automate logic they're the sensible home' (the recommendation is the author's), conversion is one-way, and both formats draw on Copilot Studio capacity."
+    },
+    {
+      "id": "msft-rp-2026w1-pa-overview",
+      "title": "Overview of Power Automate 2026 release wave 1",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-automate/",
+      "publisher": "Microsoft Learn (Power Platform release plan, 2026 wave 1)",
+      "date": "2026-04-20",
+      "sourceType": "official",
+      "note": "Fetched; archived October 2026. Focus areas name Copilot Studio-powered actions in cloud flows and calling desktop flows directly from Copilot Studio."
+    },
+    {
+      "id": "msft-rp-2026w1-pa",
+      "title": "New and planned features for Power Automate, 2026 release wave 1",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-automate/planned-features",
+      "publisher": "Microsoft Learn (Power Platform release plan, 2026 wave 1)",
+      "date": "2026-09-01",
+      "sourceType": "official",
+      "note": "Fetched; table shows desktop flow version control GA May 13, 2026, object-centric process mining and process intelligence experience GA Jun 5, 2026, custom KPIs GA Jul 26, 2026, Process Intelligence Studio planned preview Sep 2026 / GA Oct 2026."
+    },
+    {
+      "id": "msft-rp-2025w2-pa",
+      "title": "New and planned features for Power Automate, 2025 release wave 2",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2025wave2/power-automate/planned-features",
+      "publisher": "Microsoft Learn (Power Platform release plan, 2025 wave 2)",
+      "date": "2026-09-01",
+      "sourceType": "official",
+      "note": "Fetched; table shows self-healing agent for UI/web automation public preview Mar 31, 2026 and object-centric process mining preview Nov 14, 2025."
+    },
+    {
+      "id": "msft-learn-self-healing",
+      "title": "Self-healing (preview) - Power Automate",
+      "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/self-healing",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-23",
+      "sourceType": "official",
+      "note": "Fetched 2026-11-28; last updated November 23, 2026. Describes runtime recovery from 'Element not found' errors using a screenshot of the missing element and an image of its parent window; 'If the repair succeeds, the flow continues. If it fails, normal error handling resumes.' Requires Power Automate for desktop 2.66 or higher and organization premium accounts."
+    },
+    {
+      "id": "msft-rp-ocpm-2026",
+      "title": "Analyze processes using object-centric process mining",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-automate/analyze-processes-using-object-centric-process-mining",
+      "publisher": "Microsoft Learn (Power Platform release plan, 2026 wave 1)",
+      "date": "2026-06-16",
+      "sourceType": "official",
+      "note": "Fetched; table shows public preview Nov 14, 2025 and GA Jun 5, 2026; text says the premium feature is automatically enabled for all Process Mining customers."
+    },
+    {
+      "id": "msft-pp-feature-update-mar-2026",
+      "title": "What's new in Power Platform: March 2026 feature update",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-march-2026-feature-update/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-03-19",
+      "sourceType": "official",
+      "note": "Fetched; dated March 19, 2026 (Tiffany Treacy). Describes object-centric process mining and calls the process intelligence experience 'the next-generation interface for process analysis'."
+    },
+    {
+      "id": "msft-pp-feature-update-nov-2026",
+      "title": "What's new in Power Platform: October/November 2026 feature update",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-october-2026-feature-update/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-11-10",
+      "sourceType": "official",
+      "note": "Fetched twice; dated November 10, 2026 (Tiffany Treacy). Headings label scheduled triggers and flowchart mode 'Public preview'; schedules are created in Automation center without a separate cloud flow."
+    },
+    {
+      "id": "msft-ppcc2026-goode",
+      "title": "Built by makers: Five years of Power Platform Community Conference",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/29/built-by-makers-five-years-of-power-platform-community-conference/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-10-29",
+      "sourceType": "official",
+      "note": "Fetched 2026-11-28; dated October 29, 2026 (Bryan Goode, Corporate Vice President, AI Business Process), a recap of the fifth PPCC. Contains 'flow runs growing 20%' with no comparison period stated for that figure; the post gives no conference dates."
+    },
+    {
+      "id": "msft-ignite2026-bon",
+      "title": "Microsoft Ignite 2026 Book of News",
+      "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+      "publisher": "Microsoft News",
+      "date": "2026-11",
+      "sourceType": "conference",
+      "note": "Fetched in full (two passes); event dated November 17-20, 2026. No mention of Power Automate, desktop flows, RPA or process mining; mentions Copilot Studio agents and workflows in Copilot Managed Runtime and Windows 365 for Agents as a computer-use tool."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "summary",
+      "original": "Summary ended with the August 1, 2023 Process Mining GA and a closing paragraph describing the product up to 2023.",
+      "corrected": "Added a paragraph covering Copilot, generative actions, agent flows, computer use, self-healing and object-centric process mining (2023-2026), and extended the closing sentence to 2026.",
+      "reason": "The lead was stale by three years. New claims are sourced to the release plans, Microsoft blogs and Learn pages cited inline."
+    }
+  ]
+}

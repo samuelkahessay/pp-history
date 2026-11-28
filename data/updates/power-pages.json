@@ -1,0 +1,422 @@
+{
+  "stream": 0,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "The platform has continued to expand its developer surface, notably bringing modern single-page-application (\"code sites\") support using React, Angular, and Vue to general availability, deployable through the Power Platform CLI.",
+      "replace": "From 2023 Microsoft added generative AI to the product. Copilot in Power Pages entered public preview for US customers at Microsoft Build in May 2023, and the design studio's AI features reached general availability on May 2, 2024. Later releases added a generally available Web Application Firewall and built-in security scanning (May 2024), Copilot Studio agents on sites (in preview from November 2024), an AI security agent (public preview from May 2025), and server-side JavaScript \"server logic\" (public preview in October 2025, general availability in April 2026). The developer surface also moved toward client-rendered and AI-generated sites: single-page-application (\"code sites\") support for React, Angular, and Vue reached general availability on February 8, 2026, and a Power Pages plugin for GitHub Copilot CLI and Claude Code went from public preview in February 2026 to general availability on May 29, 2026. In the second half of 2026 Microsoft released Modern List, Microsoft-managed certificates for custom domains, self-service ownership transfer and, in November 2026, public previews of authentication governance controls and Power Platform inventory support for sites."
+    },
+    {
+      "target": "section:The code-first story: Visual Studio Code and the Power Platform CLI",
+      "find": "as announced in a blog dated February 8 (2026), starting with site version 9.8.1.x and later [ms-power-pages-spa-ga-2026].",
+      "replace": "on February 8, 2026, starting with site version 9.8.1.x and later [ms-power-pages-spa-ga-2026][mstc-power-pages-enterprise-saas-2026]."
+    },
+    {
+      "target": "keyFact:18",
+      "find": "this reached general availability (post-preview) as announced in a blog dated February 8 (year 2026), starting with site version 9.8.1.x and later.",
+      "replace": "this reached general availability on February 8, 2026, starting with site version 9.8.1.x and later. The Microsoft blog post shows the day without a year; a Microsoft Mission Critical blog post from April 2026 gives the full date."
+    }
+  ],
+  "appendToSections": [
+    {
+      "heading": "Pricing and licensing model",
+      "body": "As of November 2026 the list prices matched those set at launch. Microsoft's US pricing page listed authenticated users per website at US$200 per 100 users per site per month and anonymous users per website at US$75 per 500 users per site per month, both paid yearly, with authenticated capacity granting access to one website for a calendar month [ms-power-pages-pricing-2026]. The same page also listed a Microsoft Copilot Studio pre-purchase plan of prepaid Copilot Credit Commit Units alongside the site plans and stated that an Azure subscription was required to use agents [ms-power-pages-pricing-2026]."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Copilot, agents, and site security (2023–2025)",
+      "after": "Pricing and licensing model",
+      "body": "On May 23, 2023, at Microsoft Build, Microsoft announced Copilot in Power Pages in public preview for US customers [ms-build-2023-power-platform]. Makers could describe what they wanted in natural language and have Copilot generate text, forms, webpage layouts, images, and site themes, with the Dataverse tables behind a form created automatically [techcrunch-copilot-power-pages-2023]. TechCrunch reported that the feature ran on OpenAI's GPT-3.5 and that Microsoft described it as an assistant rather than an automatic site generator, leaving makers to apply, tweak, or discard its suggestions [techcrunch-copilot-power-pages-2023]. Microsoft also offered one-click addition of a chatbot to a site, which VentureBeat described as a Power Virtual Agents bot [venturebeat-build-2023-power-platform]. On May 2, 2024, Microsoft declared the design studio's AI features generally available, saying the Maker Copilot could build a complete site, from sitemap and home page to forms, images, theming, and text, and was accessible worldwide, with Canada to follow in June with French localization [ms-maker-copilot-ga-2024].\n\nSecurity became a recurring theme. At Build on May 21, 2024, Microsoft made the Web Application Firewall generally available with custom rules, including rate limiting and bot protection, made adding a copilot built with Copilot Studio to a site generally available, and launched built-in security scanning [ms-power-pages-build-2024]. The same release brought Power Fx into the design studio, virtual tables for Salesforce, Oracle, Dynamics 365 Business Central, and Microsoft Fabric, and Azure Blob Storage-based file uploads of up to 10 GB [ms-power-pages-build-2024]. At Microsoft Ignite on November 19, 2024, Microsoft previewed agents for Power Pages sites built with Copilot Studio and the creation of portals from natural-language descriptions, and described a dedicated security view and security scan in the Power Platform admin center, together with governance controls that let administrators make a site internal-only by turning off anonymous access and external identity providers other than Microsoft Entra ID [ms-power-pages-ignite-2024]. Computerworld's Ignite coverage reported the Power Pages upgrade alongside new Power Apps and Power Automate capabilities [computerworld-ignite-2024-power-apps].\n\nFor Build 2025, Microsoft framed Power Pages as a platform for \"agentic AI business portals.\" A post dated May 20, 2025 announced a security agent powered by Microsoft Sentinel that detected possible distributed denial-of-service attacks, in public preview; the embedding of Copilot Studio agents in sites; public previews of \"bring your own code\" with third-party code-generation tools and of Dataverse Git integration; and general availability of multistep forms built with Copilot [ms-power-pages-build-2025]. On July 30, 2025, Microsoft described the Security Agent preview in more detail: it ran automated scans every two weeks against 37 OWASP-based rules, monitored live traffic using Microsoft Sentinel signals and historical usage patterns, and sent alerts in the studio, by email, or through Microsoft Teams [ms-power-pages-security-agent-2025]. A 2026 partner write-up described the scan as using the OWASP ZAP engine and noted that Microsoft was rolling out the agent's interface in phases [inogic-power-pages-security-agent-2026]."
+    },
+    {
+      "heading": "Server logic, agentic coding, and governance (2025–2026)",
+      "after": "Copilot, agents, and site security (2023–2025)",
+      "body": "On October 25, 2025, Microsoft introduced server logic in preview, letting makers write JavaScript that ran on the server within the Power Pages infrastructure, so that sites could call external systems such as ERP, CRM, or banking platforms without exposing credentials in browser code [ms-power-pages-server-logic-preview-2025]. Microsoft's release plan gives the public preview date as October 13, 2025 [ms-release-plan-power-pages-2026w1]. Server logic reached general availability in a post dated April 1, 2026, which added an administrator setting to disable external calls from the server logic layer and support for unbound Dataverse custom actions [ms-power-pages-server-logic-ga-2026][mstc-power-pages-enterprise-saas-2026]; the release plan records the general availability date as April 6, 2026 [ms-release-plan-power-pages-2026w1].\n\nThe single-page-application support that reached general availability in February 2026 was followed on February 24, 2026 by a public preview of the Power Pages plugin for GitHub Copilot CLI and Claude Code [ms-power-pages-agentic-coding-preview-2026]. The plugin took a natural-language description of a site and handled scaffolding with React, Vue, Angular, or Astro, Dataverse data modeling, Web API integration, sign-in and role setup, SEO, and deployment through nine conversational skills, proposing changes and waiting for the user's approval at key steps [ms-power-pages-agentic-coding-preview-2026]. A Power Pages engineer wrote in April 2026 that the team had used Anthropic's skill-creator skill to build the plugin [msdevblogs-power-pages-new-loop-2026]. Microsoft announced general availability on May 29, 2026, adding skills for application lifecycle management through Power Platform pipelines and for site security (firewall setup, security headers, live-site vulnerability scanning, and table-permission audits), and extending its authentication skill to configure more than one identity provider [ms-power-pages-agentic-coding-ga-2026][ms-release-plan-power-pages-2026w1]. On November 6, 2026, Microsoft extended the plugin in preview to traditional sites built with web templates and Liquid, including sites created in the design studio [ms-power-pages-non-spa-agentic-2026]. Separately, an Agent API introduced in March 2026 let sites connect custom chat or other interfaces to Copilot Studio agents [ms-power-pages-agent-api-2026].\n\nMost of the releases in the second half of 2026 concerned site administration. Microsoft made Microsoft-managed SSL/TLS certificates available for custom domains in September 2026 [ms-power-pages-managed-certs-2026], made Modern List, a Fluent UI-based list component with infinite scrolling and inline filtering, generally available and the default list for new sites on September 22, 2026 [ms-power-pages-modern-list-ga-2026], and introduced self-service transfer of site ownership on September 27, 2026 [ms-power-pages-ownership-transfer-2026]. On November 9, 2026, it released a public preview of authentication governance controls that let administrators allow or block identity protocols, individual OAuth 2.0 providers, and local sign-in across all or selected sites [ms-power-pages-auth-governance-2026]; the release plan had targeted general availability for November 2026 [ms-release-plan-power-pages-2026w1]. On November 19, 2026, Power Pages sites were added in public preview to the Power Platform inventory in the admin center, alongside apps, flows, and agents [ms-power-pages-inventory-2026]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2023-05-23",
+      "date": "May 23, 2023",
+      "event": "At Microsoft Build, Microsoft announces Copilot in Power Pages in public preview for US customers, generating text, forms, page layouts, images, and themes from natural language.",
+      "significance": "First generative AI feature in Power Pages; set the direction for the product's AI-assisted site building.",
+      "sourceIds": ["ms-build-2023-power-platform", "techcrunch-copilot-power-pages-2023", "venturebeat-build-2023-power-platform"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2024-05-02",
+      "date": "May 2, 2024",
+      "event": "Microsoft declares the design studio's AI features (Maker Copilot) generally available worldwide, with Canada to follow in June 2024.",
+      "significance": "Moved Copilot-built sites, pages, forms, and themes from preview into production support.",
+      "sourceIds": ["ms-maker-copilot-ga-2024"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2024-05-21",
+      "date": "May 21, 2024",
+      "event": "At Build 2024, the Power Pages Web Application Firewall and the addition of Copilot Studio copilots to sites become generally available, and built-in security scanning launches.",
+      "significance": "Brought perimeter security and conversational agents into the standard product.",
+      "sourceIds": ["ms-power-pages-build-2024"]
+    },
+    {
+      "sortKey": "2024-11-19",
+      "date": "November 19, 2024",
+      "event": "At Ignite 2024, Microsoft previews Copilot Studio agents for Power Pages sites and natural-language portal creation, and describes a security view and scan in the Power Platform admin center.",
+      "significance": "Marked the shift from copilots that help makers to agents that serve site visitors.",
+      "sourceIds": ["ms-power-pages-ignite-2024", "computerworld-ignite-2024-power-apps"]
+    },
+    {
+      "sortKey": "2025-05-20",
+      "date": "May 20, 2025",
+      "event": "For Build 2025, Microsoft announces a Microsoft Sentinel-powered security agent (public preview), embedded Copilot Studio agents, bring-your-own-code and Dataverse Git integration previews, and GA of multistep forms with Copilot.",
+      "significance": "Repositioned Power Pages around \"agentic AI business portals\" and opened the product to external code-generation tools.",
+      "sourceIds": ["ms-power-pages-build-2025"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2025-07-30",
+      "date": "July 30, 2025",
+      "event": "Microsoft details the Security Agent preview: scans every two weeks against 37 OWASP-based rules, Sentinel-based traffic monitoring, and alerts by studio, email, or Teams.",
+      "significance": "Gave makers scheduled, automated vulnerability checks and traffic alerts inside the design studio.",
+      "sourceIds": ["ms-power-pages-security-agent-2025"]
+    },
+    {
+      "sortKey": "2025-10-25",
+      "date": "October 25, 2025",
+      "event": "Microsoft introduces server logic in preview, letting makers run JavaScript on the server to call external services without exposing secrets. The release plan dates the preview October 13, 2025.",
+      "significance": "Gave makers a place to run custom JavaScript on the server within Power Pages, which Microsoft said turned sites into a \"backend-enabled experience.\"",
+      "sourceIds": ["ms-power-pages-server-logic-preview-2025", "ms-release-plan-power-pages-2026w1"]
+    },
+    {
+      "sortKey": "2026-02-24",
+      "date": "February 24, 2026",
+      "event": "Microsoft releases a public preview of the Power Pages plugin for GitHub Copilot CLI and Claude Code, which builds and deploys single-page-application sites from natural language.",
+      "significance": "Brought third-party AI coding agents into the official Power Pages toolchain.",
+      "sourceIds": ["ms-power-pages-agentic-coding-preview-2026", "ms-release-plan-power-pages-2026w1"]
+    },
+    {
+      "sortKey": "2026-04-01",
+      "date": "April 1, 2026",
+      "event": "Server logic reaches general availability, adding an admin setting to block external calls and support for unbound Dataverse custom actions. The release plan records April 6, 2026.",
+      "significance": "Made server-side business logic supported for production sites.",
+      "sourceIds": ["ms-power-pages-server-logic-ga-2026", "mstc-power-pages-enterprise-saas-2026", "ms-release-plan-power-pages-2026w1"]
+    },
+    {
+      "sortKey": "2026-05-29",
+      "date": "May 29, 2026",
+      "event": "The Power Pages plugin for GitHub Copilot CLI and Claude Code reaches general availability, adding ALM pipeline and site-security skills and support for more than one identity provider.",
+      "significance": "Made AI-agent-driven site building a supported path to production alongside the design studio.",
+      "sourceIds": ["ms-power-pages-agentic-coding-ga-2026", "ms-release-plan-power-pages-2026w1"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-09-22",
+      "date": "September 22, 2026",
+      "event": "Modern List, a Fluent UI-based list component with infinite scrolling and inline filtering, becomes generally available and the default list for new sites.",
+      "significance": "Replaced the classic list as the default for new sites, while existing classic lists were left unchanged.",
+      "sourceIds": ["ms-power-pages-modern-list-ga-2026"]
+    },
+    {
+      "sortKey": "2026-11-06",
+      "date": "November 6, 2026",
+      "event": "Microsoft extends the agentic coding plugin in preview to traditional (non-SPA) sites built with web templates and Liquid, including design-studio sites.",
+      "significance": "Opened AI-agent editing to the existing base of Liquid-based sites, not only new code sites.",
+      "sourceIds": ["ms-power-pages-non-spa-agentic-2026"]
+    },
+    {
+      "sortKey": "2026-11-09",
+      "date": "November 9, 2026",
+      "event": "Microsoft releases a public preview of authentication governance controls that let admins allow or block identity protocols, OAuth providers, and local sign-in per site.",
+      "significance": "Gave tenant administrators central control over how external users sign in to sites.",
+      "sourceIds": ["ms-power-pages-auth-governance-2026", "ms-release-plan-power-pages-2026w1"]
+    },
+    {
+      "sortKey": "2026-11-19",
+      "date": "November 19, 2026",
+      "event": "Power Pages sites are added in public preview to the Power Platform inventory in the admin center, alongside apps, flows, and agents.",
+      "significance": "Put websites into the same tenant-wide inventory administrators use for other Power Platform assets.",
+      "sourceIds": ["ms-power-pages-inventory-2026"]
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "Copilot in Power Pages launched on May 23, 2023 as a public preview limited to US customers; TechCrunch reported it was powered by OpenAI's GPT-3.5. The design studio's AI features reached general availability on May 2, 2024.",
+      "confidence": "high",
+      "sourceIds": ["ms-build-2023-power-platform", "techcrunch-copilot-power-pages-2023", "ms-maker-copilot-ga-2024"]
+    },
+    {
+      "claim": "The Build 2024 release added virtual tables for Salesforce, Oracle, Dynamics 365 Business Central, and Microsoft Fabric, and Azure Blob Storage-based file uploads of up to 10 GB.",
+      "confidence": "high",
+      "sourceIds": ["ms-power-pages-build-2024"]
+    },
+    {
+      "claim": "The Power Pages Security Agent (public preview, 2025) scans a site every two weeks against 37 OWASP-based rules; a partner write-up identifies the scanning engine as OWASP ZAP.",
+      "confidence": "high",
+      "sourceIds": ["ms-power-pages-security-agent-2025", "inogic-power-pages-security-agent-2026"]
+    },
+    {
+      "claim": "Sources differ on the server logic dates: Microsoft's blog posts are dated October 25, 2025 (preview) and April 1, 2026 (GA), while the release plan records October 13, 2025 and April 6, 2026. The April 1 GA date is corroborated by a Microsoft Mission Critical blog post.",
+      "confidence": "medium",
+      "sourceIds": ["ms-power-pages-server-logic-preview-2025", "ms-power-pages-server-logic-ga-2026", "ms-release-plan-power-pages-2026w1", "mstc-power-pages-enterprise-saas-2026"]
+    },
+    {
+      "claim": "The Power Pages plugin for GitHub Copilot CLI and Claude Code launched in public preview on February 24, 2026 with nine conversational skills (the release plan records February 28) and reached general availability on May 29, 2026.",
+      "confidence": "high",
+      "sourceIds": ["ms-power-pages-agentic-coding-preview-2026", "ms-power-pages-agentic-coding-ga-2026", "ms-release-plan-power-pages-2026w1"]
+    },
+    {
+      "claim": "As of November 2026, Microsoft's US list prices were the same as at launch in 2022: US$200 per 100 authenticated users per site per month and US$75 per 500 anonymous users per site per month, paid yearly.",
+      "confidence": "high",
+      "sourceIds": ["ms-power-pages-pricing-2026", "ms-licensing-power-pages-2022"]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "ms-build-2023-power-platform",
+      "title": "The future of app development with Microsoft Power Platform",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2023/05/23/the-future-of-app-development-with-microsoft-power-platform/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2023-05-23",
+      "sourceType": "official",
+      "note": "Fetched; dated May 23, 2023, by Charles Lamanna; states Copilot in Power Pages is in public preview for US customers and can generate layouts, images, and themes."
+    },
+    {
+      "id": "techcrunch-copilot-power-pages-2023",
+      "title": "Microsoft launches an AI tool to take the pain out of building websites",
+      "url": "https://techcrunch.com/2023/05/23/microsoft-launches-an-ai-tool-to-take-the-pain-out-of-building-websites/",
+      "publisher": "TechCrunch",
+      "date": "2023-05-23",
+      "sourceType": "press",
+      "note": "Fetched; Kyle Wiggers, May 23, 2023; states preview for US customers, GPT-3.5, auto-generated tables, and Microsoft's 'not an automatic AI-pilot' framing."
+    },
+    {
+      "id": "venturebeat-build-2023-power-platform",
+      "title": "Microsoft unveils new Power Platform features at Build 2023, emphasizing low-code technologies for developers",
+      "url": "https://venturebeat.com/ai/microsoft-unveils-new-power-platform-features-build-2023-low-code-technologies-developers/",
+      "publisher": "VentureBeat",
+      "date": "2023-05-23",
+      "sourceType": "press",
+      "note": "Live page returned HTTP 429 (bot checkpoint) on re-check; verified via web.archive.org snapshot 20250724214616: Victor Dey, May 23, 2023 (datePublished 2023-05-23), quotes Lamanna on one-click addition of a Power Virtual Agents chatbot to a Power Pages site."
+    },
+    {
+      "id": "ms-maker-copilot-ga-2024",
+      "title": "Power Pages Maker Copilot is now generally available",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/power-pages-maker-copilot-is-now-generally-available/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-05-02",
+      "sourceType": "official",
+      "note": "Fetched twice; date line 'May 2, 2024'; GA of design-studio AI features, worldwide access, Canada with French localization in June."
+    },
+    {
+      "id": "ms-power-pages-build-2024",
+      "title": "Microsoft Power Pages is bringing the new standard in secure, AI-powered capabilities",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/microsoft-power-pages-is-bringing-the-new-standard-in-secure-ai-powered-capabilities/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-05-21",
+      "sourceType": "official",
+      "note": "Fetched twice; date line 'May 21, 2024'; WAF GA, Copilot Studio copilot on sites GA, security scanning launched, virtual tables, 10 GB Blob-based uploads."
+    },
+    {
+      "id": "ms-power-pages-ignite-2024",
+      "title": "Microsoft Power Pages: Enhancing business websites with AI-powered features and experiences",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/microsoft-power-pages-enhancing-business-websites-with-ai-powered-features-and-experiences/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2024-11-19",
+      "sourceType": "official",
+      "note": "Fetched twice; date line 'November 19, 2024', Justin Graham; agents and natural-language portal creation in preview; PPAC security view and scan; internal-only controls."
+    },
+    {
+      "id": "computerworld-ignite-2024-power-apps",
+      "title": "Microsoft adds major upgrades to Power Apps at Ignite",
+      "url": "https://www.computerworld.com/article/3608469/microsoft-adds-major-upgrades-to-power-apps-at-ignite.html",
+      "publisher": "Computerworld",
+      "date": "2024-11-19",
+      "sourceType": "press",
+      "note": "Fetched; Paul Barker, November 19, 2024; reports new Power Pages capabilities including preview agent-enabled workflows."
+    },
+    {
+      "id": "ms-power-pages-build-2025",
+      "title": "Digitize your citizen and customer service experiences with agentic AI business portals in Microsoft Power Pages",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/digitize-your-citizen-and-customer-service-experiences-with-agentic-ai-business-portals-in-microsoft-power-pages/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-05-20",
+      "sourceType": "official",
+      "note": "Fetched twice; date line 'May 20, 2025', Justin Graham; Sentinel-powered security agent preview, BYO code and Dataverse Git previews, multistep forms with Copilot GA, Build 2025 context."
+    },
+    {
+      "id": "ms-power-pages-security-agent-2025",
+      "title": "Introducing Security Agent in Power Pages: Your AI-Powered Security Assistant (Preview)",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/07/30/introducing-security-agent-in-power-pages-your-ai-powered-security-assistant-preview/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-07-30",
+      "sourceType": "official",
+      "note": "Fetched twice; date line 'July 30, 2025'; quotes 'Every two weeks ... 37 industry-standard rules (OWASP based)', Sentinel signals, studio/email/Teams alerts."
+    },
+    {
+      "id": "inogic-power-pages-security-agent-2026",
+      "title": "Enhancing Power Pages Security Using Security Agent",
+      "url": "https://www.inogic.com/blog/2026/05/enhancing-power-pages-security-using-security-agent/",
+      "publisher": "Inogic",
+      "date": "2026-05-15",
+      "sourceType": "community",
+      "note": "Fetched; Sam Kumar, May 15, 2026; states scans every two weeks with the OWASP ZAP engine against 37 rules and that the UI was rolling out in phases."
+    },
+    {
+      "id": "ms-power-pages-server-logic-preview-2025",
+      "title": "Introducing Server logic in Power Pages: Business Logic Right Where It Belongs (Preview)",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/introducing-server-logic-in-power-pages-business-logic-right-where-it-belongs-preview/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-10-25",
+      "sourceType": "official",
+      "note": "Fetched twice; date line 'October 25, 2025', Nagesh Bhat; preview of server-side JavaScript that keeps credentials out of browser code."
+    },
+    {
+      "id": "ms-power-pages-server-logic-ga-2026",
+      "title": "Announcing General Availability (GA) of Server Logic in Power Pages",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/announcing-general-availability-ga-of-server-logic-in-power-pages/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-04-01",
+      "sourceType": "official",
+      "note": "Re-fetched; date line 'April 1' with no year, page metadata datePublished 2026-04-01T07:49Z; GA, admin disable of external calls, unbound custom actions. Mission Critical blog also states April 1, 2026."
+    },
+    {
+      "id": "mstc-power-pages-enterprise-saas-2026",
+      "title": "Breaking the Shackles of Legacy Portals: Power Pages as Enterprise SaaS",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-mission-critical-blog/breaking-the-shackles-of-legacy-portals-power-pages-as/ba-p/4512636",
+      "publisher": "Microsoft Tech Community (Mission Critical Blog)",
+      "date": "2026-04-18",
+      "sourceType": "official",
+      "note": "Fetched; published April 18, 2026 by a Microsoft author; states SPA GA on February 8, 2026 and server logic GA on April 1, 2026."
+    },
+    {
+      "id": "ms-release-plan-power-pages-2026w1",
+      "title": "New and planned features for Power Pages, 2026 release wave 1",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2026wave1/power-pages/planned-features",
+      "publisher": "Microsoft Learn",
+      "date": "2026-09-01",
+      "sourceType": "official",
+      "note": "Fetched; archived as of October 2026; table shows server logic preview Oct 13, 2025 / GA Apr 6, 2026; AI coding tools preview Feb 28, 2026 / GA May 29, 2026; auth governance preview Sep 2026 / GA Nov 2026."
+    },
+    {
+      "id": "ms-power-pages-agentic-coding-preview-2026",
+      "title": "Build Power Pages sites with AI using agentic coding tools (preview)",
+      "url": "https://www.microsoft.com/power-platform/blog/power-pages/build-power-pages-sites-with-ai-using-agentic-coding-tools-preview/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-02-24",
+      "sourceType": "official",
+      "note": "Re-fetched; date line 'February 24', page metadata datePublished 2026-02-24T17:12Z, Neeraj Nandwana; public preview, nine skills, React/Vue/Angular/Astro, approval at critical steps."
+    },
+    {
+      "id": "msdevblogs-power-pages-new-loop-2026",
+      "title": "The New Loop: How Power Pages Builds Software with AI",
+      "url": "https://devblogs.microsoft.com/powerplatform/the-new-loop-how-power-pages-builds-software-with-ai/",
+      "publisher": "Microsoft Power Platform Developer Blog",
+      "date": "2026-04-29",
+      "sourceType": "official",
+      "note": "Fetched; April 29, 2026, Priyanshu Agrawal; states the team used Anthropic's /skill-creator skill to develop the plugin."
+    },
+    {
+      "id": "ms-power-pages-agentic-coding-ga-2026",
+      "title": "Build Power Pages Sites with AI through Agentic Coding tools, now Generally Available",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/build-power-pages-sites-with-ai-through-agentic-coding-tools-now-generally-available/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-05-29",
+      "sourceType": "official",
+      "note": "Re-fetched; date line 'May 29' with no year, page metadata datePublished 2026-05-29T18:33Z; GA sentence, ALM and security skills, and /setup-auth extended to more than one identity provider confirmed. Release plan also gives GA May 29, 2026."
+    },
+    {
+      "id": "ms-power-pages-non-spa-agentic-2026",
+      "title": "Create and edit non-SPA Power Pages sites with Agentic Coding tools",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/create-and-edit-non-spa-power-pages-sites-with-agentic-coding-tools/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-11-06",
+      "sourceType": "official",
+      "note": "Re-fetched; date line 'November 6', page metadata datePublished 2026-11-06T17:26Z, Neeraj Nandwana; preview for web-template/Liquid sites, /edit-site works on sites created in design studio."
+    },
+    {
+      "id": "ms-power-pages-agent-api-2026",
+      "title": "Infuse intelligent experiences into Power Pages sites with the new Agent API",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/infuse-intelligent-experiences-into-power-pages-sites-with-the-new-agent-api/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-03-11",
+      "sourceType": "official",
+      "note": "Re-fetched; date line 'March 11' with no year, page metadata datePublished 2026-03-12T06:29Z (March 11 US time); Agent API connects custom chat and other UIs to Copilot Studio agents; preview/GA status not stated, so the article states neither."
+    },
+    {
+      "id": "ms-power-pages-managed-certs-2026",
+      "title": "Microsoft-Managed SSL/TLS Certificates for Custom Domains Now Available in Power Pages",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/microsoft-managed-ssl-tls-certificates-for-custom-domains-now-available-in-power-pages/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-09-16",
+      "sourceType": "official",
+      "note": "Re-fetched; date line 'September 16', page metadata datePublished 2026-09-16T14:43Z, Ritwik Ganni; says certificates are 'now available'; no preview/GA label."
+    },
+    {
+      "id": "ms-power-pages-modern-list-ga-2026",
+      "title": "Modern List in Power Pages is now generally available",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/modern-list-in-power-pages-is-now-generally-available/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-09-22",
+      "sourceType": "official",
+      "note": "Re-fetched; date line 'September 22', page metadata datePublished 2026-09-23T06:50Z (September 22 US time), Nagesh Bhat; GA, default list for newly created sites, existing classic lists unchanged."
+    },
+    {
+      "id": "ms-power-pages-ownership-transfer-2026",
+      "title": "Simplify Site Governance with Self-Service Ownership Transfer in Power Pages",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/transfer-power-pages-site-ownership-with-self-service/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-09-27",
+      "sourceType": "official",
+      "note": "Re-fetched; date line 'September 27', page metadata datePublished 2026-09-27T19:08Z, Apurba Sinha Roy; introduces self-service ownership transfer; no preview/GA label."
+    },
+    {
+      "id": "ms-power-pages-auth-governance-2026",
+      "title": "New Authentication Governance Controls in Power Pages",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/new-authentication-governance-controls-in-power-pages/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-11-09",
+      "sourceType": "official",
+      "note": "Re-fetched; date line 'November 9', page metadata datePublished 2026-11-09T15:54Z, Ritwik Ganni; public preview of protocol, OAuth 2.0 provider, and local-auth controls with site targeting."
+    },
+    {
+      "id": "ms-power-pages-inventory-2026",
+      "title": "Discover and review Power Pages sites with Power Platform inventory (public preview)",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/discover-and-review-power-pages-sites-with-power-platform-inventory-public-preview/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-11-19",
+      "sourceType": "official",
+      "note": "Re-fetched; date line 'November 19', page metadata datePublished 2026-11-20T07:08Z (November 19 US time), Ritwik Ganni; public preview of Power Pages sites in Power Platform inventory alongside apps, flows, and agents."
+    },
+    {
+      "id": "ms-power-pages-pricing-2026",
+      "title": "Power Pages pricing",
+      "url": "https://www.microsoft.com/en-us/power-platform/products/power-pages/pricing",
+      "publisher": "Microsoft",
+      "date": "2026-11",
+      "sourceType": "official",
+      "note": "Re-fetched November 28, 2026; lists $200/100 authenticated users/site/month and $75/500 anonymous users/site/month paid yearly, a Copilot Studio pre-purchase plan of Copilot Credit Commit Units, and 'An Azure subscription is required to use agents.'"
+    }
+  ],
+  "corrections": [
+    {
+      "field": "summary",
+      "original": "The platform has continued to expand its developer surface, notably bringing modern single-page-application (\"code sites\") support using React, Angular, and Vue to general availability, deployable through the Power Platform CLI.",
+      "corrected": "A dated paragraph covering Copilot (2023–2024), security and agents (2024–2025), server logic (2025–2026), SPA GA on February 8, 2026, the agentic coding plugin (preview February 2026, GA May 29, 2026), and the late-2026 governance previews.",
+      "reason": "The closing paragraph was undated and skipped 2023–2025 entirely. Dates from the Microsoft blog posts and the 2026 wave 1 release plan cited in the new sections."
+    },
+    {
+      "field": "section:The code-first story: Visual Studio Code and the Power Platform CLI",
+      "original": "as announced in a blog dated February 8 (2026), starting with site version 9.8.1.x and later [ms-power-pages-spa-ga-2026].",
+      "corrected": "on February 8, 2026, starting with site version 9.8.1.x and later [ms-power-pages-spa-ga-2026][mstc-power-pages-enterprise-saas-2026].",
+      "reason": "The year was hedged in parentheses. A Microsoft Mission Critical blog post (April 2026) states 'Single-Page Application support in Power Pages reached General Availability on February 8, 2026'."
+    },
+    {
+      "field": "keyFact:18",
+      "original": "this reached general availability (post-preview) as announced in a blog dated February 8 (year 2026), starting with site version 9.8.1.x and later.",
+      "corrected": "this reached general availability on February 8, 2026, starting with site version 9.8.1.x and later. The Microsoft blog post shows the day without a year; a Microsoft Mission Critical blog post from April 2026 gives the full date.",
+      "reason": "Awkward 'year 2026' phrasing; the full date is confirmed by the Microsoft Mission Critical blog (mstc-power-pages-enterprise-saas-2026)."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "stream": 3,
+  "researchedThrough": "2026-11-28",
+  "textEdits": [
+    {
+      "target": "summary",
+      "find": "These names remain current, with Dataverse positioned as the shared data backbone of the Power Platform and Dynamics 365.",
+      "replace": "Those names lasted, and Dataverse remained the shared data backbone of the Power Platform and Dynamics 365. After 2020 Microsoft extended it toward analytics and high-volume workloads: Link to Fabric, a no-copy connection between Dataverse and Microsoft Fabric, reached general availability in November 2023 [msblog-link-fabric-ga-2023], and elastic tables backed by Azure Cosmos DB reached general availability the following month [devblog-elastic-tables-ga-2023]. From 2025 Microsoft repositioned Dataverse as a data layer for AI agents. It released a Dataverse Model Context Protocol (MCP) server in public preview in May 2025 and announced its general availability in November 2025 [mscopilot-dataverse-multiagent-2025][siliconangle-power-platform-ignite-2025], added prompt columns that store generative-AI output in tables (preview August 2025, GA July 2026) [msblog-prompt-columns-preview-2025][msblog-prompt-columns-ga-2026], and by 2026 described Dataverse as an \"agent data platform\" beneath business applications in Work IQ [msblog-agent-data-platform-2026][msblog-dataverse-workiq-ppcc-2026]. In the same period Microsoft deprecated Dataverse for Teams: no new Dataverse for Teams environments could be created from November 15, 2026, and environments not upgraded to Dataverse were scheduled for suspension on September 15, 2027 and decommissioning on October 30, 2027 [learn-important-changes-2026]."
+    },
+    {
+      "target": "section:The rename to Microsoft Dataverse and Dataverse for Teams (November 2020)",
+      "find": "These names have endured: Microsoft Dataverse remains the shared data platform of the Power Platform and Dynamics 365, and Dataverse for Teams remains the built-in, capacity-limited edition for the Microsoft Teams audience.",
+      "replace": "The names endured. Microsoft Dataverse remained the shared data platform of the Power Platform and Dynamics 365, and Dataverse for Teams remained the built-in, capacity-limited edition for the Microsoft Teams audience until Microsoft deprecated it in 2026 [learn-important-changes-2026]."
+    }
+  ],
+  "addSections": [
+    {
+      "heading": "Search, scale, and analytics (2021–2024)",
+      "after": "The rename to Microsoft Dataverse and Dataverse for Teams (November 2020)",
+      "body": "On October 5, 2021 Microsoft renamed relevance search to Dataverse search, saying the change was meant \"to emphasize that all data within Dataverse is searchable,\" and enabled it by default in all production environments while leaving it opt-in for non-production environments and those using their own encryption key [msblog-dataverse-search-2021]. The index later became a dependency of the platform's generative-AI features. As of November 2026 Microsoft's admin documentation described Dataverse search as an opt-out feature whose indexing supported Copilot chat in model-driven apps and Dataverse tables used as knowledge in Copilot Studio, and it labelled the AI indexing setting \"Dataverse intelligence (Work IQ)\" [learn-dataverse-search-config-2026].\n\nElastic tables took Dataverse beyond its Azure SQL relational store. The new table type appeared in preview in May 2023, and community writers noted that elastic tables were stored in Azure Cosmos DB while standard tables stayed on Azure SQL [demiliani-elastic-tables-2023]. Microsoft announced general availability on December 4, 2023, citing a Dynamics 365 table that held more than 3 billion records and handled 120 million writes per hour, and said Dataverse used Azure SQL Hyperscale to support up to 100 TB per database [devblog-elastic-tables-ga-2023]. Microsoft's release plan records the elastic-table maker experience as reaching public preview on June 26, 2023 and general availability on December 14, 2023 [releaseplan-elastic-tables-2023].\n\nLink to Fabric connected Dataverse to Microsoft Fabric without data copies or ETL pipelines, generating a lakehouse and SQL endpoint for Dataverse and Dynamics 365 data [releaseplan-link-fabric-2023]. The release plan lists a public preview on September 8, 2023. Nirav Shah, Microsoft's vice president for Dataverse, announced general availability on November 16, 2023, although the same release plan records the GA date as November 25, 2023 [msblog-link-fabric-ga-2023][releaseplan-link-fabric-2023]. In March 2025 Microsoft said \"thousands of organizations\" had adopted the feature, and it announced faster refreshes and a private preview of Mirrored Dataverse, which let data professionals activate the link from a Fabric workspace [msblog-fabric-zero-copy-2025]."
+    },
+    {
+      "heading": "Dataverse as a data platform for agents (2025–2026)",
+      "after": "Search, scale, and analytics (2021–2024)",
+      "body": "On May 20, 2025 Nirav Shah, by then corporate vice president for Dataverse, announced a Dataverse Model Context Protocol (MCP) server in public preview and the general availability of Dataverse knowledge in Copilot Studio, which let agents ground their answers in Dataverse tables [mscopilot-dataverse-multiagent-2025]. A July 2025 Microsoft post called the server \"not yet production-ready\" and showed it working with Copilot Studio, Claude Desktop and GitHub Copilot in Visual Studio Code [msblog-dataverse-mcp-2025]. At Ignite in November 2025 Microsoft announced the server as generally available, alongside a public preview of an open-source Dataverse SDK for Python [siliconangle-power-platform-ignite-2025][msblog-dataverse-python-sdk-2025]. A Microsoft message-center notice set general availability in all regions for December 15, 2025, when usage became subject to updated billing policies [itelio-mc1187276-dataverse-mcp-ga-2025]. In June 2026 Microsoft reorganised the server's tools into a fixed set covering data and schema search, SQL queries, record and table changes, business skills and file transfer, with record and table deletion requiring explicit user approval [msblog-dataverse-mcp-tool-shape-2026]. In October 2026 it added a tool for invoking Dataverse custom APIs [msblog-dataverse-workiq-ppcc-2026][learn-dataverse-mcp-2026].\n\nPrompt columns brought generative AI into the table schema. Announced in public preview on August 4, 2025, a prompt column runs a natural-language prompt over other columns in the same row and stores the result persistently. A table can hold up to five, and a prompt runs only when a record is created or a referenced column changes [msblog-prompt-columns-preview-2025][learn-prompt-column-2026]. Microsoft announced general availability on July 29, 2026 [msblog-prompt-columns-ga-2026].\n\nIn 2026 Microsoft described Dataverse as an \"agent data platform.\" A May 5, 2026 post by Julie Koesmarno listed business skills in public preview, a Dataverse plugin for coding agents, a Dataverse CLI in preview, and a faster, near-real-time Dataverse search index [msblog-agent-data-platform-2026]. A week later Microsoft previewed Dataverse admin skills that let administrators manage environment settings, bulk deletion and long-term retention through natural language in coding tools such as Claude Code and GitHub Copilot [msblog-dataverse-admin-skills-2026]. Ahead of the Power Platform Community Conference in October 2026, Microsoft placed Dataverse beneath \"business applications in Work IQ,\" in public preview, as the store for the semantic models and business skills that let Copilot and agents use business context, and it previewed a Dataverse Ask API for natural-language questions over those semantic models [msblog-dataverse-workiq-ppcc-2026]."
+    },
+    {
+      "heading": "Deprecation of Dataverse for Teams (2026)",
+      "after": "Dataverse as a data platform for agents (2025–2026)",
+      "body": "Microsoft deprecated Dataverse for Teams in 2026, six years after its launch. Its documentation set three phases. From November 15, 2026 no new Dataverse for Teams environments could be created, whether by building a first app or agent in a team or by installing an app from the Teams app catalog. Environments not upgraded to Dataverse were to be suspended on September 15, 2027 and decommissioned on October 30, 2027 [learn-important-changes-2026]. Microsoft cited the edition's limits, including 2 GB of storage per environment, no direct API access, and no support for custom connectors, desktop flows or AI Builder, and said consolidating on Dataverse gave makers and admins one platform with the full set of governance controls and lifecycle operations [learn-important-changes-2026].\n\nThe recommended path was an in-place upgrade by a tenant admin. It kept an environment's apps, flows, agents and data, but the environment then counted against the tenant's Dataverse capacity and its users needed Power Apps, Power Automate or Copilot Studio licenses [learn-important-changes-2026]. Microsoft's notice did not say when the deprecation was first announced. Community guidance published in October 2026 repeated the November 2026 and September 2027 dates but gave October 15, 2027 for removal, a date that differs from Microsoft's October 30 [forwardforever-dataverse-teams-2026]."
+    }
+  ],
+  "addTimeline": [
+    {
+      "sortKey": "2021-10-05",
+      "date": "October 5, 2021",
+      "event": "Microsoft renames relevance search to Dataverse search and enables it by default in all production environments.",
+      "significance": "Establishes the search index that later grounds Copilot chat in model-driven apps and Dataverse knowledge in Copilot Studio.",
+      "sourceIds": ["msblog-dataverse-search-2021", "learn-dataverse-search-config-2026"]
+    },
+    {
+      "sortKey": "2023-11-16",
+      "date": "November 16, 2023",
+      "event": "Microsoft announces general availability of Link to Fabric, a no-copy, no-ETL link between Dataverse and Microsoft Fabric (public preview September 8, 2023; the release plan records GA as November 25, 2023).",
+      "significance": "Makes Dataverse and Dynamics 365 data available to Fabric analytics without exports; Microsoft reported adoption by thousands of organizations by March 2025.",
+      "sourceIds": ["msblog-link-fabric-ga-2023", "releaseplan-link-fabric-2023", "msblog-fabric-zero-copy-2025"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2023-12-04",
+      "date": "December 4, 2023",
+      "event": "Microsoft announces general availability of Dataverse elastic tables, which are stored in Azure Cosmos DB; the table type had appeared in preview in May 2023.",
+      "significance": "Adds horizontally scaling, non-relational storage to Dataverse for high-volume data alongside the Azure SQL store.",
+      "sourceIds": ["devblog-elastic-tables-ga-2023", "releaseplan-elastic-tables-2023", "demiliani-elastic-tables-2023"]
+    },
+    {
+      "sortKey": "2025-05-20",
+      "date": "May 20, 2025",
+      "event": "Microsoft announces the Dataverse Model Context Protocol (MCP) server in public preview and general availability of Dataverse knowledge in Copilot Studio.",
+      "significance": "Opens Dataverse data to MCP-compatible agents and clients, including non-Microsoft ones such as Claude Desktop.",
+      "sourceIds": ["mscopilot-dataverse-multiagent-2025", "msblog-dataverse-mcp-2025"]
+    },
+    {
+      "sortKey": "2025-08-04",
+      "date": "August 4, 2025",
+      "event": "Microsoft announces the public preview of prompt columns, which run a natural-language prompt over a row's columns and store the result in the table.",
+      "significance": "Brings generative AI into the Dataverse schema as a column type rather than an external call.",
+      "sourceIds": ["msblog-prompt-columns-preview-2025", "learn-prompt-column-2026"]
+    },
+    {
+      "sortKey": "2025-11-18",
+      "date": "November 18, 2025",
+      "event": "At Ignite 2025 Microsoft announces general availability of the Dataverse MCP server and a public preview of the Dataverse SDK for Python; a message-center notice sets GA in all regions for December 15, 2025.",
+      "significance": "Moves agent access to Dataverse out of preview and onto usage-based billing.",
+      "sourceIds": ["siliconangle-power-platform-ignite-2025", "msblog-dataverse-python-sdk-2025", "itelio-mc1187276-dataverse-mcp-ga-2025"],
+      "highlight": true
+    },
+    {
+      "sortKey": "2026-05-05",
+      "date": "May 5, 2026",
+      "event": "Microsoft describes Dataverse as an \"agent data platform\" and lists business skills in public preview, a Dataverse plugin for coding agents, a Dataverse CLI in preview, and near-real-time Dataverse search indexing.",
+      "significance": "Recasts Dataverse's role from app data store to a business-context layer for agents.",
+      "sourceIds": ["msblog-agent-data-platform-2026"]
+    },
+    {
+      "sortKey": "2026-07-29",
+      "date": "July 29, 2026",
+      "event": "Prompt columns reach general availability.",
+      "significance": "Completes the move of generative-AI enrichment into the Dataverse schema about a year after the preview.",
+      "sourceIds": ["msblog-prompt-columns-ga-2026"]
+    },
+    {
+      "sortKey": "2026-10-23",
+      "date": "October 23, 2026",
+      "event": "Ahead of the Power Platform Community Conference, Microsoft places Dataverse beneath business applications in Work IQ (public preview) and previews a Dataverse Ask API for natural-language questions over semantic models.",
+      "significance": "Positions Dataverse as the store of semantic models and business skills that Copilot and agents draw on.",
+      "sourceIds": ["msblog-dataverse-workiq-ppcc-2026"]
+    },
+    {
+      "sortKey": "2026-11-15",
+      "date": "November 15, 2026",
+      "event": "Creation of new Dataverse for Teams environments ends under Microsoft's deprecation of the edition; environments not upgraded to Dataverse are scheduled for suspension on September 15, 2027 and decommissioning on October 30, 2027.",
+      "significance": "Begins the retirement of the Teams-embedded edition launched in November 2020 and consolidates makers on full Dataverse.",
+      "sourceIds": ["learn-important-changes-2026", "forwardforever-dataverse-teams-2026"],
+      "highlight": true
+    }
+  ],
+  "addKeyFacts": [
+    {
+      "claim": "At elastic tables' general availability in December 2023, Microsoft said one Dynamics 365 elastic table stored more than 3 billion records and handled 120 million writes per hour and 6,000 reads per second, and that Dataverse used Azure SQL Hyperscale to support up to 100 TB per database.",
+      "confidence": "high",
+      "sourceIds": ["devblog-elastic-tables-ga-2023"]
+    },
+    {
+      "claim": "Microsoft announced Link to Fabric general availability on November 16, 2023, while its 2023 release wave 2 plan lists public preview on September 8, 2023 and GA on November 25, 2023.",
+      "confidence": "medium",
+      "sourceIds": ["msblog-link-fabric-ga-2023", "releaseplan-link-fabric-2023"]
+    },
+    {
+      "claim": "By March 2025 Microsoft said thousands of organizations had adopted Link to Fabric, and that most customers reported about a 10% increase in total data size managed after enabling it in production.",
+      "confidence": "high",
+      "sourceIds": ["msblog-fabric-zero-copy-2025"]
+    },
+    {
+      "claim": "The Dataverse MCP server was in preview from May 2025 and reached general availability in all regions on December 15, 2025, per a message-center notice dated November 17, 2025; its search_data tool is billed in usage-based Copilot Credits.",
+      "confidence": "medium",
+      "sourceIds": ["itelio-mc1187276-dataverse-mcp-ga-2025", "learn-dataverse-mcp-2026"]
+    },
+    {
+      "claim": "A Dataverse table can hold up to five prompt columns; prompt columns run on record creation or when a referenced column changes, and they consume AI Builder credits and Copilot Credits.",
+      "confidence": "high",
+      "sourceIds": ["learn-prompt-column-2026"]
+    },
+    {
+      "claim": "Dataverse for Teams limited each environment to 2 GB of storage and offered no direct API access; under its deprecation, creation ended November 15, 2026, with suspension on September 15, 2027 and decommissioning on October 30, 2027 for environments not upgraded.",
+      "confidence": "high",
+      "sourceIds": ["learn-important-changes-2026"]
+    }
+  ],
+  "addCitations": [
+    {
+      "id": "msblog-dataverse-search-2021",
+      "title": "Goodbye Relevance search, hello Dataverse search!",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/goodbye-relevance-search-hello-dataverse-search/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2021-10-05",
+      "sourceType": "official",
+      "note": "Fetched twice (canonical URL and ?p=16800); dated October 5, 2021, author Srihari Srinivasa; rename sentence and default-on-for-production sentence quoted in the introduction."
+    },
+    {
+      "id": "learn-dataverse-search-config-2026",
+      "title": "Configure Dataverse search for your environment",
+      "url": "https://learn.microsoft.com/en-us/power-platform/admin/configure-relevance-search-organization",
+      "publisher": "Microsoft Learn",
+      "date": "2026-09-11",
+      "sourceType": "official",
+      "note": "Fetched; ms.date 2026-09-11; states Dataverse search is an opt-out feature and names the setting supporting 'Dataverse intelligence (Work IQ)' for Copilot chat and Copilot Studio knowledge."
+    },
+    {
+      "id": "demiliani-elastic-tables-2023",
+      "title": "Dataverse: introducing the new Elastic tables",
+      "url": "https://demiliani.com/2023/05/26/dataverse-introducing-the-new-elastic-tables/",
+      "publisher": "Stefano Demiliani (MVP blog)",
+      "date": "2023-05-26",
+      "sourceType": "community",
+      "note": "Fetched; dated May 26, 2023; says elastic tables were 'actually in preview' and stored in Azure Cosmos DB while standard tables use Azure SQL."
+    },
+    {
+      "id": "devblog-elastic-tables-ga-2023",
+      "title": "Build your next application on Dataverse – now with hyperscale support for any enterprise data",
+      "url": "https://devblogs.microsoft.com/powerplatform/build-your-next-application-on-dataverse-now-with-hyperscale-support-for-any-enterprise-data",
+      "publisher": "Microsoft Power Platform Developer Blog",
+      "date": "2023-12-04",
+      "sourceType": "official",
+      "note": "Fetched; dated December 4, 2023, author Srikumar Nair; announces GA of elastic tables and gives the 3 billion records, 120 million writes per hour, 6,000 reads per second and 100 TB Hyperscale figures."
+    },
+    {
+      "id": "releaseplan-elastic-tables-2023",
+      "title": "Create and edit elastic tables using Power Apps",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2023wave2/data-platform/create-edit-elastic-tables-using-power-apps",
+      "publisher": "Microsoft Learn (2023 release wave 2 plan)",
+      "date": "2024-03-26",
+      "sourceType": "official",
+      "note": "Fetched (archived page); table shows public preview Jun 26, 2023 and general availability Dec 14, 2023, both checked."
+    },
+    {
+      "id": "releaseplan-link-fabric-2023",
+      "title": "View Dataverse data in Microsoft Fabric",
+      "url": "https://learn.microsoft.com/en-us/power-platform/release-plan/2023wave2/data-platform/dataverse-link-fabric-generally",
+      "publisher": "Microsoft Learn (2023 release wave 2 plan)",
+      "date": "2024-04-04",
+      "sourceType": "official",
+      "note": "Fetched (archived page); table shows public preview Sep 8, 2023 and general availability Nov 25, 2023; describes no-copy linking and the generated lakehouse and SQL endpoint."
+    },
+    {
+      "id": "msblog-link-fabric-ga-2023",
+      "title": "Unlock new value with your Dynamics 365 data in Microsoft 365 and Fabric, while safeguarding your data and assets",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2023/11/16/unlock-new-value-with-your-dynamics-365-data-in-microsoft-365-and-fabric-while-safeguarding-your-data-and-assets/",
+      "publisher": "Microsoft Dynamics 365 Blog",
+      "date": "2023-11-16",
+      "sourceType": "official",
+      "note": "Fetched at the canonical URL (and via the ?p=188173 redirect); dated November 16, 2023, author Nirav Shah; says Microsoft is announcing 'general availability of Link to Fabric'."
+    },
+    {
+      "id": "msblog-fabric-zero-copy-2025",
+      "title": "Real-time data warehousing with Microsoft Dataverse and Fabric zero-copy integration",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/it-pro/dataverse-and-fabric-zero-copy-integration/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-03-31",
+      "sourceType": "official",
+      "note": "Fetched; dated March 31, 2025, author Milinda Vitharana; states GA in November 2023, 'thousands of organizations' adopting, the 10% data-size figure, and Mirrored Dataverse private preview."
+    },
+    {
+      "id": "mscopilot-dataverse-multiagent-2025",
+      "title": "Announcing new Microsoft Dataverse capabilities for multi-agent operations",
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/announcing-new-microsoft-dataverse-capabilities-for-multi-agent-operations/",
+      "publisher": "Microsoft Copilot Blog",
+      "date": "2025-05-20",
+      "sourceType": "official",
+      "note": "Fetched; dated May 20, 2025, author Nirav Shah; states the Dataverse MCP server is 'now in public preview' and Dataverse knowledge in Copilot Studio is 'now generally available'."
+    },
+    {
+      "id": "msblog-dataverse-mcp-2025",
+      "title": "Dataverse MCP Server: A Game Changer for AI-Driven Workflows",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/07/07/dataverse-mcp/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-07-07",
+      "sourceType": "official",
+      "note": "Fetched; dated July 7, 2025, author Julie Koesmarno; calls the server a preview capability 'not yet production-ready' and covers Copilot Studio, Claude Desktop and GitHub Copilot in VS Code."
+    },
+    {
+      "id": "siliconangle-power-platform-ignite-2025",
+      "title": "Microsoft Power Platform get new agentic and governance capabilities",
+      "url": "https://siliconangle.com/2025/11/18/microsoft-power-platform-get-new-agentic-governance-capabilities/",
+      "publisher": "SiliconANGLE",
+      "date": "2025-11-18",
+      "sourceType": "press",
+      "note": "Fetched; dated November 18, 2025, author Paul Gillin; states 'The Dataverse MCP Server, now generally available' and the Python SDK preview."
+    },
+    {
+      "id": "itelio-mc1187276-dataverse-mcp-ga-2025",
+      "title": "Dataverse – Dataverse Model Context Protocol (MCP) Server general availability (MC1187276)",
+      "url": "https://www.itelio.com/en/microsoft-message-center/MC1187276",
+      "publisher": "itelio (Microsoft 365 Message Center mirror)",
+      "date": "2025-11-17",
+      "sourceType": "community",
+      "note": "Fetched; mirror of Microsoft message-center post MC1187276 dated 17.11.2025; states preview since May 2025, GA to all regions on December 15, 2025, and updated billing from that date. Original message center requires sign-in."
+    },
+    {
+      "id": "msblog-dataverse-python-sdk-2025",
+      "title": "Introducing the Dataverse SDK for Python",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/12/03/dataverse-sdk-python/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-12-03",
+      "sourceType": "official",
+      "note": "Fetched; dated December 3, 2025, author Paul Liew; says the open-source SDK was 'announced in Public Preview at Microsoft Ignite 2025'."
+    },
+    {
+      "id": "msblog-prompt-columns-preview-2025",
+      "title": "Enrich Your Dataverse Tables Using AI Prompt Columns",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2025/08/04/prompt-columns/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2025-08-04",
+      "sourceType": "official",
+      "note": "Fetched at canonical URL and via ?p=132104; dated August 4, 2025, author Paul Liew; opens by announcing 'the public preview of Prompt Columns'."
+    },
+    {
+      "id": "msblog-prompt-columns-ga-2026",
+      "title": "Prompt Columns in GA: Turning Business Apps Data into Persisted AI Insights",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/07/29/prompt-columns-july2026",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-07-29",
+      "sourceType": "official",
+      "note": "Fetched; dated July 29, 2026, author Vaishanavi Mirapurkar; states 'Prompt Columns in Microsoft Dataverse is now Generally Available'."
+    },
+    {
+      "id": "learn-prompt-column-2026",
+      "title": "Prompt columns in Microsoft Dataverse",
+      "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/prompt-column",
+      "publisher": "Microsoft Learn",
+      "date": "2026-09-30",
+      "sourceType": "official",
+      "note": "Fetched; ms.date 2026-09-30; states 'up to five prompt columns per table', execution on create or referenced-column update, and AI Builder plus Copilot Credit consumption."
+    },
+    {
+      "id": "msblog-agent-data-platform-2026",
+      "title": "Dataverse Is Your Agent Data Platform: Here's What's New",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/05/05/dataverse-agent-data-platform/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-05-05",
+      "sourceType": "official",
+      "note": "Fetched; dated May 5, 2026, author Julie Koesmarno; uses 'agent data platform' and lists business skills (public preview), Dataverse plugin and CLI (preview), and search index improvements."
+    },
+    {
+      "id": "msblog-dataverse-admin-skills-2026",
+      "title": "Agentic Administration: Dataverse Admin Skills now available in Public Preview",
+      "url": "https://www.microsoft.com/power-platform/blog/2026/05/12/dataverse-agentic-administration/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-05-12",
+      "sourceType": "official",
+      "note": "Fetched; dated May 12, 2026, author Anirudha Bakore; describes settings management, bulk delete and long-term retention skills in public preview for Claude Code and GitHub Copilot."
+    },
+    {
+      "id": "msblog-dataverse-mcp-tool-shape-2026",
+      "title": "Dataverse MCP Server: Understanding the New Tool Shape",
+      "url": "https://www.microsoft.com/power-platform/blog/2026/06/08/dataverse-mcp-server-understanding-the-new-tool-shape/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-06-08",
+      "sourceType": "official",
+      "note": "Fetched; dated June 8, 2026, author Kent Weare; describes the concrete tool set and that record and table deletion requires explicit user approval."
+    },
+    {
+      "id": "learn-dataverse-mcp-2026",
+      "title": "Connect to Dataverse with model context protocol (MCP)",
+      "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-12",
+      "sourceType": "official",
+      "note": "Fetched; ms.date 2026-11-12; lists the 16 tools including invoke_api, notes the removed tools, and states search_data uses usage-based Copilot Credit billing."
+    },
+    {
+      "id": "msblog-dataverse-workiq-ppcc-2026",
+      "title": "AI that understands your business: Dataverse and Work IQ at PPCC 2026",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/23/dataverse-and-workiq-ppcc-2026/",
+      "publisher": "Microsoft Power Platform Blog",
+      "date": "2026-10-23",
+      "sourceType": "official",
+      "note": "Fetched; dated October 23, 2026, author James Oleinik; states business applications in Work IQ is in public preview, with Dataverse storing semantic models and skills, and describes the Dataverse Ask API preview."
+    },
+    {
+      "id": "learn-important-changes-2026",
+      "title": "Important changes (deprecations) coming in Power Platform",
+      "url": "https://learn.microsoft.com/en-us/power-platform/important-changes-coming",
+      "publisher": "Microsoft Learn",
+      "date": "2026-11-23",
+      "sourceType": "official",
+      "note": "Fetched; ms.date 2026-11-23; section 'Deprecation of Microsoft Dataverse for Teams environments' gives the November 15, 2026, September 15, 2027 and October 30, 2027 phases, the 2 GB limit and upgrade requirements. No announcement date stated."
+    },
+    {
+      "id": "forwardforever-dataverse-teams-2026",
+      "title": "Dataverse for Teams Is Going Away. How Should You Replace It?",
+      "url": "https://forwardforever.com/dataverse-for-teams-is-going-away-how-should-you-replace-it/",
+      "publisher": "Forward Forever",
+      "date": "2026-10-28",
+      "sourceType": "community",
+      "note": "Fetched; posted October 28, 2026, author Timo Pertilä; gives November 15, 2026 and September 15, 2027 but October 15, 2027 for removal, which conflicts with Microsoft's October 30, 2027."
+    }
+  ],
+  "corrections": [
+    {
+      "field": "summary",
+      "original": "These names remain current, with Dataverse positioned as the shared data backbone of the Power Platform and Dynamics 365.",
+      "corrected": "Those names lasted, and Dataverse remained the shared data backbone ... (lead extended through November 2026)",
+      "reason": "The lead stopped at November 2020 and used present tense; extended to cover Link to Fabric, elastic tables, the MCP server, prompt columns, Work IQ and the 2026 Dataverse for Teams deprecation (sources: msblog-link-fabric-ga-2023, devblog-elastic-tables-ga-2023, learn-important-changes-2026)."
+    },
+    {
+      "field": "section:The rename to Microsoft Dataverse and Dataverse for Teams (November 2020)",
+      "original": "Dataverse for Teams remains the built-in, capacity-limited edition for the Microsoft Teams audience.",
+      "corrected": "Dataverse for Teams remained the built-in, capacity-limited edition for the Microsoft Teams audience until Microsoft deprecated it in 2026.",
+      "reason": "Stale: Microsoft deprecated Dataverse for Teams; creation of new environments ended November 15, 2026 (learn-important-changes-2026)."
+    }
+  ]
+}
