@@ -43,6 +43,14 @@ function buildMerged() {
 const MERGED = buildMerged();
 
 const fileFor = streamFile;
+
+// ---------------------------------------------------------------- as-of stamp
+// data.asOf is optional ('YYYY-MM-DD'); every stamp below is omitted without it.
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const asOfParts = /^(\d{4})-(\d{2})-(\d{2})$/.exec(data.asOf || '');
+const MONTH_YEAR = asOfParts ? `${MONTHS[+asOfParts[2] - 1]} ${asOfParts[1]}` : '';
+const LAST_UPDATED = asOfParts ? `${+asOfParts[3]} ${MONTH_YEAR}` : '';
+const COVERAGE_ROW = MONTH_YEAR ? [{ label: 'Coverage', value: `Through ${MONTH_YEAR}` }] : [];
 const titleFor = (key, fallback) => (outlineByKey[key] && outlineByKey[key].title) || fallback;
 
 // ---------------------------------------------------------------- navigation
@@ -306,7 +314,7 @@ ${cats.length ? catlinks(cats) : ''}
     <li><a href="timeline.html">Timeline</a></li>
     <li><a href="about.html">About &amp; methodology</a></li>
   </ul>
-  <p class="small">Compiled from official documentation, contemporaneous technology press, analyst reports, community accounts, and Wayback Machine archives. Every article was adversarially fact-checked. See <a href="about.html">About</a> for method and limitations.</p>
+${LAST_UPDATED ? `  <p class="small">Last updated ${LAST_UPDATED}.</p>\n` : ''}  <p class="small">Compiled from official documentation, contemporaneous technology press, analyst reports, community accounts, and Wayback Machine archives. Every article was adversarially fact-checked. See <a href="about.html">About</a> for method and limitations.</p>
 </footer>
 </body>
 </html>`;
@@ -390,9 +398,10 @@ function buildMain() {
 
   // infobox from synthesis
   const infoRows = (synth.infobox || []).map(r => ({ label: r.label, value: r.value }));
+  if (infoRows.length) infoRows.push(...COVERAGE_ROW);
   const infobox = renderInfobox('Microsoft Power Platform', infoRows.length ? infoRows : [
     { label: 'Developer', value: 'Microsoft' }, { label: 'Type', value: 'Low-code development platform' },
-  ]);
+  ].concat(COVERAGE_ROW));
 
   // products-at-a-glance table
   toc.push({ id: 'products', label: 'The products at a glance' });
@@ -485,6 +494,7 @@ function buildTimeline() {
   const infobox = renderInfobox('Timeline', [
     { label: 'Events catalogued', value: String(MERGED.length) },
     { label: 'Span', value: `${years[0]}–${years[years.length - 1]}` },
+    ...COVERAGE_ROW,
     { label: 'Part of', value: '<a href="index.html">History of the Microsoft Power Platform</a>', html: true },
   ]);
 
