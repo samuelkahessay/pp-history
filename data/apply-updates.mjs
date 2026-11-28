@@ -40,6 +40,7 @@ function textTargets(s) {
   });
   (s.timeline || []).forEach((e) => {
     t[`timeline:${e.sortKey}:${e.event.slice(0, 40)}`] = { get: () => e.event, set: (v) => { e.event = v; } };
+    t[`significance:${e.sortKey}:${e.event.slice(0, 40)}`] = { get: () => e.significance || '', set: (v) => { e.significance = v; } };
   });
   (s.keyFacts || []).forEach((k, i) => {
     t[`keyFact:${i}`] = { get: () => k.claim, set: (v) => { k.claim = v; } };
@@ -58,11 +59,15 @@ function synthTargets(syn) {
 function applyTextEdits(where, edits, targets, err) {
   for (const e of edits || []) {
     const t = targets[e.target];
-    if (!t) { err(`textEdits: unknown target "${e.target}"`); continue; }
+    if (!t) {
+      // A retimed event changes its target key; an edit already present elsewhere was applied before.
+      if (e.replace && Object.values(targets).some((x) => (x.get() || '').includes(e.replace))) continue;
+      err(`textEdits: unknown target "${e.target}"`); continue;
+    }
     const body = t.get();
+    if (e.replace && body.includes(e.replace)) continue; // already applied (the replacement may contain the find text)
     const n = count(body, e.find);
     if (n === 1) { t.set(body.replace(e.find, () => e.replace)); log.push(`${where}: edited ${e.target}`); }
-    else if (n === 0 && e.replace && body.includes(e.replace)) { /* already applied */ }
     else err(`textEdits: "${String(e.find).slice(0, 60)}…" occurs ${n} times in ${e.target} (need exactly 1)`);
   }
 }

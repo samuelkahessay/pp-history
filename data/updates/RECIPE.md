@@ -132,7 +132,7 @@ Aim for what a careful encyclopedia editor would add, not a changelog:
 
 `retimeTimeline` entries `{sortKey, eventStartsWith, newSortKey, newDate}`
 re-date an existing event. `textEdits` targets are `summary`, `section:<exact heading>`,
-`timeline:<sortKey>:<first 40 chars of event>`, and `keyFact:<index>`.
+`timeline:<sortKey>:<first 40 chars of event>`, `significance:<sortKey>:<first 40 chars of event>`, and `keyFact:<index>`.
 `sourceType` is one of `official`, `press`, `analyst`, `community`,
 `primary-archive`, `conference`. Citation `date` is `YYYY`, `YYYY-MM` or
 `YYYY-MM-DD`. Citation ids are kebab-case, `publisher-topic-year`, and must
