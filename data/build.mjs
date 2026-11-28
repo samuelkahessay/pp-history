@@ -291,7 +291,14 @@ function sidebar(currentFile) {
     }).join('\n');
     return `    <h3>${esc(g.heading)}</h3>\n    <ul>\n${items}\n    </ul>`;
   }).join('\n');
-  return `  <aside class="wiki-sidebar">\n${groups}\n  </aside>`;
+  // Open by default (desktop, no-JS); assets/nav.js closes it below the sidebar breakpoint.
+  return `  <aside class="wiki-sidebar">
+  <details class="nav-disclosure" open>
+    <summary>Browse articles</summary>
+${groups}
+  </details>
+  <script src="assets/nav.js"></script>
+  </aside>`;
 }
 
 function page({ file, title, tagline, hatnotes = [], infobox = '', lead = '', toc = '', body = '', refs = '', biblio = '', cats = [], verified = null }) {
@@ -445,13 +452,13 @@ function buildMain() {
       return `    <tr><th scope="row"><a href="${fileFor(t.key)}">${esc(t.short)}</a></th><td>${esc(t.type)}</td><td>${esc(t.formerly || '—')}</td><td class="nowrap">${esc(first ? first.date : '')}</td></tr>`;
     }).join('\n');
   const prodTable = `<h2 id="products">The products at a glance</h2>
-<table class="wikitable">
+<div class="table-scroll"><table class="wikitable">
   <caption>Pillars of the Microsoft Power Platform and their lineages</caption>
   <thead><tr><th>Product</th><th>Category</th><th>Formerly known as</th><th>Earliest root</th></tr></thead>
   <tbody>
 ${prodRows}
   </tbody>
-</table>`;
+</table></div>`;
 
   // themes
   toc.push({ id: 'themes', label: 'Recurring themes' });
@@ -578,13 +585,13 @@ function buildAbout() {
 <div class="mbox info"><span class="mbox-icon">&#9432;</span><div>This site was assembled with AI research assistance and, despite the verification pass, may still contain errors — particularly in exact dates, which frequently differ between announcement, public preview, and general availability. Always confirm specifics against a primary source before relying on them. Corrections welcome.</div></div>
 
 <h2 id="coverage">Coverage</h2>
-<table class="wikitable">
+<div class="table-scroll"><table class="wikitable">
   <caption>Research streams, catalogued events, and citation counts</caption>
   <thead><tr><th>Topic</th><th>Timeline events</th><th>Citations</th><th>Verified confidence</th></tr></thead>
   <tbody>
 ${streamRows}
   </tbody>
-</table>
+</table></div>
 <p class="small">Total citations gathered across all articles: <strong>${totalCites}</strong>. Consolidated timeline events: <strong>${MERGED.length}</strong>.</p>
 
 <h2 id="limitations">Known limitations &amp; areas for further research</h2>
