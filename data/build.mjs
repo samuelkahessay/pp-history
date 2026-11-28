@@ -34,7 +34,7 @@ function buildMerged() {
   streams.forEach((s, i) => {
     const meta = STREAMS[i] ? { label: STREAMS[i].label, file: streamFile(STREAMS[i].key) } : { label: '', file: null };
     for (const e of s.timeline || []) {
-      out.push({ sortKey: e.sortKey || '', date: e.date, event: e.event, label: meta.label, file: meta.file });
+      out.push({ sortKey: e.sortKey || '', date: e.date, event: e.event, significance: e.significance, label: meta.label, file: meta.file, key: STREAMS[i] ? STREAMS[i].key : '' });
     }
   });
   out.sort((a, b) => String(a.sortKey).localeCompare(String(b.sortKey)));
@@ -211,9 +211,9 @@ function renderMergedTimeline(events, { ids = false } = {}) {
     const tag = e.file
       ? `<a href="${e.file}" class="tl-tag">${esc(e.label)}</a>`
       : (e.label ? `<span class="tl-tag">${esc(e.label)}</span>` : '');
-    return `  <li${ids ? ` id="${e.id}"` : ''}><span class="tl-date">${esc(e.date)}</span><span class="tl-event">${esc(e.event)}</span> ${tag}</li>`;
+    return `  <li${ids ? ` id="${e.id}"` : ''} data-stream="${escAttr(e.key)}"><span class="tl-date">${esc(e.date)}</span><span class="tl-event">${esc(e.event)}</span> ${tag}</li>`;
   }).join('\n');
-  return `<ul class="timeline">\n${li}\n</ul>`;
+  return `<ul class="timeline tl-wide">\n${li}\n</ul>`;
 }
 
 function renderKeyFacts(keyFacts, ctx) {
@@ -301,7 +301,7 @@ ${groups}
   </aside>`;
 }
 
-function page({ file, title, tagline, hatnotes = [], infobox = '', lead = '', toc = '', body = '', refs = '', biblio = '', cats = [], verified = null }) {
+function page({ file, title, tagline, hatnotes = [], infobox = '', lead = '', toc = '', body = '', refs = '', biblio = '', cats = [], verified = null, scripts = '' }) {
   indexPage(file, title, lead + toc + body);
   const hat = hatnotes.map(h => `<div class="hatnote">${h}</div>`).join('\n');
   const html = `<!DOCTYPE html>
@@ -355,6 +355,7 @@ ${LAST_UPDATED ? `  <p class="small">Last updated ${LAST_UPDATED}.</p>\n` : ''} 
 </footer>
 <script src="assets/search-index.js"></script>
 <script src="assets/search.js"></script>
+${scripts}
 </body>
 </html>`;
   fs.writeFileSync(path.join(ROOT, file), html);
@@ -523,7 +524,14 @@ function buildTimeline() {
     byYear.get(y).push(e);
   }
   const years = [...byYear.keys()].sort();
-  const chronology = `<h2 id="chronology">Full chronology (${MERGED.length} events)</h2>\n` +
+  const jump = `<nav class="year-jump" aria-label="Jump to year">${years.map(y => `<a href="#year-${esc(y)}">${esc(y)}</a>`).join(' ')}</nav>`;
+  const present = STREAMS.filter(st => MERGED.some(e => e.key === st.key));
+  const chips = `<div class="tl-filter" id="tl-filter" role="group" aria-label="Filter events by stream" hidden>
+  ${present.map(st => `<button type="button" class="tl-chip" data-stream="${escAttr(st.key)}" aria-pressed="true">${esc(st.label)}</button>`).join('\n  ')}
+  <button type="button" class="tl-chip tl-chip-all" data-all>Show all</button>
+  <span class="tl-count small" role="status" aria-live="polite"></span>
+</div>`;
+  const chronology = `<h2 id="chronology">Full chronology (${MERGED.length} events)</h2>\n${jump}\n${chips}\n` +
     years.map(y => `<h3 id="year-${y}">${esc(y)}</h3>\n${renderMergedTimeline(byYear.get(y), { ids: true })}`).join('\n');
 
   // announcements narrative from the conferences stream
@@ -551,6 +559,7 @@ function buildTimeline() {
     biblio: renderBibliography(ctx, 'Further sources'),
     cats: ['Microsoft Power Platform', 'Timelines of computing', 'History of Microsoft software'],
     verified: conf.overallConfidence || 'high',
+    scripts: '<script src="assets/timeline.js"></script>',
   });
 }
 
