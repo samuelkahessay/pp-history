@@ -414,7 +414,7 @@ a.tl-tag:hover { background: var(--header-bg); color: var(--link); text-decorati
 .timeline.tl-wide::before { left: 9.5rem; }
 .timeline.tl-wide li { padding-left: 11.25rem; }
 .timeline.tl-wide li::before { left: 8.9rem; }
-.timeline.tl-wide .tl-date { width: 8.5rem; white-space: nowrap; }
+.timeline.tl-wide .tl-date { width: 8.5rem; overflow-wrap: break-word; }
 .timeline li[hidden], h3[hidden] { display: none; }
 
 .year-jump { display: flex; flex-wrap: wrap; gap: 0.25rem 0.6rem; margin: 0.4rem 0 0.8rem; font-family: var(--mono); font-size: 0.8rem; }
@@ -541,7 +541,7 @@ hr { border: 0; border-top: 1px solid var(--border-faint); margin: 1.5rem 0; }
   .timeline.tl-wide::before { left: 0.35rem; }
   .timeline.tl-wide li { padding-left: 1.6rem; }
   .timeline.tl-wide li::before { left: 0; }
-  .timeline.tl-wide .tl-date { position: static; width: auto; text-align: left; white-space: normal; }
+  .timeline.tl-wide .tl-date { position: static; width: auto; text-align: left; }
 }
 
 @media (max-width: 40rem) {
