@@ -20,7 +20,10 @@ const MARKER = /\[([A-Za-z0-9][A-Za-z0-9._-]*)\]/g;
 const args = process.argv.slice(2);
 const checkOnly = args.includes('--check');
 let files = args.filter((a) => !a.startsWith('--'));
-if (!files.length) files = fs.readdirSync(UPDATES).filter((f) => f.endsWith('.json')).sort().map((f) => path.join(UPDATES, f));
+// Editorial patches (editorial-*.json) correct the research patches, so they run last.
+const isEditorial = (f) => path.basename(f).startsWith('editorial-');
+if (!files.length) files = fs.readdirSync(UPDATES).filter((f) => f.endsWith('.json')).map((f) => path.join(UPDATES, f));
+files.sort((a, b) => (isEditorial(a) - isEditorial(b)) || a.localeCompare(b));
 
 const data = JSON.parse(fs.readFileSync(DATA, 'utf8'));
 const errors = [];
@@ -131,6 +134,14 @@ function applyStreamPatch(p, file) {
     log.push(`${where}: +section "${a.heading}"`);
   }
 
+  for (const r of p.retimeTimeline || []) {
+    const match = (key) => s.timeline.find((x) => x.sortKey === key && x.event.startsWith(r.eventStartsWith));
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(r.newSortKey || '') || !r.newDate) { err('retimeTimeline: newSortKey (YYYY-MM-DD) and newDate required'); continue; }
+    const e = match(r.sortKey);
+    if (e) { e.sortKey = r.newSortKey; e.date = r.newDate; log.push(`${where}: retimed event → ${r.newSortKey}`); }
+    else if (!match(r.newSortKey)) err(`retimeTimeline: no event at ${r.sortKey} starting "${r.eventStartsWith}"`);
+  }
+
   for (const e of p.addTimeline || []) {
     checkEvent(e, err);
     needKnown(e.sourceIds || [], `timeline ${e.sortKey}`);
@@ -138,6 +149,14 @@ function applyStreamPatch(p, file) {
     s.timeline.push(e); log.push(`${where}: +event ${e.sortKey}`);
   }
   s.timeline.sort((a, b) => a.sortKey.localeCompare(b.sortKey));
+
+  // Keep an event on its topic page but out of the consolidated timeline,
+  // where another stream already records the same fact.
+  for (const h of p.hideFromConsolidated || []) {
+    const e = s.timeline.find((x) => x.sortKey === h.sortKey && x.event.startsWith(h.eventStartsWith));
+    if (!e) { err(`hideFromConsolidated: no event at ${h.sortKey} starting "${h.eventStartsWith}"`); continue; }
+    if (e.consolidated !== false) { e.consolidated = false; log.push(`${where}: hid ${h.sortKey} from the consolidated timeline`); }
+  }
 
   for (const k of p.addKeyFacts || []) {
     if (!k.claim || !k.confidence) err('addKeyFacts: claim and confidence required');

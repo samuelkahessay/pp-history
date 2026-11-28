@@ -28,7 +28,7 @@ function buildMerged() {
   const out = [];
   streams.forEach((s, i) => {
     const meta = STREAMS[i] ? { label: STREAMS[i].label, file: streamFile(STREAMS[i].key) } : { label: '', file: null };
-    for (const e of s.timeline || []) {
+    for (const e of (s.timeline || []).filter(x => x.consolidated !== false)) {
       out.push({ sortKey: e.sortKey || '', date: e.date, event: e.event, significance: e.significance, highlight: !!e.highlight, label: meta.label, file: meta.file, key: STREAMS[i] ? STREAMS[i].key : '' });
     }
   });

@@ -130,7 +130,8 @@ Aim for what a careful encyclopedia editor would add, not a changelog:
 }
 ```
 
-`textEdits` targets are `summary`, `section:<exact heading>`,
+`retimeTimeline` entries `{sortKey, eventStartsWith, newSortKey, newDate}`
+re-date an existing event. `textEdits` targets are `summary`, `section:<exact heading>`,
 `timeline:<sortKey>:<first 40 chars of event>`, and `keyFact:<index>`.
 `sourceType` is one of `official`, `press`, `analyst`, `community`,
 `primary-archive`, `conference`. Citation `date` is `YYYY`, `YYYY-MM` or
@@ -145,3 +146,11 @@ not reuse an existing id in the stream.
    confidence), the sections added or appended, the corrections made, and
    anything you found but dropped because you could not verify it. Keep it
    under 60 lines.
+
+## Editorial patches
+
+Files named `editorial-*.json` are the editor's corrections to the research
+patches and always apply after them. Besides the fields above they may use
+`hideFromConsolidated` entries `{sortKey, eventStartsWith}`, which keep an
+event on its topic page but drop it from the consolidated timeline because
+another stream already records the same fact.
